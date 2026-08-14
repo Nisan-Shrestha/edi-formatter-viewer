@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDI Formatter Tests</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #333;
+    }
+    h1 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 0.5rem;
+    }
+    .results {
+      margin: 2rem 0;
+      padding: 1rem;
+      border-radius: 4px;
+      background: #f5f5f5;
+    }
+    .pass {
+      color: #0a7e0f;
+      font-weight: bold;
+    }
+    .fail {
+      color: #c30;
+      font-weight: bold;
+    }
+    .test-item {
+      margin: 0.5rem 0;
+      padding: 0.5rem;
+      background: white;
+      border-left: 3px solid #ddd;
+    }
+    .test-item.passed {
+      border-left-color: #0a7e0f;
+      background: #f0fff0;
+    }
+    .test-item.failed {
+      border-left-color: #c30;
+      background: #fff0f0;
+    }
+    .summary {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+    code {
+      background: #f0f0f0;
+      padding: 0.2rem 0.4rem;
+      border-radius: 2px;
+      font-family: 'Courier New', monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>EDI Formatter Tests</h1>
+  <div id="results" class="results"></div>
+
+  <script src="edi.js"></script>
+  <script src="schema-835.js"></script>
+  <script src="edi-json.js"></script>
+  <script>
+    const resultsDiv = document.getElementById('results');
+    let passed = 0;
+    let failed = 0;
+
+    function test(name, fn) {
+      try {
+        fn();
+        const item = document.createElement('div');
+        item.className = 'test-item passed';
+        item.innerHTML = `<span class="pass">✓ PASS</span>: ${name}`;
+        resultsDiv.appendChild(item);
+        passed++;
+      } catch (e) {
+        const item = document.createElement('div');
+        item.className = 'test-item failed';
+        item.innerHTML = `<span class="fail">✗ FAIL</span>: ${name}<br><small>${e.message}</small>`;
+        resultsDiv.appendChild(item);
+        failed++;
+      }
+    }
+
+    function assert(condition, message) {
+      if (!condition) {
+        throw new Error(message || 'Assertion failed');
+      }
+    }
+
+    // Sample EDI with standard delimiters (ISA with * as element separator, ~ as terminator, : as component sep)
+    // ISA is exactly 106 characters (positions 0-105)
+    const sampleEdiStandard = `ISA*00*          *00*          *ZZ*SENDERID1234567*ZZ*RECEIVERID123456*201231*1200*U*00401*000000001*0*P*:~GS*HP*APPSENDER*APPRECEIVER*20201231*1200*1*X*004010~ST*834*0001*005010X220~BGN*00*123456*20201231*1200*ACT*1~REF*0F*FILE123~DTP*356*D8*20201201~NM1*IL*1*LASTNAME*FIRSTNAME~SE*9*0001~GE*1*1~IEA*1*000000001~`;
+
+    // Sample EDI with non-standard delimiters (^ as element separator, ! as terminator, | as component sep)
+    // ISA is exactly 106 characters with ^ as element separator and | as component separator
+    const sampleEdiNonStandard = `ISA^00^          ^00^          ^ZZ^SENDERID1234567^ZZ^RECEIVERID123456^201231^1200^U^00401^000000001^0^P^|!GS^HP^APPSENDER^APPRECEIVER^20201231^1200^1^X^004010!ST^834^0001^005010X220!SE^5^0001!GE^1^1!IEA^1^000000001!`;
+
+    // Sample EDI with no ISA segment (should fall back to defaults)
+    const sampleEdiNoISA = `GS*HP*APPSENDER*APPRECEIVER*20201231*1200*1*X*004010~ST*834*0001*005010X220~NM1*IL*1*LASTNAME*FIRSTNAME~SE*4*0001~GE*1*1~`;
+
+    // Test 1: Correct segment count with standard delimiters
+    test('Segment count with standard delimiters', () => {
+      const result = formatEdi(sampleEdiStandard);
+      // Count: ISA, GS, ST, BGN, REF, DTP, NM1, SE, GE, IEA = 10 segments
+      assert(result.segmentCount === 10, `Expected 10 segments, got ${result.segmentCount}`);
+    });
+
+    // Test 2: Correct delimiter detection from ISA with non-default characters
+    test('Detect non-standard delimiters from ISA', () => {
+      const delim = detectDelimiters(sampleEdiNonStandard);
+      assert(delim.elementSeparator === '^', `Expected ^ as element separator, got ${delim.elementSeparator}`);
+      assert(delim.segmentTerminator === '!', `Expected ! as segment terminator, got ${delim.segmentTerminator}`);
+      assert(delim.componentSeparator === '|', `Expected | as component separator, got ${delim.componentSeparator}`);
+    });
+
+    // Test 3: Segment count with non-standard delimiters
+    test('Segment count with non-standard delimiters', () => {
+      const result = formatEdi(sampleEdiNonStandard);
+      // Count: ISA, GS, ST, SE, GE, IEA = 6 segments
+      assert(result.segmentCount === 6, `Expected 6 segments, got ${result.segmentCount}`);
+    });
+
+    // Test 4: Fallback to defaults when no ISA segment
+    test('Fallback delimiters when no ISA segment', () => {
+      const delim = detectDelimiters(sampleEdiNoISA);
+      assert(delim.elementSeparator === '*', `Expected * as fallback element separator, got ${delim.elementSeparator}`);
+      assert(delim.segmentTerminator === '~', `Expected ~ as fallback segment terminator, got ${delim.segmentTerminator}`);
+      assert(delim.componentSeparator === ':', `Expected : as fallback component separator, got ${delim.componentSeparator}`);
+    });
+
+    // Test 5: Formatting produces one segment per line
+    test('Formatting produces one segment per line', () => {
+      const result = formatEdi(sampleEdiStandard);
+      const lines = result.formatted.trim().split('\n');
+      assert(lines.length === 10, `Expected 10 lines, got ${lines.length}`);
+      // Each line should end with ~
+      lines.forEach((line, idx) => {
+        assert(line.endsWith('~'), `Line ${idx} does not end with ~: ${line}`);
+      });
+    });
+
+    // Test 6: Empty input handling
+    test('Empty input returns 0 segments', () => {
+      const result = formatEdi('');
+      assert(result.segmentCount === 0, `Expected 0 segments for empty input, got ${result.segmentCount}`);
+      assert(result.formatted === '', `Expected empty formatted output`);
+    });
+
+    // Test 7: ISA segment detection with exactly 107 characters
+    test('ISA segment detection with exact length', () => {
+      const shortISA = `ISA*00*          *00*          *ZZ*SENDER ID     *ZZ*RECEIVER ID   *201231*1200*U*00401*000000001*0*P*:~`;
+      const delim = detectDelimiters(shortISA);
+      assert(delim.elementSeparator === '*', `Element separator should be detected`);
+      assert(delim.segmentTerminator === '~', `Segment terminator should be detected`);
+    });
+
+    // Test 8: Get segment ID from formatted output
+    test('Extract segment ID from line', () => {
+      const result = formatEdi(sampleEdiStandard);
+      const firstLine = result.formatted.split('\n')[0];
+      const segId = getSegmentId(firstLine, '*');
+      assert(segId === 'ISA', `Expected ISA, got ${segId}`);
+    });
+
+    // EDI to JSON conversion tests
+
+    // Helper function for deep diff
+    function deepDiffCheck(actual, expected, path = '') {
+      const diffs = [];
+
+      if (typeof actual !== typeof expected) {
+        diffs.push(`${path}: type mismatch`);
+        return diffs;
+      }
+
+      if (Array.isArray(actual) !== Array.isArray(expected)) {
+        diffs.push(`${path}: array mismatch`);
+        return diffs;
+      }
+
+      if (typeof actual !== 'object' || actual === null) {
+        if (actual !== expected) {
+          diffs.push(`${path}: "${actual}" != "${expected}"`);
+        }
+        return diffs;
+      }
+
+      const actualKeys = Object.keys(actual);
+      const expectedKeys = Object.keys(expected);
+
+      for (const key of expectedKeys) {
+        const subPath = path ? `${path}.${key}` : key;
+        if (!(key in actual)) {
+          diffs.push(`${subPath}: missing`);
+        } else {
+          diffs.push(...deepDiffCheck(actual[key], expected[key], subPath));
+        }
+      }
+
+      return diffs;
+    }
+
+    // Test 9: EDI to JSON basic structure
+    test('EDI to JSON produces correct envelope structure', () => {
+      const json = ediToJson(sampleEdiStandard);
+      assert(Array.isArray(json), 'Result should be an array');
+      assert(json.length > 0, 'Result array should not be empty');
+      const envelope = json[0];
+      assert(envelope.SegmentDelimiter === '~', 'SegmentDelimiter should be ~');
+      assert(envelope.DataElementDelimiter === '*', 'DataElementDelimiter should be *');
+      assert(Array.isArray(envelope.Groups), 'Groups should be an array');
+      assert(Array.isArray(envelope.IEATrailers), 'IEATrailers should be an array');
+      assert(envelope.ISA, 'ISA should be present');
+    });
+
+    // Test 10: 835 transaction processing
+    test('835 transaction uses schema for field naming', () => {
+      const test835 = `ISA*00*          *00*          *01*10158          *ZZ*VA66           *201022*0137*^*00501*202010220*0*P*:~
+GS*HN*PHICURE*VA66*20231117*0137*202010220*X*005010X214~
+ST*835*000000001~
+BPR*H*0*C*NON************20250101~
+SE*4*000000001~
+GE*1*202010220~
+IEA*1*202010220~`;
+      const json = ediToJson(test835);
+      const trans = json[0].Groups[0].Transactions[0];
+      assert(trans.BPR_FinancialInformation, 'BPR should use schema key');
+      assert(trans.BPR_FinancialInformation.TransactionHandlingCode_01 === 'H', 'Field should use schema naming');
+    });
+
+    // Test 11: Non-835 uses positional keys
+    test('Non-835 transaction uses positional keys', () => {
+      const testNon835 = `ISA*00*          *00*          *01*10158          *ZZ*VA66           *201022*0137*^*00501*202010220*0*P*:~
+GS*HP*SENDER*RECEIVER*20201231*1200*1*X*004010~
+ST*834*0001~
+BGN*00*123456~
+SE*3*0001~
+GE*1*1~
+IEA*1*202010220~`;
+      const json = ediToJson(testNon835);
+      const trans = json[0].Groups[0].Transactions[0];
+      assert(trans.BGN && trans.BGN['01'] === '00', 'Non-835 should use positional keys');
+    });
+
+    // Test 12: Envelope control number consistency
+    test('Envelope control numbers are consistent', () => {
+      const json = ediToJson(sampleEdiStandard);
+      const envelope = json[0];
+      const trans = envelope.Groups[0].Transactions[0];
+      assert(trans.ST['02'] === trans.SE['02'], 'ST02 should match SE02');
+      assert(envelope.Groups[0].GS.GroupControlNumber_6 === envelope.Groups[0].GETrailers[0].GroupControlNumber_2, 'GS06 should match GE02');
+      assert(envelope.ISA.InterchangeControlNumber_13 === envelope.IEATrailers[0].InterchangeControlNumber_2, 'ISA13 should match IEA02');
+    });
+
+    // Display summary
+    setTimeout(() => {
+      const summary = document.createElement('div');
+      summary.className = 'summary';
+      const passClass = failed === 0 ? 'pass' : 'fail';
+      summary.innerHTML = `<span class="${passClass}">${passed} passed, ${failed} failed</span>`;
+      resultsDiv.appendChild(summary);
+    }, 0);
+  </script>
+</body>
+</html>
