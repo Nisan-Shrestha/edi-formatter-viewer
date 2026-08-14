@@ -288,8 +288,9 @@ function ediToJson(text) {
       const ieaKeys = ['NumberOfIncludedGroups_1', 'InterchangeControlNumber_2'];
       envelope.IEATrailers.push(buildEnvelopeKeys(elements.slice(1), ieaKeys));
     } else if (segmentId === 'ST') {
+      const stKeys = ['TransactionSetIdentifierCode_01', 'TransactionSetControlNumber_02'];
       currentTransaction = {
-        ST: buildPositionalKeys(elements.slice(1))
+        ST: buildEnvelopeKeys(elements.slice(1), stKeys)
       };
       is835 = elements[1] === '835';
       currentGroup.Transactions.push(currentTransaction);
@@ -299,7 +300,18 @@ function ediToJson(text) {
       currentLoop2100 = null;
       currentLoop2110 = null;
     } else if (segmentId === 'SE') {
-      currentTransaction.SE = buildPositionalKeys(elements.slice(1));
+      const seKeys = ['NumberofIncludedSegments_01', 'TransactionSetControlNumber_02'];
+      currentTransaction.SE = buildEnvelopeKeys(elements.slice(1), seKeys);
+    } else if (segmentId === 'N3') {
+      const schemaEntry = is835 && schema && schema['N3'];
+      const n3Obj = schemaEntry ? buildSchemaSegment('N3', elements.slice(1), schemaEntry) : buildPositionalKeys(elements.slice(1));
+      if (currentLoop1000A) currentLoop1000A.N3_PayerAddress = n3Obj;
+      else if (currentLoop1000B) currentLoop1000B.N3_PayeeAddress = n3Obj;
+    } else if (segmentId === 'N4') {
+      const schemaEntry = is835 && schema && schema['N4'];
+      const n4Obj = schemaEntry ? buildSchemaSegment('N4', elements.slice(1), schemaEntry) : buildPositionalKeys(elements.slice(1));
+      if (currentLoop1000A) currentLoop1000A.N4_PayerCity_State_ZIPCode = n4Obj;
+      else if (currentLoop1000B) currentLoop1000B.N4_PayeeCity_State_ZIPCode = n4Obj;
     } else if (segmentId === 'N1') {
       // Start of N1 loop
       const n1Type = elements[1];
@@ -365,6 +377,28 @@ function ediToJson(text) {
         SVC_ServicePaymentInformation: svcObj
       };
       currentLoop2100.Loop2110.push(currentLoop2110);
+    } else if (segmentId === 'CAS') {
+      // CAS dispatch based on context (claim-level vs service-level)
+      const schemaEntry = is835 && schema && schema['CAS'];
+      const casObj = schemaEntry ? buildSchemaSegment('CAS', elements.slice(1), schemaEntry) : buildPositionalKeys(elements.slice(1));
+
+      addSegmentToContainer('CAS', casObj, {
+        keyPrefix: currentLoop2110 ? 'CAS_ServiceAdjustment' : 'CAS_ClaimsAdjustment',
+        array: true
+      });
+    } else if (segmentId === 'PLB') {
+      // Transaction-trailer segment, not part of any claim loop - reset loop context
+      currentLoop1000A = null;
+      currentLoop1000B = null;
+      currentLoop2000 = null;
+      currentLoop2100 = null;
+      currentLoop2110 = null;
+      const schemaEntry = is835 && schema && schema['PLB'];
+      const plbObj = schemaEntry ? buildSchemaSegment('PLB', elements.slice(1), schemaEntry) : buildPositionalKeys(elements.slice(1));
+      if (!currentTransaction.PLB_ProviderAdjustment) {
+        currentTransaction.PLB_ProviderAdjustment = [];
+      }
+      currentTransaction.PLB_ProviderAdjustment.push(plbObj);
     } else {
       // Generic segment handling
       const schemaEntry = is835 && schema && schema[segmentId];

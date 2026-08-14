@@ -3,7 +3,8 @@
  * Defines segment structure and field mappings for Health Care Claim Payment/Advice
  */
 
-// TR3 element positions best-effort — verify against official 005010X221A1 PDF before relying on exact field names
+// BPR positions 5-15 use placeholder names, low priority
+// Other field names sourced from Signetic edi-schema TS package (authoritative TR3 reference)
 const X12_835_SCHEMA = {
   // Header segments
   'BPR': {
@@ -67,19 +68,41 @@ const X12_835_SCHEMA = {
     qualifierField: 0,
     qualifiers: {
       '405': { keyPrefix: 'DTM_ProductionDate', wrapper: null },
-      '232': { keyPrefix: 'DTM_ClaimStatementPeriodStart', wrapper: null },
-      '233': { keyPrefix: 'DTM_ClaimStatementPeriodEnd', wrapper: null },
-      '050': { keyPrefix: 'DTM_ClaimReceivedDate', wrapper: null },
-      '036': { keyPrefix: 'DTM_ClaimExpirationDate', wrapper: null },
+      '232': { keyPrefix: 'DTM_StatementFromorToDate', wrapper: 'AllDTM', array: true },
+      '233': { keyPrefix: 'DTM_StatementFromorToDate', wrapper: 'AllDTM', array: true },
+      '050': { keyPrefix: 'DTM_ClaimReceivedDate', wrapper: 'AllDTM' },
+      '036': { keyPrefix: 'DTM_CoverageExpirationDate', wrapper: 'AllDTM' },
       '472': { keyPrefix: 'DTM_ServiceDate', wrapper: null, array: true }
     },
     defaultKeyPrefix: 'DTM_',
     defaultWrapper: null
   },
   'CUR': {
-    name: 'Currency',
-    fields: ['EntityIdentifierCode', 'CurrencyCode'],
-    keyPrefix: 'CUR_Currency'
+    name: 'ForeignCurrencyInformation',
+    fields: [
+      'EntityIdentifierCode',
+      'CurrencyCode',
+      'ExchangeRate',
+      'EntityIdentifierCode',
+      'CurrencyCode',
+      'CurrencyMarketExchangeCode',
+      'DateTimeQualifier',
+      'Date',
+      'Time',
+      'DateTimeQualifier',
+      'Date',
+      'Time',
+      'DateTimeQualifier',
+      'Date',
+      'Time',
+      'DateTimeQualifier',
+      'Date',
+      'Time',
+      'DateTimeQualifier',
+      'Date',
+      'Time'
+    ],
+    keyPrefix: 'CUR_ForeignCurrencyInformation'
   },
 
   // N1 and related (loop contexts)
@@ -95,8 +118,8 @@ const X12_835_SCHEMA = {
   },
   'N3': {
     name: 'Address',
-    fields: ['ResponseContactAddressLine', 'ResponseContactAddressLine'],
-    keyPrefix: 'N3_PayerAddress'
+    fields: ['ResponseContactAddressLine', 'ResponseContactAddressLine']
+    // keyPrefix intentionally omitted - N3 label depends on Loop1000A vs Loop1000B context, see edi-json.js
   },
   'N4': {
     name: 'CityStateZip',
@@ -104,8 +127,8 @@ const X12_835_SCHEMA = {
       'AdditionalPatientInformationContactCityName',
       'AdditionalPatientInformationContactStateCode',
       'AdditionalPatientInformationContactPostalZoneorZIPCode'
-    ],
-    keyPrefix: 'N4_PayerCity_State_ZIPCode'
+    ]
+    // keyPrefix intentionally omitted - N4 label depends on Loop1000A vs Loop1000B context, see edi-json.js
   },
   'PER': {
     name: 'Contact',
@@ -114,20 +137,27 @@ const X12_835_SCHEMA = {
       'ResponseContactName',
       'CommunicationNumberQualifier',
       'ResponseContactCommunicationNumber',
-      'CommunicationNumberQualifier2',
-      'ResponseContactCommunicationNumber2'
+      'CommunicationNumberQualifier',
+      'ResponseContactCommunicationNumber'
     ],
     qualifierField: 0,
     qualifiers: {
       'CX': { keyPrefix: 'PER_PayerBusinessContactInformation', wrapper: 'AllPER' },
-      'BL': { keyPrefix: 'PER_PayerTechnicalContactInformation', wrapper: 'AllPER', array: true }
+      'BL': { keyPrefix: 'PER_PayerTechnicalContactInformation', wrapper: 'AllPER', array: true },
+      'IC': { keyPrefix: 'PER_PayerWEBSite', wrapper: 'AllPER' }
     },
     defaultKeyPrefix: 'PER_',
     defaultWrapper: 'AllPER'
   },
   'RDM': {
     name: 'RemittanceDeliveryMethod',
-    fields: ['ReportTransmissionCode', 'Name', 'CommunicationNumber'],
+    fields: [
+      'RemittanceDeliveryMethodCode',
+      'PremiumReceiversLastorOrganizationName',
+      'PremiumReceiversCommunicationNumber',
+      'ReferenceIdentifier',
+      'ReferenceIdentifier'
+    ],
     keyPrefix: 'RDM_RemittanceDeliveryMethod'
   },
 
@@ -142,25 +172,25 @@ const X12_835_SCHEMA = {
     fields: [
       'ProviderIdentifier',
       'FacilityTypeCode',
-      'AdjudicationOrAdjustmentIndicator',
-      'ReferralIndicator',
-      'OutsideLabIndicator',
-      'LevelofCareCode',
-      'ClaimFrequencyTypeCode',
-      'PatientStatusCode',
-      'ClaimSubmissionReasonCode',
-      'DelayReasonCode',
+      'FiscalPeriodDate',
+      'TotalClaimCount',
       'TotalClaimChargeAmount',
-      'TotalCoveredChargeAmount',
-      'TotalNoncoveredChargeAmount',
-      'TotalDeniedChargeAmount',
-      'TotalProviderPaymentAmount',
-      'InterestAmount',
-      'TotalContractualAdjustmentAmount',
-      'TotalGrammRudmanReductionAmount',
+      'MonetaryAmount',
+      'MonetaryAmount',
+      'MonetaryAmount',
+      'MonetaryAmount',
+      'MonetaryAmount',
+      'MonetaryAmount',
+      'MonetaryAmount',
       'TotalMSPPayerAmount',
-      'TotalBloodDeductibleAmount',
-      'TotalNonPayableProfessionalComponentAmount',
+      'MonetaryAmount',
+      'TotalNonLabChargeAmount',
+      'MonetaryAmount',
+      'TotalHCPCSReportedChargeAmount',
+      'TotalHCPCSPayableAmount',
+      'MonetaryAmount',
+      'TotalProfessionalComponentAmount',
+      'TotalMSPPatientLiabilityMetAmount',
       'TotalPatientReimbursementAmount',
       'TotalPIPClaimCount',
       'TotalPIPAdjustmentAmount'
@@ -170,14 +200,25 @@ const X12_835_SCHEMA = {
   'TS2': {
     name: 'ProviderSupplementalSummaryInformation',
     fields: [
-      'DrugPayableAmount',
-      'HCPCSPayableAmount',
-      'PPSEquivalentAverageChargeAmount',
-      'PPSFlatRateChargeAmount',
-      'ClaimESRDPaymentAmount',
-      'NonLabChargeAmount',
-      'FederalSpecializedProgram',
-      'APCIndicator'
+      'TotalDRGAmount',
+      'TotalFederalSpecificAmount',
+      'TotalHospitalSpecificAmount',
+      'TotalDisproportionateShareAmount',
+      'TotalCapitalAmount',
+      'TotalIndirectMedicalEducationAmount',
+      'TotalOutlierDayCount',
+      'TotalDayOutlierAmount',
+      'TotalCostOutlierAmount',
+      'AverageDRGLengthofStay',
+      'TotalDischargeCount',
+      'TotalCostReportDayCount',
+      'TotalCoveredDayCount',
+      'TotalNoncoveredDayCount',
+      'TotalMSPPassThroughAmount',
+      'AverageDRGweight',
+      'TotalPPSCapitalFSPDRGAmount',
+      'TotalPPSCapitalHSPDRGAmount',
+      'TotalPPSDSHDRGAmount'
     ],
     keyPrefix: 'TS2_ProviderSupplementalSummaryInformation'
   },
@@ -197,38 +238,37 @@ const X12_835_SCHEMA = {
       'DiagnosisRelatedGroupDRGCode',
       'DiagnosisRelatedGroupDRGWeight',
       'DischargeFraction',
-      'LengthOfStayCount',
-      'LevelofCareCode',
-      'SameDayServiceIndicator'
+      'YesNoConditionorResponseCode'
     ],
     keyPrefix: 'CLP_ClaimPaymentInformation'
   },
   'MIA': {
     name: 'InpatientAdjudicationInformation',
     fields: [
-      'LifetimeAcuteCareDaysCount',
-      'LifetimeQualifyingStayDaysCount',
-      'NonQualifyingStayDaysCount',
-      'CoveredDaysCount',
-      'CoinsuranceDaysCount',
-      'DeductibleDaysCount',
-      'CoinsurancePenetrationDaysCount',
-      'ExtendedAfterCovenantIndicator',
-      'NonCoveredDaysCount',
-      'DayOutOfThirtyDaysCount',
-      'AccumulatedLifetimeBenefitAmount',
-      'LifetimeBenefitDaysCount',
+      'CoveredDaysorVisitsCount',
+      'MonetaryAmount',
+      'LifetimePsychiatricDaysCount',
       'ClaimDRGAmount',
-      'ClaimPassThroughPerDiemAmount',
-      'ClaimCompoundedPerDiemAmount',
-      'EstimatedResponsibilityAmount',
-      'InpatientAdjudicationIndicator',
-      'AdmissionTypeCode',
-      'AdmissionSourceCode',
-      'PatientStatusCode',
-      'DischargeStatusCode',
-      'DeathIndicator',
-      'CoinsuranceResponsibilityIndicator'
+      'ClaimPaymentRemarkCode',
+      'ClaimDisproportionateShareAmount',
+      'ClaimMSPPassthroughAmount',
+      'ClaimPPSCapitalAmount',
+      'PPSCapitalFSPDRGAmount',
+      'PPSCapitalHSPDRGAmount',
+      'PPSCapitalDSHDRGAmount',
+      'OldCapitalAmount',
+      'PPSCapitalIMEamount',
+      'PPSOperatingHospitalSpecificDRGAmount',
+      'CostReportDayCount',
+      'PPSOperatingFederalSpecificDRGAmount',
+      'ClaimPPSCapitalOutlierAmount',
+      'ClaimIndirectTeachingAmount',
+      'NonpayableProfessionalComponentAmount',
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'PPSCapitalExceptionAmount'
     ],
     keyPrefix: 'MIA_InpatientAdjudicationInformation'
   },
@@ -237,18 +277,18 @@ const X12_835_SCHEMA = {
     fields: [
       'ReimbursementRate',
       'HCPCSPayableAmount',
-      'ClaimESRDPaymentAmount',
-      'RemoteServiceIndicatorCode',
-      'RemoteServiceRemarkCode',
-      'RemoteServiceRemarkCode2',
-      'NonPayableProfessionalComponentIndicatorCode',
-      'NonPayableProfessionalComponentRemarkCode',
-      'NonPayableProfessionalComponentAmount'
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'ClaimPaymentRemarkCode',
+      'MonetaryAmount',
+      'NonPayableProfessionalComponentBilledAmount'
     ],
     keyPrefix: 'MOA_OutpatientAdjudicationInformation'
   },
   'NM1': {
-    name: 'PatientName',
+    name: 'IndividualOrOrganizationalName',
     fields: [
       'EntityIdentifierCode',
       'EntityTypeQualifier',
@@ -256,12 +296,22 @@ const X12_835_SCHEMA = {
       'ResponseContactFirstName',
       'ResponseContactMiddleName',
       'NamePrefix',
-      'NameSuffix',
+      'ResponseContactNameSuffix',
       'IdentificationCodeQualifier',
-      'ResponseContactIdentifier'
+      'ResponseContactIdentifier',
+      'EntityRelationshipCode',
+      'EntityIdentifierCode',
+      'NameLastorOrganizationName'
     ],
-    keyPrefix: 'NM1_PatientName',
-    wrapper: 'AllNM1'
+    qualifierField: 0,
+    qualifiers: {
+      'QC': { keyPrefix: 'NM1_PatientName', wrapper: 'AllNM1' },
+      'IL': { keyPrefix: 'NM1_InsuredName', wrapper: 'AllNM1' },
+      '74': { keyPrefix: 'NM1_CorrectedPatient_InsuredName', wrapper: 'AllNM1' },
+      '82': { keyPrefix: 'NM1_ServiceProviderName', wrapper: 'AllNM1' }
+    },
+    defaultKeyPrefix: 'NM1_',
+    defaultWrapper: 'AllNM1'
   },
   'AMT': {
     name: 'Amount',
@@ -285,12 +335,15 @@ const X12_835_SCHEMA = {
       'CompositeMedicalProcedureIdentifier',
       'LineItemChargeAmount',
       'MonetaryAmount',
-      'UnitsofServiceCount',
-      'UnitsofServiceCount2',
-      'UnitofMeasurementCode',
-      'UnitsofServiceCount3'
+      'RevenueCode',
+      'Quantity',
+      'CompositeMedicalProcedureIdentifier',
+      'UnitsofServiceCount'
     ],
-    composite: { 0: { subFields: ['ProductorServiceIDQualifier', 'ProcedureCode', 'ProcedureModifier'] } },
+    composite: {
+      0: { subFields: ['ProductorServiceIDQualifier', 'ProcedureCode', 'ProcedureModifier', 'ProcedureModifier', 'ProcedureModifier', 'ProcedureModifier', 'Description', 'ProductServiceID'] },
+      5: { subFields: ['ProductorServiceIDQualifier', 'ProcedureCode', 'ProcedureModifier', 'ProcedureModifier', 'ProcedureModifier', 'ProcedureModifier', 'Description', 'ProductServiceID'] }
+    },
     keyPrefix: 'SVC_ServicePaymentInformation'
   },
   'CAS': {
@@ -299,12 +352,22 @@ const X12_835_SCHEMA = {
       'ClaimAdjustmentGroupCode',
       'AdjustmentReasonCode',
       'AdjustmentAmount',
-      'RemarkCode',
-      'AdjustmentReasonCode2',
-      'AdjustmentAmount2',
-      'RemarkCode2',
-      'AdjustmentReasonCode3',
-      'AdjustmentAmount3'
+      'Quantity',
+      'AdjustmentReasonCode',
+      'AdjustmentAmount',
+      'Quantity',
+      'AdjustmentReasonCode',
+      'AdjustmentAmount',
+      'Quantity',
+      'AdjustmentReasonCode',
+      'AdjustmentAmount',
+      'Quantity',
+      'AdjustmentReasonCode',
+      'AdjustmentAmount',
+      'Quantity',
+      'AdjustmentReasonCode',
+      'AdjustmentAmount',
+      'Quantity'
     ],
     keyPrefix: 'CAS_ServiceAdjustment',
     array: true
@@ -323,24 +386,32 @@ const X12_835_SCHEMA = {
     keyPrefix: 'SE_'
   },
   'PLB': {
-    name: 'ProviderLevelAdjustment',
+    name: 'ProviderAdjustment',
     fields: [
       'ProviderIdentifier',
       'FiscalPeriodDate',
-      'AdjustmentReasonCode',
-      'AdjustmentAmount',
-      'AdjustmentReasonCode2',
-      'AdjustmentAmount2',
-      'AdjustmentReasonCode3',
-      'AdjustmentAmount3',
-      'AdjustmentReasonCode4',
-      'AdjustmentAmount4',
-      'AdjustmentReasonCode5',
-      'AdjustmentAmount5',
-      'AdjustmentReasonCode6',
-      'AdjustmentAmount6'
+      'AdjustmentIdentifier',
+      'ProviderAdjustmentAmount',
+      'AdjustmentIdentifier',
+      'ProviderAdjustmentAmount',
+      'AdjustmentIdentifier',
+      'ProviderAdjustmentAmount',
+      'AdjustmentIdentifier',
+      'ProviderAdjustmentAmount',
+      'AdjustmentIdentifier',
+      'ProviderAdjustmentAmount',
+      'AdjustmentIdentifier',
+      'ProviderAdjustmentAmount'
     ],
-    keyPrefix: 'PLB_ProviderLevelAdjustment',
+    composite: {
+      2: { subFields: ['AdjustmentReasonCode', 'ProviderAdjustmentIdentifier'] },
+      4: { subFields: ['AdjustmentReasonCode', 'ProviderAdjustmentIdentifier'] },
+      6: { subFields: ['AdjustmentReasonCode', 'ProviderAdjustmentIdentifier'] },
+      8: { subFields: ['AdjustmentReasonCode', 'ProviderAdjustmentIdentifier'] },
+      10: { subFields: ['AdjustmentReasonCode', 'ProviderAdjustmentIdentifier'] },
+      12: { subFields: ['AdjustmentReasonCode', 'ProviderAdjustmentIdentifier'] }
+    },
+    keyPrefix: 'PLB_ProviderAdjustment',
     array: true
   }
 };
