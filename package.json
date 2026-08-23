@@ -1,0 +1,12 @@
+{
+  "name": "edi-formatter",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.x"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node test/run-golden.js",
+    "test:update": "tsc && node test/run-golden.js --update"
+  }
+}

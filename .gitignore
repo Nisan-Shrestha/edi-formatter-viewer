@@ -1,0 +1,9 @@
+node_modules/
+*.tsbuildinfo
+.DS_Store
+*.log
+.env
+.env.*
+.claude
+
+# dist/ is deliberately tracked: the app is deployed as static files with no build step.

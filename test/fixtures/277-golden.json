@@ -1,0 +1,276 @@
+{
+  "SegmentDelimiter": "~",
+  "DataElementDelimiter": "*",
+  "ISA": {
+    "AuthorizationInformationQualifier_1": "00",
+    "AuthorizationInformation_2": "          ",
+    "SecurityInformationQualifier_3": "00",
+    "SecurityInformation_4": "          ",
+    "SenderIDQualifier_5": "ZZ",
+    "InterchangeSenderID_6": "PAYER000000000000",
+    "ReceiverIDQualifier_7": "ZZ",
+    "InterchangeReceiverID_8": "RECEIVER000000000000",
+    "InterchangeDate_9": "240101",
+    "InterchangeTime_10": "0000",
+    "InterchangeControlStandardsIdentifier_11": "U",
+    "InterchangeControlVersionNumber_12": "00501",
+    "InterchangeControlNumber_13": "000000001",
+    "AcknowledgementRequested_14": "0",
+    "UsageIndicator_15": "P",
+    "ComponentElementSeparator_16": ":"
+  },
+  "Groups": [
+    {
+      "GS": {
+        "CodeIdentifyingInformationType_1": "HN",
+        "SenderIDCode_2": "PAYER",
+        "ReceiverIDCode_3": "RECEIVER",
+        "Date_4": "20240101",
+        "Time_5": "0000",
+        "GroupControlNumber_6": "1",
+        "TransactionTypeCode_7": "X",
+        "VersionAndRelease_8": "005010X212"
+      },
+      "Transactions": [
+        {
+          "ST": {
+            "TransactionSetIdentifierCode_01": "277",
+            "TransactionSetControlNumber_02": "000000001"
+          },
+          "BHT_BeginningOfHierarchicalTransaction": {
+            "HierarchicalStructureCode_01": "0019",
+            "TransactionSetPurposeCode_02": "01",
+            "SubmitterTransactionIdentifier_03": "20240101001",
+            "TransactionSetCreationDate_04": "20240101",
+            "TransactionSetCreationTime_05": "1200",
+            "TransactionTypeCode_06": "CH"
+          },
+          "Loop2000A": [
+            {
+              "HL_InformationSourceLevel": {
+                "HierarchicalIDNumber_01": "1",
+                "HierarchicalLevelCode_03": "20"
+              },
+              "Loop2100A": {
+                "NM1_PayerName": {
+                  "EntityIdentifierCode_01": "41",
+                  "EntityTypeQualifier_02": "2",
+                  "NameLastOrOrganizationName_03": "PAYER HEALTH PLAN",
+                  "IdentificationCodeQualifier_08": "ED",
+                  "IdentificationCode_09": "PAYER123"
+                },
+                "PER_PayerContactInformation": {
+                  "ContactFunctionCode_01": "IC",
+                  "Name_02": "PAYER CONTACT",
+                  "CommunicationNumberQualifier_03": "TE",
+                  "CommunicationNumber_04": "8005551212"
+                }
+              },
+              "Loop2000B": [
+                {
+                  "HL_InformationReceiverLevel": {
+                    "HierarchicalIDNumber_01": "2",
+                    "HierarchicalParentIDNumber_02": "1",
+                    "HierarchicalLevelCode_03": "21"
+                  },
+                  "Loop2100B": {
+                    "NM1_InformationReceiverName": {
+                      "EntityIdentifierCode_01": "40",
+                      "EntityTypeQualifier_02": "2",
+                      "NameLastOrOrganizationName_03": "PROVIDER ORGANIZATION",
+                      "IdentificationCodeQualifier_08": "ED",
+                      "IdentificationCode_09": "PROVIDER456"
+                    }
+                  },
+                  "Loop2200B": {
+                    "TRN_InformationReceiverTraceIdentifier": {
+                      "TraceTypeCode_01": "1",
+                      "CurrentTransactionTraceNumber_02": "TRACE001",
+                      "OriginatingCompanyIdentifier_03": "PAYER123"
+                    },
+                    "STC_InformationReceiverStatusInformation": [
+                      {
+                        "HealthCareClaimStatus_01": {
+                          "HealthCareClaimStatusCategoryCode_01": "1",
+                          "StatusCode_02": "1"
+                        },
+                        "Date_02": "20240101"
+                      }
+                    ]
+                  },
+                  "Loop2000C": [
+                    {
+                      "HL_ServiceProviderLevel": {
+                        "HierarchicalIDNumber_01": "3",
+                        "HierarchicalParentIDNumber_02": "2",
+                        "HierarchicalLevelCode_03": "19"
+                      },
+                      "Loop2100C": {
+                        "NM1_ProviderName": {
+                          "EntityIdentifierCode_01": "1P",
+                          "EntityTypeQualifier_02": "2",
+                          "NameLastOrOrganizationName_03": "MEDICAL GROUP NAME",
+                          "IdentificationCodeQualifier_08": "ED",
+                          "IdentificationCode_09": "MED789"
+                        }
+                      },
+                      "Loop2000D": [
+                        {
+                          "HL_SubscriberLevel": {
+                            "HierarchicalIDNumber_01": "4",
+                            "HierarchicalParentIDNumber_02": "3",
+                            "HierarchicalLevelCode_03": "22"
+                          },
+                          "Loop2100D": {
+                            "NM1_SubscriberName": {
+                              "EntityIdentifierCode_01": "IL",
+                              "EntityTypeQualifier_02": "1",
+                              "NameLastOrOrganizationName_03": "SUBSCRIBER",
+                              "NameFirst_04": "JOHN",
+                              "NameMiddle_05": "M"
+                            }
+                          },
+                          "Loop2200D": [
+                            {
+                              "TRN_ClaimStatusTrackingNumber": {
+                                "TraceTypeCode_01": "1",
+                                "CurrentTransactionTraceNumber_02": "CLAIM001",
+                                "OriginatingCompanyIdentifier_03": "PAYER123"
+                              },
+                              "STC_ClaimLevelStatusInformation": [
+                                {
+                                  "HealthCareClaimStatus_01": {
+                                    "HealthCareClaimStatusCategoryCode_01": "1",
+                                    "StatusCode_02": "1"
+                                  },
+                                  "Date_02": "20240101"
+                                }
+                              ],
+                              "AllREF": {
+                                "REF_PayerClaimControlNumber": {
+                                  "ReferenceIdentificationQualifier_01": "1K",
+                                  "ReferenceIdentification_02": "CLAIM123456"
+                                },
+                                "REF_PatientControlNumber": {
+                                  "ReferenceIdentificationQualifier_01": "EJ",
+                                  "ReferenceIdentification_02": "PAT789"
+                                }
+                              },
+                              "DTP_ClaimServiceDate": {
+                                "DateTimeQualifier_01": "431",
+                                "DateTimePeriodFormatQualifier_02": "D8",
+                                "DateTimePeriod_03": "20240101"
+                              },
+                              "Loop2220D": [
+                                {
+                                  "SVC_ServiceLineInformation": {
+                                    "CompositeMedicalProcedureIdentifier_01": {
+                                      "ProductorServiceIDQualifier_01": "HC^99213"
+                                    },
+                                    "LineItemChargeAmount_02": "100.00",
+                                    "MonetaryAmount_03": "100.00",
+                                    "RevenueCode_04": "0001",
+                                    "Quantity_05": "1",
+                                    "CompositeMedicalProcedureIdentifier_06": {
+                                      "ProductorServiceIDQualifier_01": "HC^99214"
+                                    },
+                                    "UnitsofServiceCount_07": "1"
+                                  },
+                                  "STC_ServiceLineStatusInformation": [
+                                    {
+                                      "HealthCareClaimStatus_01": {
+                                        "HealthCareClaimStatusCategoryCode_01": "1",
+                                        "StatusCode_02": "1"
+                                      },
+                                      "Date_02": "20240101"
+                                    }
+                                  ],
+                                  "REF_ServiceLineItemIdentification": {
+                                    "ReferenceIdentificationQualifier_01": "LU",
+                                    "ReferenceIdentification_02": "DIAG001"
+                                  },
+                                  "DTP_ServiceLineDate": {
+                                    "DateTimeQualifier_01": "367",
+                                    "DateTimePeriodFormatQualifier_02": "D8",
+                                    "DateTimePeriod_03": "20240101"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "Loop2000E": [
+                            {
+                              "HL_DependentLevel": {
+                                "HierarchicalIDNumber_01": "5",
+                                "HierarchicalParentIDNumber_02": "4",
+                                "HierarchicalLevelCode_03": "23"
+                              },
+                              "Loop2100E": {
+                                "NM1_DependentName": {
+                                  "EntityIdentifierCode_01": "IL",
+                                  "EntityTypeQualifier_02": "1",
+                                  "NameLastOrOrganizationName_03": "DEPENDENT",
+                                  "NameFirst_04": "JANE",
+                                  "NameMiddle_05": "M"
+                                }
+                              },
+                              "Loop2200E": [
+                                {
+                                  "TRN_ClaimStatusTrackingNumber": {
+                                    "TraceTypeCode_01": "1",
+                                    "CurrentTransactionTraceNumber_02": "CLAIM002",
+                                    "OriginatingCompanyIdentifier_03": "PAYER123"
+                                  },
+                                  "STC_ClaimLevelStatusInformation": [
+                                    {
+                                      "HealthCareClaimStatus_01": {
+                                        "HealthCareClaimStatusCategoryCode_01": "1",
+                                        "StatusCode_02": "1"
+                                      },
+                                      "Date_02": "20240101"
+                                    }
+                                  ],
+                                  "AllREF": {
+                                    "REF_PayerClaimControlNumber": {
+                                      "ReferenceIdentificationQualifier_01": "1K",
+                                      "ReferenceIdentification_02": "CLAIM234567"
+                                    }
+                                  },
+                                  "DTP_ClaimServiceDate": {
+                                    "DateTimeQualifier_01": "431",
+                                    "DateTimePeriodFormatQualifier_02": "D8",
+                                    "DateTimePeriod_03": "20240101"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "SE": {
+            "NumberOfIncludedSegments_01": "27",
+            "TransactionSetControlNumber_02": "000000001"
+          }
+        }
+      ],
+      "GETrailers": [
+        {
+          "NumberOfIncludedSets_1": "1",
+          "GroupControlNumber_2": "1"
+        }
+      ]
+    }
+  ],
+  "IEATrailers": [
+    {
+      "NumberOfIncludedGroups_1": "1",
+      "InterchangeControlNumber_2": "000000001"
+    }
+  ]
+}

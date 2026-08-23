@@ -60,9 +60,14 @@
   <h1>EDI Formatter Tests</h1>
   <div id="results" class="results"></div>
 
-  <script src="edi.js"></script>
-  <script src="schema-835.js"></script>
-  <script src="edi-json.js"></script>
+  <script src="dist/schemas/schema-835.js"></script>
+  <script src="dist/schemas/schema-277.js"></script>
+  <script src="dist/schemas/schema-837.js"></script>
+  <script src="dist/schemas/segment-info.js"></script>
+  <script src="dist/core/format.js"></script>
+  <script src="dist/core/tokenize.js"></script>
+  <script src="dist/core/parse.js"></script>
+  <script src="dist/validate/edi-validate.js"></script>
   <script>
     const resultsDiv = document.getElementById('results');
     let passed = 0;
@@ -254,6 +259,31 @@ IEA*1*202010220~`;
       assert(trans.ST['02'] === trans.SE['02'], 'ST02 should match SE02');
       assert(envelope.Groups[0].GS.GroupControlNumber_6 === envelope.Groups[0].GETrailers[0].GroupControlNumber_2, 'GS06 should match GE02');
       assert(envelope.ISA.InterchangeControlNumber_13 === envelope.IEATrailers[0].InterchangeControlNumber_2, 'ISA13 should match IEA02');
+    });
+
+    // Test 13: Validate EDI passes for good file
+    test('Validate EDI passes for well-formed file', () => {
+      const results = validateEdi(sampleEdiStandard);
+      assert(Array.isArray(results), 'validateEdi should return an array');
+      assert(results.length > 0, 'Should have validation results');
+      const requiredCheck = results.find(r => r.id === 'required-segments');
+      assert(requiredCheck && requiredCheck.pass, 'Required segments check should pass');
+    });
+
+    // Test 14: Validate EDI detects missing ISA
+    test('Validate EDI detects missing ISA', () => {
+      const noIsaEdi = `GS*HP*SENDER*RECEIVER*20201231*1200*1*X*004010~ST*834*0001~SE*2*0001~GE*1*1~IEA*1*000000001~`;
+      const results = validateEdi(noIsaEdi);
+      const isaCheck = results.find(r => r.id === 'isa-iea-control');
+      assert(isaCheck && !isaCheck.pass, 'Should fail when ISA is missing');
+    });
+
+    // Test 15: Segment info lookup works
+    test('Segment info lookup works for major segments', () => {
+      assert(typeof SEGMENT_INFO !== 'undefined', 'SEGMENT_INFO should be defined');
+      assert(SEGMENT_INFO['ISA'], 'ISA info should exist');
+      assert(SEGMENT_INFO['CLP'], 'CLP info should exist');
+      assert(SEGMENT_INFO['ISA'].includes('Interchange Control Header'), 'ISA info should have expected content');
     });
 
     // Display summary

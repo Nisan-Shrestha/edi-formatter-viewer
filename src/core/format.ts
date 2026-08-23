@@ -13,11 +13,11 @@
  *   Elements 1-16: ISA data fields
  * Element 16 contains the component separator (first char) and segment terminator (second char)
  *
- * @param {string} text - Raw EDI text
- * @returns {Object} {segmentTerminator, elementSeparator, componentSeparator}
+ * @param text - Raw EDI text
+ * @returns {segmentTerminator, elementSeparator, componentSeparator}
  */
-function detectDelimiters(text) {
-  const defaults = {
+function detectDelimiters(text: string): Delimiters {
+  const defaults: Delimiters = {
     segmentTerminator: '~',
     elementSeparator: '*',
     componentSeparator: ':'
@@ -65,10 +65,10 @@ function detectDelimiters(text) {
 /**
  * Formats EDI text with one segment per line
  *
- * @param {string} text - Raw EDI text (may be one long line)
- * @returns {Object} {formatted: string, segmentCount: number, delimiters: Object}
+ * @param text - Raw EDI text (may be one long line)
+ * @returns {formatted, segmentCount, delimiters}
  */
-function formatEdi(text) {
+function formatEdi(text: string): FormatResult {
   if (!text || text.trim().length === 0) {
     return {
       formatted: '',
@@ -78,14 +78,15 @@ function formatEdi(text) {
   }
 
   const delimiters = detectDelimiters(text);
-  const { segmentTerminator, elementSeparator, componentSeparator } = delimiters;
+  const { segmentTerminator } = delimiters;
 
-  // Split on segment terminator and filter empty segments
-  const segments = text.split(segmentTerminator).filter(seg => seg.trim().length > 0);
+  // Use tokenize to get segments - need cross-file require fallback for Node
+  const tokenizeFn = typeof tokenize !== 'undefined' ? tokenize : require('./tokenize.js').tokenize;
+  const segments = tokenizeFn(text, delimiters);
 
   // Reconstruct with proper line breaks
   // Each line should end with the segment terminator
-  const formatted = segments.map(seg => seg.trim() + segmentTerminator).join('\n');
+  const formatted = segments.map((s: Segment) => s.raw.trim() + segmentTerminator).join('\n');
 
   return {
     formatted,
@@ -96,11 +97,11 @@ function formatEdi(text) {
 
 /**
  * Get the segment ID (first element) from a segment string
- * @param {string} segment - A single segment (may or may not end with terminator)
- * @param {string} elementSeparator - The element separator character
- * @returns {string} The segment ID (e.g., "ISA", "GS", "ST")
+ * @param segment - A single segment (may or may not end with terminator)
+ * @param elementSeparator - The element separator character
+ * @returns The segment ID (e.g., "ISA", "GS", "ST")
  */
-function getSegmentId(segment, elementSeparator) {
+function getSegmentId(segment: string, elementSeparator: string): string {
   if (!segment) return '';
   // Remove trailing terminator if present
   const clean = segment.replace(/[~\n]$/, '');
@@ -108,9 +109,7 @@ function getSegmentId(segment, elementSeparator) {
   return parts[0] || '';
 }
 
-/**
- * Export functions for use in the browser via script tag
- */
+// Export functions for use in the browser via script tag
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = { detectDelimiters, formatEdi, getSegmentId };
 }

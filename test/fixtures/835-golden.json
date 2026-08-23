@@ -1,0 +1,219 @@
+{
+  "SegmentDelimiter": "~",
+  "DataElementDelimiter": "*",
+  "ISA": {
+    "AuthorizationInformationQualifier_1": "00",
+    "AuthorizationInformation_2": "          ",
+    "SecurityInformationQualifier_3": "00",
+    "SecurityInformation_4": "          ",
+    "SenderIDQualifier_5": "01",
+    "InterchangeSenderID_6": "1234567890ABC  ",
+    "ReceiverIDQualifier_7": "01",
+    "InterchangeReceiverID_8": "0987654321DEF  ",
+    "InterchangeDate_9": "200815",
+    "InterchangeTime_10": "1200",
+    "InterchangeControlStandardsIdentifier_11": "^",
+    "InterchangeControlVersionNumber_12": "00501",
+    "InterchangeControlNumber_13": "000000001",
+    "AcknowledgementRequested_14": "1",
+    "UsageIndicator_15": "T",
+    "ComponentElementSeparator_16": ":"
+  },
+  "Groups": [
+    {
+      "GS": {
+        "CodeIdentifyingInformationType_1": "HP",
+        "SenderIDCode_2": "APP1",
+        "ReceiverIDCode_3": "APP2",
+        "Date_4": "20200815",
+        "Time_5": "120000",
+        "GroupControlNumber_6": "000000001",
+        "TransactionTypeCode_7": "X",
+        "VersionAndRelease_8": "005010X221A1"
+      },
+      "Transactions": [
+        {
+          "ST": {
+            "TransactionSetIdentifierCode_01": "835",
+            "TransactionSetControlNumber_02": "000001"
+          },
+          "BPR_FinancialInformation": {
+            "TransactionHandlingCode_01": "DATA",
+            "TotalPremiumPaymentAmount_02": "100000.00",
+            "CreditorDebitFlagCode_03": "C",
+            "PaymentMethodCode_04": "ACH",
+            "OffsetAccount_05": "ACCT",
+            "DepositBankRoutingNumber_06": "021000021",
+            "BankAccountNumber_07": "123456789",
+            "BankAccountTypeCode_08": "C",
+            "OriginatingCompanyIdentifier_09": "ABC123",
+            "OriginatingCompanySupplementalCode_10": "SUPP",
+            "DFIIDNumberQualifier_11": "00",
+            "DFIIDNumber_12": "ROUTING",
+            "AccumulatedMonetaryAmount_13": "ABC123",
+            "LoanTypeCode_14": "LT",
+            "Unknown18_18": "20200815"
+          },
+          "TRN_ReassociationTraceNumber": {
+            "TraceTypeCode_01": "1",
+            "CurrentTransactionTraceNumber_02": "ABC123",
+            "OriginatingCompanyIdentifier_03": "ABC"
+          },
+          "AllREF": {
+            "REF_ReceiverIdentification": {
+              "ReferenceIdentificationQualifier_01": "EV",
+              "ReferenceIdentification_02": "HEADER_REF"
+            }
+          },
+          "AllN1": {
+            "Loop1000A": {
+              "N1_PayerIdentification": {
+                "EntityIdentifierCode_01": "PR",
+                "PremiumPayerName_02": "PAYER INSURANCE CO",
+                "IdentificationCodeQualifier_03": "XX",
+                "IntermediaryBankIdentifier_04": "9876"
+              },
+              "N3_PayerAddress": {
+                "AddressInformation_01": "456 INSURANCE BLVD",
+                "AddressInformation_02": "FLOOR 2"
+              },
+              "N4_PayerCity_State_ZIPCode": {
+                "CityName_01": "ANYTOWN",
+                "StateOrProvinceCode_02": "CA",
+                "PostalCode_03": "90210"
+              }
+            },
+            "Loop1000B": {
+              "N1_PayeeIdentification": {
+                "EntityIdentifierCode_01": "PE",
+                "PremiumPayerName_02": "PAYEE MEDICAL GROUP",
+                "IdentificationCodeQualifier_03": "XX",
+                "IntermediaryBankIdentifier_04": "1234"
+              },
+              "N3_PayeeAddress": {
+                "AddressInformation_01": "123 MEDICAL PLAZA",
+                "AddressInformation_02": "SUITE 100"
+              },
+              "N4_PayeeCity_State_ZIPCode": {
+                "CityName_01": "MEDICALNTOWN",
+                "StateOrProvinceCode_02": "NY",
+                "PostalCode_03": "10001"
+              },
+              "AllPER": {
+                "PER_PayerBusinessContactInformation": {
+                  "ContactFunctionCode_01": "CX",
+                  "Name_02": "JANE SMITH",
+                  "CommunicationNumberQualifier_03": "TE",
+                  "CommunicationNumber_04": "5551234567",
+                  "CommunicationNumberQualifier_05": "EM",
+                  "CommunicationNumber_06": "contact@payee.com"
+                }
+              }
+            }
+          },
+          "Loop2000": [
+            {
+              "LX_HeaderNumber": {
+                "AssignedNumber_01": "1"
+              },
+              "Loop2100": [
+                {
+                  "CLP_ClaimPaymentInformation": {
+                    "PatientControlNumber_01": "CLM001",
+                    "ClaimStatusCode_02": "1",
+                    "TotalClaimChargeAmount_03": "5000.00",
+                    "ClaimPaymentAmount_04": "4500.00",
+                    "PatientResponsibilityAmount_05": "500.00"
+                  },
+                  "Loop2110": [
+                    {
+                      "SVC_ServicePaymentInformation": {
+                        "CompositeMedicalProcedureIdentifier_01": {
+                          "ProductorServiceIDQualifier_01": "HC",
+                          "ProcedureCode_02": "99213"
+                        },
+                        "LineItemChargeAmount_02": "500.00",
+                        "MonetaryAmount_03": "500.00",
+                        "CompositeMedicalProcedureIdentifier_06": {
+                          "ProductorServiceIDQualifier_01": "J0100",
+                          "ProcedureCode_02": "J9020"
+                        }
+                      },
+                      "AllREF": {
+                        "REF_ServiceIdentification": [
+                          {
+                            "ReferenceIdentificationQualifier_01": "BB",
+                            "ReferenceIdentification_02": "SERVICE_BB"
+                          }
+                        ],
+                        "REF_LineItemControlNumber": [
+                          {
+                            "ReferenceIdentificationQualifier_01": "6R",
+                            "ReferenceIdentification_02": "SERVICE_6R"
+                          }
+                        ]
+                      },
+                      "CAS_ServiceAdjustment": [
+                        {
+                          "ClaimAdjustmentGroupCode_01": "CO",
+                          "AdjustmentReasonCode_02": "45",
+                          "AdjustmentAmount_03": "100.00"
+                        }
+                      ]
+                    }
+                  ],
+                  "AllREF": {
+                    "REF_OtherClaimRelatedIdentification": [
+                      {
+                        "ReferenceIdentificationQualifier_01": "BB",
+                        "ReferenceIdentification_02": "CLAIM_BB"
+                      }
+                    ]
+                  },
+                  "CAS_ClaimsAdjustment": [
+                    {
+                      "ClaimAdjustmentGroupCode_01": "CO",
+                      "AdjustmentReasonCode_02": "45",
+                      "AdjustmentAmount_03": "500.00"
+                    }
+                  ],
+                  "MOA_OutpatientAdjudicationInformation": {
+                    "ReimbursementRate_01": "5.50",
+                    "HCPCSPayableAmount_02": "100.00"
+                  }
+                }
+              ]
+            }
+          ],
+          "PLB_ProviderAdjustment": [
+            {
+              "ProviderIdentifier_01": "PROVIDER001",
+              "FiscalPeriodDate_02": "20200815",
+              "AdjustmentIdentifier_03": {
+                "AdjustmentReasonCode_01": "CO",
+                "ProviderAdjustmentIdentifier_02": "45"
+              },
+              "ProviderAdjustmentAmount_04": "100.00"
+            }
+          ],
+          "SE": {
+            "NumberOfIncludedSegments_01": "22",
+            "TransactionSetControlNumber_02": "000001"
+          }
+        }
+      ],
+      "GETrailers": [
+        {
+          "NumberOfIncludedSets_1": "1",
+          "GroupControlNumber_2": "000000001"
+        }
+      ]
+    }
+  ],
+  "IEATrailers": [
+    {
+      "NumberOfIncludedGroups_1": "1",
+      "InterchangeControlNumber_2": "000000001"
+    }
+  ]
+}

@@ -13,57 +13,63 @@
       <p class="subtitle">Format and inspect X12 EDI documents - all processing happens locally in your browser</p>
     </header>
 
-    <div class="panes">
+    <div class="panes" id="panes">
       <!-- Left pane: Input -->
-      <div class="pane">
+      <div class="pane input-pane" id="inputPane">
         <div class="pane-header">Input</div>
         <div class="pane-content">
           <div class="drop-zone" id="dropZone">
-            <div style="margin-bottom: 1rem;">
-              <p>Drag and drop a .edi, .txt, or .x12 file here</p>
-              <p style="font-size: 0.85rem; color: #ccc; margin: 0;">or paste raw EDI text below</p>
+            <div class="drop-zone-copy">
+              <p>Drag and drop an EDI file here, or paste raw text below</p>
+              <p class="drop-zone-hint">Accepts .edi .txt .x12 .835 .837 .277 .276 .997 .999</p>
+              <p class="drop-zone-hint">A synthetic 835 sample is loaded by default &mdash; no real PHI, replace with your own file any time.</p>
             </div>
-            <input type="file" id="fileInput" accept=".edi,.txt,.x12">
+            <input type="file" id="fileInput" accept=".edi,.txt,.x12,.835,.837,.277,.276,.999,.997">
             <label for="fileInput" class="file-label">Choose File</label>
           </div>
-          <textarea id="inputText" placeholder="Paste EDI X12 text here..."></textarea>
+          <div class="controls">
+            <button id="formatBtn" title="Format EDI text in-place">Format</button>
+            <button id="loadSampleBtn" class="btn-ghost" title="Replace the input with a synthetic 835 sample - no real PHI">Load sample</button>
+            <div class="seek-control">
+              <label>
+                <input type="checkbox" id="seekCheckbox" title="Seek JSON line when selecting EDI text">
+                <span>Seek JSON on select</span>
+              </label>
+            </div>
+          </div>
+          <div class="input-highlight-wrap">
+            <div id="inputHighlight" class="input-highlight" aria-hidden="true"></div>
+            <textarea id="inputText" placeholder="Paste EDI X12 text here..."></textarea>
+          </div>
         </div>
       </div>
 
+      <div class="resize-handle" id="resizeHandle" role="separator" aria-orientation="vertical" aria-label="Resize panes" tabindex="0"></div>
+
       <!-- Right pane: Output -->
-      <div class="pane">
+      <div class="pane output-pane">
         <div class="pane-header">
-          <div style="display: flex; align-items: center; gap: 1rem;">
-            <span>Output</span>
-            <div style="display: flex; gap: 0.5rem; border: 1px solid #ddd; border-radius: 3px; background: #fafafa;">
-              <button id="formatViewBtn" class="view-toggle active" data-view="format">Formatted</button>
-              <button id="jsonViewBtn" class="view-toggle" data-view="json">JSON</button>
+          <div class="pane-header-title">Output</div>
+          <div class="pane-header-actions">
+            <div class="view-toggle-group">
+              <button class="view-toggle active" data-view="json">JSON</button>
+              <button class="view-toggle" data-view="tree">Tree</button>
+              <button class="view-toggle" data-view="validate">Validate</button>
+              <button class="view-toggle" data-view="claims">Claims</button>
+            </div>
+            <div class="controls">
+              <label class="wrap-control" title="Wrap long JSON lines, or keep them on one line and scroll horizontally">
+                <input type="checkbox" id="wrapCheckbox" checked>
+                <span>Wrap</span>
+              </label>
+              <button id="copyBtn" class="btn-ghost" title="Copy output to clipboard">Copy</button>
+              <button id="downloadBtn" class="btn-ghost" title="Download output as file">Download</button>
             </div>
           </div>
         </div>
         <div class="pane-content">
-          <div class="controls">
-            <button id="copyBtn" title="Copy output to clipboard">Copy</button>
-            <button id="downloadBtn" title="Download output as file">Download</button>
-          </div>
-
-          <div class="stats">
-            <div class="stat-item">
-              <div class="stat-label">Segments</div>
-              <div class="stat-value" id="segmentCount">0</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-label">Element Sep</div>
-              <div class="stat-value" id="elementSepDisplay">*</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-label">Segment Term</div>
-              <div class="stat-value" id="termDisplay">~</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-label">Component Sep</div>
-              <div class="stat-value" id="componentSepDisplay">:</div>
-            </div>
+          <div class="stats" id="statsDisplay">
+            <span id="segmentCount">0</span> segments · <span id="elementSepDisplay">*</span> elem · <span id="termDisplay">~</span> seg · <span id="componentSepDisplay">:</span> comp
           </div>
 
           <div class="output-text" id="outputText"></div>
@@ -72,187 +78,28 @@
     </div>
 
     <footer>
+      <div class="supported-sets">
+        <strong>Named-field schemas:</strong>
+        <span title="Health Care Claim Payment/Advice - 005010X221A1">835 payment/advice</span>
+        <span title="Health Care Claim Status Response - 005010X212">277 claim status</span>
+        <span title="Health Care Claim - 005010X222A1, partial loop coverage">837 claim <em>partial</em></span>
+        <span class="supported-note">Any other X12 file still gets delimiter detection, formatting, envelope JSON, and validation.</span>
+      </div>
       <div class="privacy-notice">
         <strong>Privacy & Security:</strong> All processing happens entirely in your browser. No data is sent to any server. This tool is safe for files containing PHI or other sensitive information.
       </div>
     </footer>
   </div>
 
-  <script src="edi.js"></script>
-  <script src="schema-835.js"></script>
-  <script src="edi-json.js"></script>
-  <script>
-    // Cache DOM elements
-    const inputText = document.getElementById('inputText');
-    const outputText = document.getElementById('outputText');
-    const segmentCountDisplay = document.getElementById('segmentCount');
-    const elementSepDisplay = document.getElementById('elementSepDisplay');
-    const termDisplay = document.getElementById('termDisplay');
-    const componentSepDisplay = document.getElementById('componentSepDisplay');
-    const copyBtn = document.getElementById('copyBtn');
-    const downloadBtn = document.getElementById('downloadBtn');
-    const fileInput = document.getElementById('fileInput');
-    const dropZone = document.getElementById('dropZone');
-    const formatViewBtn = document.getElementById('formatViewBtn');
-    const jsonViewBtn = document.getElementById('jsonViewBtn');
-
-    // Debounce timer for formatting
-    let formatTimeout;
-    let currentView = 'format';
-
-    // Format and update output when input changes
-    function updateOutput() {
-      const text = inputText.value;
-      const result = formatEdi(text);
-      const sep = result.delimiters.elementSeparator;
-
-      const formattedText = result.formatted
-        .split('\n')
-        .map(line => {
-          const id = getSegmentId(line, sep);
-          const escaped = line.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-          return id ? escaped.replace(id, `<b>${id}</b>`) : escaped;
-        })
-        .join('\n');
-
-      const jsonOutput = JSON.stringify(ediToJson(text), null, 2);
-
-      // Store both outputs and display current view
-      outputText.dataset.formattedHtml = formattedText;
-      outputText.dataset.jsonText = jsonOutput;
-
-      if (currentView === 'format') {
-        outputText.innerHTML = formattedText;
-      } else {
-        outputText.innerHTML = '<pre>' + jsonOutput.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</pre>';
-      }
-
-      segmentCountDisplay.textContent = result.segmentCount;
-      elementSepDisplay.textContent = result.delimiters.elementSeparator;
-      termDisplay.textContent = result.delimiters.segmentTerminator;
-      componentSepDisplay.textContent = result.delimiters.componentSeparator;
-    }
-
-    // Debounced input handler
-    function onInput() {
-      clearTimeout(formatTimeout);
-      formatTimeout = setTimeout(updateOutput, 200);
-    }
-
-    // View toggle
-    formatViewBtn.addEventListener('click', () => {
-      currentView = 'format';
-      formatViewBtn.classList.add('active');
-      jsonViewBtn.classList.remove('active');
-      outputText.innerHTML = outputText.dataset.formattedHtml;
-    });
-
-    jsonViewBtn.addEventListener('click', () => {
-      currentView = 'json';
-      jsonViewBtn.classList.add('active');
-      formatViewBtn.classList.remove('active');
-      outputText.innerHTML = '<pre>' + outputText.dataset.jsonText.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</pre>';
-    });
-
-    // Copy output to clipboard
-    copyBtn.addEventListener('click', () => {
-      let text;
-      if (currentView === 'format') {
-        text = outputText.textContent;
-      } else {
-        text = outputText.dataset.jsonText;
-      }
-      if (!text) {
-        alert('No output to copy');
-        return;
-      }
-      navigator.clipboard.writeText(text).then(() => {
-        const originalText = copyBtn.textContent;
-        copyBtn.textContent = 'Copied!';
-        setTimeout(() => {
-          copyBtn.textContent = originalText;
-        }, 2000);
-      }).catch(() => {
-        alert('Failed to copy to clipboard');
-      });
-    });
-
-    // Download output as file
-    downloadBtn.addEventListener('click', () => {
-      let text;
-      let filename;
-      if (currentView === 'format') {
-        text = outputText.textContent;
-        filename = `edi-formatted-${new Date().toISOString().slice(0, 10)}.txt`;
-      } else {
-        text = outputText.dataset.jsonText;
-        filename = `edi-${new Date().toISOString().slice(0, 10)}.json`;
-      }
-      if (!text) {
-        alert('No output to download');
-        return;
-      }
-      const blob = new Blob([text], { type: 'text/plain' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    });
-
-    // File input change
-    fileInput.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (file) {
-        const reader = new FileReader();
-        reader.onload = (event) => {
-          inputText.value = event.target.result;
-          updateOutput();
-        };
-        reader.readAsText(file);
-      }
-    });
-
-    // Drag and drop support
-    dropZone.addEventListener('click', () => fileInput.click());
-
-    dropZone.addEventListener('dragover', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      dropZone.classList.add('drag-over');
-    });
-
-    dropZone.addEventListener('dragleave', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      dropZone.classList.remove('drag-over');
-    });
-
-    dropZone.addEventListener('drop', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      dropZone.classList.remove('drag-over');
-
-      const files = e.dataTransfer.files;
-      if (files.length > 0) {
-        const file = files[0];
-        const reader = new FileReader();
-        reader.onload = (event) => {
-          inputText.value = event.target.result;
-          updateOutput();
-        };
-        reader.readAsText(file);
-      }
-    });
-
-    // Input event listener with debounce
-    inputText.addEventListener('input', onInput);
-
-    // Initial state
-    updateOutput();
-  </script>
+  <script src="dist/schemas/schema-835.js"></script>
+  <script src="dist/schemas/schema-277.js"></script>
+  <script src="dist/schemas/schema-837.js"></script>
+  <script src="dist/schemas/segment-info.js"></script>
+  <script src="dist/core/format.js"></script>
+  <script src="dist/core/tokenize.js"></script>
+  <script src="dist/core/parse.js"></script>
+  <script src="dist/validate/edi-validate.js"></script>
+  <script src="dist/ui/render.js"></script>
+  <script src="dist/ui/app.js"></script>
 </body>
 </html>

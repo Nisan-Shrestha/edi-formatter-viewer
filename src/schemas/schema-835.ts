@@ -42,7 +42,7 @@ const X12_835_SCHEMA = {
     name: 'Reference',
     fields: [
       'ReferenceIdentificationQualifier',
-      'MemberGrouporPolicyNumber',
+      'ReferenceIdentification',
       'Description',
       'ReferenceIdentifier'
     ],
@@ -56,6 +56,79 @@ const X12_835_SCHEMA = {
     },
     defaultKeyPrefix: 'REF_',
     defaultWrapper: 'AllREF'
+  },
+  'REF_CLAIM': {
+    name: 'ClaimReference',
+    fields: [
+      'ReferenceIdentificationQualifier',
+      'ReferenceIdentification',
+      'Description',
+      'ReferenceIdentifier'
+    ],
+    qualifierField: 0,
+    qualifiers: {
+      '28': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      '6P': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      '9A': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      '9C': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'BB': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'CE': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'EA': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'F8': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'G1': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'G3': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      'IG': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      '1L': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      '1W': { keyPrefix: 'REF_OtherClaimRelatedIdentification', wrapper: 'AllREF', array: true },
+      '0B': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1A': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1B': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1C': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1D': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1G': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1H': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      '1J': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      'D3': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      'G2': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      'HPI': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      'SY': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true },
+      'TJ': { keyPrefix: 'REF_RenderingProviderIdentification', wrapper: 'AllREF', array: true }
+    }
+  },
+  'REF_SERVICE': {
+    name: 'ServiceReference',
+    fields: [
+      'ReferenceIdentificationQualifier',
+      'ReferenceIdentification',
+      'Description',
+      'ReferenceIdentifier'
+    ],
+    qualifierField: 0,
+    qualifiers: {
+      'LU': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      '1S': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      'APC': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      'RB': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      'BB': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      'E9': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      'G1': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      'G3': { keyPrefix: 'REF_ServiceIdentification', wrapper: 'AllREF', array: true },
+      '6R': { keyPrefix: 'REF_LineItemControlNumber', wrapper: 'AllREF', array: true },
+      '0B': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1A': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1B': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1C': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1D': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1G': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1H': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '1J': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      'D3': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      'G2': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      'HPI': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      'SY': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      'TJ': { keyPrefix: 'REF_RenderingProviderInformation', wrapper: 'AllREF', array: true },
+      '0K': { keyPrefix: 'REF_HealthCarePolicyIdentification', wrapper: 'AllREF', array: true }
+    }
   },
   'DTM': {
     name: 'DateTime',
@@ -118,15 +191,19 @@ const X12_835_SCHEMA = {
   },
   'N3': {
     name: 'Address',
-    fields: ['ResponseContactAddressLine', 'ResponseContactAddressLine']
+    fields: ['AddressInformation', 'AddressInformation']
     // keyPrefix intentionally omitted - N3 label depends on Loop1000A vs Loop1000B context, see edi-json.js
   },
   'N4': {
     name: 'CityStateZip',
     fields: [
-      'AdditionalPatientInformationContactCityName',
-      'AdditionalPatientInformationContactStateCode',
-      'AdditionalPatientInformationContactPostalZoneorZIPCode'
+      'CityName',
+      'StateOrProvinceCode',
+      'PostalCode',
+      'CountryCode',
+      'LocationQualifier',
+      'LocationIdentifier',
+      'CountrySubdivisionCode'
     ]
     // keyPrefix intentionally omitted - N4 label depends on Loop1000A vs Loop1000B context, see edi-json.js
   },
@@ -134,11 +211,14 @@ const X12_835_SCHEMA = {
     name: 'Contact',
     fields: [
       'ContactFunctionCode',
-      'ResponseContactName',
+      'Name',
       'CommunicationNumberQualifier',
-      'ResponseContactCommunicationNumber',
+      'CommunicationNumber',
       'CommunicationNumberQualifier',
-      'ResponseContactCommunicationNumber'
+      'CommunicationNumber',
+      'CommunicationNumberQualifier',
+      'CommunicationNumber',
+      'ContactInquiryReference'
     ],
     qualifierField: 0,
     qualifiers: {
@@ -292,16 +372,16 @@ const X12_835_SCHEMA = {
     fields: [
       'EntityIdentifierCode',
       'EntityTypeQualifier',
-      'ResponseContactLastorOrganizationName',
-      'ResponseContactFirstName',
-      'ResponseContactMiddleName',
+      'NameLastOrOrganizationName',
+      'NameFirst',
+      'NameMiddle',
       'NamePrefix',
-      'ResponseContactNameSuffix',
+      'NameSuffix',
       'IdentificationCodeQualifier',
-      'ResponseContactIdentifier',
+      'IdentificationCode',
       'EntityRelationshipCode',
       'EntityIdentifierCode',
-      'NameLastorOrganizationName'
+      'NameLastOrOrganizationName'
     ],
     qualifierField: 0,
     qualifiers: {

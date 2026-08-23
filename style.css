@@ -1,13 +1,89 @@
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-sunken: #f8f9fb;
+  --border: #e2e5ea;
+  --border-strong: #cbd1db;
+  --text: #1c2128;
+  --text-muted: #5a6472;
+  --text-faint: #6b7684;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-tint: rgba(37, 99, 235, 0.08);
+  --accent-ring: rgba(37, 99, 235, 0.35);
+  --success: #1a8a4a;
+  --success-hover: #157a40;
+  --error: #c41e3a;
+  --error-hover: #a01830;
+  --segment-id: #b8410f;
+  --hl-amount: #0d7377;
+  --hl-code: #7209b7;
+  --hl-date: #e76f51;
+  --hl-account: #264653;
+  --hl-checknum: #2a9d8f;
+  --hl-group-pr: #06a77d;
+  --hl-group-other: #f77f00;
+  --shadow-color: 220 20% 30%;
+  --header-bg: linear-gradient(160deg, #1b2534 0%, #263244 100%);
+  --header-text: #f3f5f8;
+  --scrollbar-thumb: #c7ccd4;
+  --scrollbar-thumb-hover: #a9b0bb;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14171c;
+    --surface: #1b1f26;
+    --surface-sunken: #20242c;
+    --border: #2c313a;
+    --border-strong: #3a4048;
+    --text: #e7e9ec;
+    --text-muted: #a3aab5;
+    --text-faint: #8b93a1;
+    --accent: #5b8def;
+    --accent-hover: #79a3f2;
+    --accent-tint: rgba(91, 141, 239, 0.14);
+    --accent-ring: rgba(91, 141, 239, 0.45);
+    --success: #34c77b;
+    --success-hover: #4dd58c;
+    --error: #ff6b6b;
+    --error-hover: #ff5252;
+    --segment-id: #e8935a;
+    --hl-amount: #4dd9dc;
+    --hl-code: #c084fc;
+    --hl-date: #ffb366;
+    --hl-account: #90caf9;
+    --hl-checknum: #80deea;
+    --hl-group-pr: #4caf50;
+    --hl-group-other: #ffb74d;
+    --shadow-color: 220 40% 4%;
+    --header-bg: linear-gradient(160deg, #0e1116 0%, #171b22 100%);
+    --header-text: #e7e9ec;
+    --scrollbar-thumb: #3a4048;
+    --scrollbar-thumb-hover: #4a515c;
+  }
+}
+
 * {
   box-sizing: border-box;
+}
+
+::selection {
+  background: var(--accent-tint);
+  color: var(--text);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 body {
   margin: 0;
   padding: 0;
   font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
-  background: #fafafa;
-  color: #333;
+  background: var(--bg);
+  color: var(--text);
 }
 
 .container {
@@ -18,52 +94,118 @@ body {
 }
 
 header {
-  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
-  color: white;
-  padding: 1.5rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: var(--header-bg);
+  color: var(--header-text);
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 0 hsl(var(--shadow-color) / 0.4);
+  flex-shrink: 0;
 }
 
 header h1 {
-  margin: 0 0 0.5rem 0;
-  font-size: 1.75rem;
+  margin: 0 0 0.3rem 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 header .subtitle {
   margin: 0;
-  font-size: 0.9rem;
-  opacity: 0.9;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--header-text) 72%, transparent);
 }
 
 .panes {
   display: flex;
   flex: 1;
   min-height: 0;
-  gap: 0;
 }
 
 .pane {
-  flex: 1;
   display: flex;
   flex-direction: column;
   min-width: 0;
-  background: white;
-  border: 1px solid #ddd;
+  background: var(--surface);
 }
 
-.pane:first-child {
-  border-right: 2px solid #ddd;
+.pane.input-pane {
+  flex: 0 0 50%;
+  min-width: 240px;
+  max-width: calc(100% - 240px);
+}
+
+.pane.output-pane {
+  flex: 1;
+  min-width: 240px;
+}
+
+.resize-handle {
+  flex: 0 0 9px;
+  width: 9px;
+  cursor: col-resize;
+  background: var(--bg);
+  position: relative;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  touch-action: none;
+}
+
+.resize-handle::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3px;
+  height: 32px;
+  border-radius: 2px;
+  background: var(--border-strong);
+  transition: background 0.15s;
+}
+
+.resize-handle:hover::before,
+.resize-handle.dragging::before {
+  background: var(--accent);
+}
+
+.resize-handle:focus-visible {
+  outline: none;
+}
+
+.resize-handle:focus-visible::before {
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
 }
 
 .pane-header {
-  background: #f8f8f8;
-  padding: 1rem;
-  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: var(--surface-sunken);
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--border);
   font-weight: 600;
-  font-size: 0.9rem;
-  color: #666;
+  font-size: 0.8rem;
+  color: var(--text-muted);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.pane-header-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pane-header-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  row-gap: 0.4rem;
+  gap: 0.6rem;
+  text-transform: none;
 }
 
 .pane-content {
@@ -73,117 +215,184 @@ header .subtitle {
   min-height: 0;
 }
 
-textarea {
-  width: 100%;
-  height: 100%;
-  border: none;
-  resize: none;
-  font-family: 'Courier New', 'Consolas', monospace;
-  font-size: 0.95rem;
-  line-height: 1.5;
-  padding: 0;
+.input-pane .pane-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-highlight-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.input-highlight {
+  position: absolute;
+  inset: 0;
   margin: 0;
-  outline: none;
-  color: #333;
-  background: white;
+  padding: 0.75rem;
+  pointer-events: none;
+  /* The textarea is a scroll container, so its scrollbar reserves width in
+     engines that use classic scrollbars (Firefox). The overlay has to reserve
+     exactly the same gutter or it wraps later than the textarea does, and the
+     caret stops matching the glyph under it. Same overflow, same gutter, on
+     both boxes - and the overlay's own scrollbar is painted transparent. */
+  overflow: auto;
+  scrollbar-gutter: stable;
+  scrollbar-color: transparent transparent;
+  color: var(--text);
+  background: var(--surface-sunken);
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  tab-size: 2;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  z-index: 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+textarea {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  /* Pairs with .input-highlight above: both reserve the gutter at all times,
+     so the two boxes wrap identically whether or not the content scrolls. */
+  overflow: auto;
+  scrollbar-gutter: stable;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  resize: none;
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  padding: 0.75rem;
+  color: transparent;
+  background: transparent;
+  caret-color: var(--text);
+  tab-size: 2;
+  z-index: 1;
+  position: relative;
+}
+
+.input-highlight::-webkit-scrollbar,
+.input-highlight::-webkit-scrollbar-thumb,
+.input-highlight::-webkit-scrollbar-track {
+  background: transparent;
+  border: none;
+}
+
+.input-highlight-wrap textarea {
+  position: absolute;
+  inset: 0;
+  margin: 0;
 }
 
 textarea::placeholder {
-  color: #999;
+  color: var(--text-faint);
 }
 
-textarea:focus {
-  outline: none;
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+  border-color: transparent;
 }
 
 .output-text b {
-  color: #0a5fc7;
+  color: var(--segment-id);
+  font-weight: 700;
 }
 
 .output-text {
   width: 100%;
   height: 100%;
-  font-family: 'Courier New', 'Consolas', monospace;
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
   white-space: pre-wrap;
   word-wrap: break-word;
   margin: 0;
-  overflow: auto;
-  color: #333;
+  color: var(--text);
 }
 
-/* Segment ID highlighting */
-.segment-line {
-  margin-bottom: 0.2rem;
+.output-text:empty::before {
+  content: 'Formatted output will appear here.';
+  color: var(--text-faint);
+  font-style: italic;
 }
 
-.segment-id {
-  font-weight: 700;
-  color: #d73a49;
+/* JSON view text lives inside a real <pre>, which carries its own browser
+   default of white-space:pre - an explicit rule on the element always beats
+   an inherited one, so the wrap above never reached it on its own. State the
+   wrap here instead, directly on the element that needs it, with the "Wrap"
+   toggle switching to the opposite: no wrap, real content width, scroll. */
+.output-text pre {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
+}
+
+.output-text.no-wrap pre {
+  white-space: pre;
+  overflow-wrap: normal;
+  overflow-x: auto;
 }
 
 footer {
-  background: white;
-  border-top: 1px solid #ddd;
-  padding: 1rem;
-  font-size: 0.85rem;
-  color: #666;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+footer .privacy-notice strong {
+  color: var(--text-muted);
 }
 
 .stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  margin-bottom: 1rem;
-  padding: 1rem;
-  background: #f5f8fa;
-  border-radius: 4px;
-  border: 1px solid #e1e4e8;
-}
-
-.stat-item {
-  display: flex;
-  flex-direction: column;
-}
-
-.stat-label {
-  font-weight: 600;
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
   font-size: 0.8rem;
-  text-transform: uppercase;
-  color: #666;
-  margin-bottom: 0.25rem;
+  color: var(--text-muted);
+  padding: 0.5rem 1rem;
+  flex-shrink: 0;
 }
 
-.stat-value {
-  font-family: 'Courier New', monospace;
-  font-weight: 500;
-  color: #333;
-  font-size: 1rem;
+.stats.stats-hidden {
+  display: none;
 }
 
 .controls {
   display: flex;
-  gap: 1rem;
+  gap: 0.6rem;
   flex-wrap: wrap;
-  margin-bottom: 1rem;
+  flex-shrink: 0;
 }
 
 button {
-  padding: 0.75rem 1.5rem;
-  border: none;
-  border-radius: 4px;
-  font-size: 0.9rem;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s;
-  background: #0366d6;
-  color: white;
+  transition: background-color 0.15s, box-shadow 0.15s, transform 0.05s, border-color 0.15s, color 0.15s;
+  background: var(--accent);
+  color: #ffffff;
+  text-transform: none;
 }
 
 button:hover {
-  background: #0256c7;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  background: var(--accent-hover);
+  box-shadow: 0 2px 8px hsl(var(--shadow-color) / 0.25);
 }
 
 button:active {
@@ -191,58 +400,876 @@ button:active {
 }
 
 button:disabled {
-  background: #ccc;
+  background: var(--border-strong);
+  color: var(--text-faint);
   cursor: not-allowed;
   transform: none;
+  box-shadow: none;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+}
+
+.btn-ghost:hover {
+  background: var(--accent-tint);
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: none;
+}
+
+.btn-ghost:active {
+  transform: scale(0.98);
 }
 
 input[type="file"] {
-  display: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
 }
 
 .file-label {
-  padding: 0.75rem 1.5rem;
-  border: none;
-  border-radius: 4px;
-  font-size: 0.9rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
-  background: #28a745;
-  color: white;
-  transition: all 0.2s;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  transition: background-color 0.15s, box-shadow 0.15s, border-color 0.15s, color 0.15s;
   display: inline-block;
 }
 
 .file-label:hover {
-  background: #218838;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  background: var(--accent-tint);
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: none;
 }
 
 .drop-zone {
-  border: 2px dashed #ddd;
-  border-radius: 4px;
-  padding: 1rem;
-  text-align: center;
-  color: #999;
-  transition: all 0.2s;
+  border: 1.5px dashed var(--border-strong);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--text-muted);
+  background: var(--surface-sunken);
+  transition: border-color 0.15s, background-color 0.15s;
   cursor: pointer;
+  flex-shrink: 0;
+}
+
+.drop-zone-copy p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.drop-zone-copy .drop-zone-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
 }
 
 .drop-zone.drag-over {
-  border-color: #0366d6;
-  background: rgba(3, 102, 214, 0.05);
-  color: #0366d6;
+  border-color: var(--accent);
+  background: var(--accent-tint);
+  color: var(--accent);
 }
 
 .privacy-notice {
-  padding-top: 1rem;
-  border-top: 1px solid #eee;
-  font-size: 0.8rem;
-  color: #999;
+  margin: 0;
 }
 
-.privacy-notice strong {
-  color: #666;
+/* Custom scrollbars */
+.pane-content::-webkit-scrollbar,
+textarea::-webkit-scrollbar,
+.output-text::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.pane-content::-webkit-scrollbar-track,
+textarea::-webkit-scrollbar-track,
+.output-text::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.pane-content::-webkit-scrollbar-thumb,
+textarea::-webkit-scrollbar-thumb,
+.output-text::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 5px;
+  border: 2px solid var(--surface);
+}
+
+.pane-content::-webkit-scrollbar-thumb:hover,
+textarea::-webkit-scrollbar-thumb:hover,
+.output-text::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+* {
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+  scrollbar-width: thin;
+}
+
+/* Indent guide styling */
+.indent-guide {
+  display: inline-block;
+  width: 2ch;
+  border-left: 1px solid color-mix(in srgb, var(--text) 18%, transparent);
+}
+
+.json-line.seek-highlight .indent-guide {
+  border-color: var(--accent);
+}
+
+/* JSON line highlighting */
+.json-line {
+  display: inline-block;
+}
+
+.json-line.seek-highlight {
+  background: var(--accent-tint);
+  outline: 1px solid var(--accent-ring);
+  transition: background-color 0.2s;
+}
+
+/* Wrap control (output pane) */
+.wrap-control {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Seek control */
+.seek-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.seek-control label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+  margin: 0;
+}
+
+.seek-control input[type="checkbox"] {
+  cursor: pointer;
+  width: 0.95rem;
+  height: 0.95rem;
+  accent-color: var(--accent);
+  margin: 0;
+}
+
+.seek-control span {
+  font-size: 0.8rem;
+}
+
+/* View toggle buttons */
+.view-toggle-group {
+  display: flex;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.view-toggle {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+  background: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+  font-weight: 600;
+}
+
+.view-toggle:hover {
+  background: var(--surface-sunken);
+  border-color: var(--border-strong);
+}
+
+.view-toggle.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+/* ------------------------------------------------------------------ *
+ * Tree view
+ *
+ * A flat row list, not nested boxes: every row states its own depth via
+ * --depth so a deep value never stair-steps off the right edge, and the
+ * full-width hover band stays intact at any level.
+ * ------------------------------------------------------------------ */
+.tree-view {
+  white-space: normal;
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text);
+  padding: 0.25rem 0 1rem;
+}
+
+.tree-node {
+  margin: 0;
+}
+
+.tree-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  padding-left: calc(0.4rem + min(var(--depth, 0), 10) * 1.05rem);
+  border-radius: 4px;
+  scroll-margin: 2rem;
+}
+
+.tree-row:hover {
+  background: var(--accent-tint);
+}
+
+.tree-row.seek-highlight {
+  background: var(--accent-tint);
+  outline: 1px solid var(--accent-ring);
+  outline-offset: -1px;
+}
+
+/* Segment description: its own wrapped line under the open segment, held to a
+   readable measure, so it never clips or crowds the header row. */
+.tree-desc {
+  margin: 0 0 0.35rem;
+  padding-left: calc(0.4rem + min(var(--depth, 0), 10) * 1.05rem);
+  padding-right: 0.5rem;
+  max-width: 78ch;
+  color: var(--text-faint);
+  font-size: 0.92em;
+  line-height: 1.5;
+}
+
+/* Disclosure chevron, drawn rather than typed, so it inherits the row's color. */
+.tree-row::before {
+  content: '';
+  flex: none;
+  align-self: center;
+  width: 0.4em;
+  height: 0.4em;
+  margin-right: 0.1em;
+}
+
+summary.tree-row {
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+}
+
+summary.tree-row::-webkit-details-marker {
+  display: none;
+}
+
+summary.tree-row::before {
+  border-right: 1.5px solid var(--text-faint);
+  border-bottom: 1.5px solid var(--text-faint);
+  transform: rotate(-45deg);
+  transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+details[open] > summary.tree-row::before {
+  transform: rotate(45deg);
+}
+
+summary.tree-row:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.tree-row.is-leaf::before {
+  visibility: hidden;
+}
+
+.tree-label {
+  flex: 0 1 auto;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5ch;
+  width: 40ch;
+  min-width: 10ch;
+  color: var(--text-muted);
+}
+
+.tree-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tree-pos {
+  flex: none;
+  font-style: normal;
+  color: var(--text-faint);
+  font-size: 0.8em;
+  font-variant-numeric: tabular-nums;
+  min-width: 2ch;
+  text-align: right;
+}
+
+.tree-value {
+  flex: 0 1 auto;
+  min-width: 0;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.tree-value.is-empty {
+  color: var(--text-faint);
+  font-style: italic;
+}
+
+/* Segment rows carry the X12 identifier plus its standard one-line meaning. */
+.tree-seg {
+  flex: none;
+  color: var(--segment-id);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.tree-seg-name {
+  flex: none;
+  color: var(--text);
+}
+
+/* Array cardinality, and the ordinal of one entry within it. */
+.tree-count {
+  flex: none;
+  padding: 0 0.4em;
+  border-radius: 999px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.8em;
+  font-variant-numeric: tabular-nums;
+}
+
+.tree-ordinal {
+  flex: none;
+  min-width: 1.6em;
+  padding: 0 0.35em;
+  border-radius: 3px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  color: var(--text-faint);
+  font-size: 0.8em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* What a collapsed array entry contains, so the ordinal is never the only clue. */
+.tree-preview {
+  color: var(--text-muted);
+}
+
+.tree-preview-value {
+  color: var(--text-faint);
+}
+
+/* Field accents. Scoped to the output views on purpose: the input overlay
+ * must never inherit padding or weight from these (see the note below). */
+.tree-view .hl-amount,
+.claims-view .hl-amount { color: var(--hl-amount); background: color-mix(in srgb, var(--hl-amount) 14%, transparent); }
+
+.tree-view .hl-code,
+.claims-view .hl-code { color: var(--hl-code); background: color-mix(in srgb, var(--hl-code) 14%, transparent); }
+
+.tree-view .hl-date,
+.claims-view .hl-date { color: var(--hl-date); background: color-mix(in srgb, var(--hl-date) 14%, transparent); }
+
+.tree-view .hl-account,
+.claims-view .hl-account { color: var(--hl-account); background: color-mix(in srgb, var(--hl-account) 14%, transparent); }
+
+.tree-view .hl-checknum,
+.claims-view .hl-checknum { color: var(--hl-checknum); background: color-mix(in srgb, var(--hl-checknum) 14%, transparent); }
+
+.tree-view .hl-group-pr,
+.claims-view .hl-group-pr { color: var(--hl-group-pr); background: color-mix(in srgb, var(--hl-group-pr) 14%, transparent); }
+
+.tree-view .hl-group-other,
+.claims-view .hl-group-other { color: var(--hl-group-other); background: color-mix(in srgb, var(--hl-group-other) 14%, transparent); }
+
+.tree-view [class*="hl-"],
+.claims-view [class*="hl-"] {
+  padding: 0 0.3em;
+  border-radius: 3px;
+}
+
+/* The adjustment group already sits in its own slot; the tinted chip would
+   fight the surrounding card, so it keeps colour only. */
+.claims-view .adjustment-group {
+  background: none;
+  padding: 0;
+}
+
+/*
+ * Input overlay highlighting: this box sits behind a real (invisible-text)
+ * textarea that owns the actual caret. Every glyph here must occupy the
+ * EXACT same width as the plain textarea would give it, or the overlay's
+ * line-wrap and the textarea's line-wrap diverge and the visible caret
+ * drifts away from the character the user actually clicked/typed. That
+ * means: no padding, no border-radius, no font-weight change on spans -
+ * color only.
+ */
+.input-highlight .hl-amount { color: var(--hl-amount); }
+.input-highlight .hl-code { color: var(--hl-code); }
+.input-highlight .hl-date { color: var(--hl-date); }
+.input-highlight .hl-account { color: var(--hl-account); }
+.input-highlight .hl-checknum { color: var(--hl-checknum); }
+.input-highlight .hl-group-pr { color: var(--hl-group-pr); }
+.input-highlight .hl-group-other { color: var(--hl-group-other); }
+
+.input-highlight b {
+  color: var(--segment-id);
+  font-weight: normal;
+}
+
+/* Validation view styling */
+.validate-view {
+  white-space: normal;
+  padding: 1rem 0;
+}
+
+.validate-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface-sunken);
+}
+
+.validate-summary.is-pass {
+  border-color: color-mix(in srgb, var(--success) 35%, transparent);
+  background: color-mix(in srgb, var(--success) 8%, transparent);
+}
+
+.validate-summary.is-fail {
+  border-color: color-mix(in srgb, var(--error) 35%, transparent);
+  background: color-mix(in srgb, var(--error) 8%, transparent);
+}
+
+.validate-summary-count {
+  font-size: 1.05rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.validate-summary-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.validate-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  border-left: 1px solid var(--border);
+  background: var(--surface-sunken);
+  border-radius: 4px;
+}
+
+.validate-item.validate-pass {
+  border-left-color: var(--success);
+  background: rgba(26, 138, 74, 0.08);
+}
+
+.validate-item.validate-fail {
+  border-left-color: var(--error);
+  background: rgba(196, 30, 58, 0.08);
+}
+
+.validate-icon {
+  font-weight: 700;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  width: 1.5rem;
+  text-align: center;
+}
+
+.validate-item.validate-pass .validate-icon {
+  color: var(--success);
+}
+
+.validate-item.validate-fail .validate-icon {
+  color: var(--error);
+}
+
+.validate-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.validate-label {
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+}
+
+.validate-detail {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  word-break: break-word;
+}
+
+/* ------------------------------------------------------------------ *
+ * Claims view (X12 835)
+ * ------------------------------------------------------------------ */
+.claims-view {
+  white-space: normal;
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  padding-bottom: 1rem;
+}
+
+.claims-view .empty-state,
+.validate-view .empty-state {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  max-width: 46ch;
+  margin: 0 auto;
+}
+
+/* Remittance totals: what the whole file adds up to, before any drill-down. */
+.remit-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr));
+  gap: 0.75rem 1.5rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.remit-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.remit-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.remit-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.remit-stat.is-primary .remit-value {
+  color: var(--hl-amount);
+}
+
+.claim-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* One claim is one bordered container: header and body share the same box,
+   so an expanded claim still reads as a single group. */
+.claim {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.claim[open] {
+  border-color: var(--border-strong);
+}
+
+.claim-head,
+.service-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+  padding: 0.6rem 0.9rem;
+}
+
+.claim-head::-webkit-details-marker,
+.service-head::-webkit-details-marker {
+  display: none;
+}
+
+.claim-head:hover,
+.service-head:hover {
+  background: var(--accent-tint);
+}
+
+.claim-head:focus-visible,
+.service-head:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.claim-head::before,
+.service-head::before {
+  content: '';
+  flex: none;
+  width: 0.4em;
+  height: 0.4em;
+  border-right: 1.5px solid var(--text-faint);
+  border-bottom: 1.5px solid var(--text-faint);
+  transform: rotate(-45deg);
+  transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+details[open] > .claim-head::before,
+details[open] > .service-head::before {
+  transform: rotate(45deg);
+}
+
+.claim-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.claim-id {
+  font-weight: 600;
+  color: var(--hl-account);
+  word-break: break-all;
+}
+
+.proc-code {
+  font-weight: 600;
+  color: var(--hl-code);
+}
+
+.proc-modifiers {
+  color: var(--text-faint);
+  font-size: 0.9em;
+}
+
+.status-pill {
+  flex: none;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+}
+
+.status-pill.is-processed {
+  background: color-mix(in srgb, var(--success) 12%, transparent);
+  border-color: color-mix(in srgb, var(--success) 35%, transparent);
+  color: var(--success);
+}
+
+.status-pill.is-denied {
+  background: color-mix(in srgb, var(--error) 12%, transparent);
+  border-color: color-mix(in srgb, var(--error) 35%, transparent);
+  color: var(--error);
+}
+
+.status-pill.is-notice {
+  background: color-mix(in srgb, var(--hl-group-other) 14%, transparent);
+  border-color: color-mix(in srgb, var(--hl-group-other) 38%, transparent);
+  color: var(--hl-group-other);
+}
+
+/* Money always lands in the same place on the right, so claims compare by eye. */
+.figures {
+  display: flex;
+  flex: none;
+  gap: 1.25rem;
+  margin-left: auto;
+}
+
+.figure {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.05rem;
+  min-width: 7ch;
+}
+
+.figure-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.amount {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.amount.is-primary {
+  color: var(--hl-amount);
+  font-weight: 600;
+}
+
+.amount.is-negative {
+  color: var(--error);
+}
+
+/* PR and the remaining adjustments carry the same weight as Paid - together
+   the three explain the claim's math, and none of them is the footnote. */
+.amount.is-pr {
+  color: var(--hl-group-pr);
+  font-weight: 600;
+}
+
+.amount.is-other-adj {
+  color: var(--hl-group-other);
+  font-weight: 600;
+}
+
+.claim-body {
+  padding: 0 0.9rem 0.9rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.85rem;
+}
+
+.service-body {
+  padding: 0.75rem 0.9rem 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+/* Label/value pairs on one alignment grid rather than free-floating rows. */
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 1.25rem;
+  margin: 0 0 0.9rem;
+}
+
+.fact {
+  display: contents;
+}
+
+.facts dt {
+  color: var(--text-faint);
+}
+
+.facts dd {
+  margin: 0;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.fact-note {
+  color: var(--text-faint);
+  font-size: 0.9em;
+}
+
+.adjustments {
+  margin: 0 0 0.9rem;
+  padding: 0.6rem 0.75rem;
+  background: var(--surface-sunken);
+  border-radius: 5px;
+}
+
+.adjustments-title,
+.service-lines-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.adjustment-row {
+  display: grid;
+  grid-template-columns: 3.5ch 1fr auto 9ch;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.2rem 0;
+  color: var(--text-muted);
+}
+
+.adjustment-row .amount {
+  text-align: right;
+}
+
+.adjustment-group {
+  font-weight: 600;
+}
+
+.adjustment-qty {
+  color: var(--text-faint);
+  font-size: 0.9em;
+}
+
+.service-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.service {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface-sunken);
+}
+
+.service .figures {
+  gap: 1.25rem;
+}
+
+.service .adjustments {
+  background: var(--surface);
+  margin-bottom: 0;
 }
 
 /* Responsive design */
@@ -251,24 +1278,46 @@ input[type="file"] {
     flex-direction: column;
   }
 
-  .pane:first-child {
+  .pane.input-pane {
+    flex: 0 0 auto;
+    max-width: 100%;
+    max-height: calc(100% - 160px);
+  }
+
+  .resize-handle {
+    width: auto;
+    height: 9px;
+    cursor: row-resize;
+    border-left: none;
     border-right: none;
-    border-bottom: 2px solid #ddd;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .resize-handle::before {
+    width: 32px;
+    height: 3px;
   }
 
   header h1 {
-    font-size: 1.4rem;
+    font-size: 1.25rem;
   }
 
-  .stats {
-    gap: 1rem;
+  .output-pane .pane-header {
+    flex-wrap: wrap;
   }
 
-  .controls {
+  .pane-header-actions {
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .input-pane .controls {
     flex-direction: column;
   }
 
-  button,
+  .input-pane .controls button,
   .file-label {
     width: 100%;
     text-align: center;
@@ -281,57 +1330,69 @@ input[type="file"] {
 
 @media (max-width: 480px) {
   header {
-    padding: 1rem;
+    padding: 0.9rem 1rem;
   }
 
   header h1 {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
   }
 
   header .subtitle {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
   }
 
   textarea,
   .output-text {
-    font-size: 0.85rem;
-  }
-
-  .stat-item {
-    flex: 1 0 auto;
+    font-size: 0.82rem;
   }
 }
 
-/* View toggle buttons */
-.view-toggle {
-  padding: 0.4rem 0.8rem;
-  font-size: 0.8rem;
-  background: white;
-  color: #666;
-  border: 1px solid #ddd;
-  border-radius: 0;
-  transition: all 0.2s;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
-.view-toggle:hover {
-  background: #f5f5f5;
-  box-shadow: none;
-}
-
-.view-toggle.active {
-  background: #0366d6;
-  color: white;
-  border-color: #0366d6;
-}
-
-.output-text pre {
-  margin: 0;
-  padding: 0;
-  overflow-x: auto;
-}
-
-.pane-header {
+/* Footer: which transaction sets get named-field schemas, and what the rest get. */
+.supported-sets {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.9rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.supported-sets strong {
+  color: var(--text);
+}
+
+.supported-sets > span {
+  padding: 0.05rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.75rem;
+  color: var(--text);
+  cursor: help;
+}
+
+.supported-sets em {
+  font-style: normal;
+  color: var(--text-faint);
+}
+
+.supported-sets .supported-note {
+  padding: 0;
+  border: none;
+  font-family: inherit;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+  cursor: default;
 }
