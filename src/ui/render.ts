@@ -309,9 +309,22 @@ function renderAdjustmentTable(casArray: any[] | undefined, title: string): stri
   for (const { group, reason, amount, quantity } of rows) {
     const groupClass = getHighlightClass('ClaimAdjustmentGroupCode_01', group);
     const groupTitle = ADJUSTMENT_GROUP[group] || group;
+    const reasonTitle = REASON_CODES[reason] || '';
+    const isHighlightReason = ['1', '2', '3'].includes(reason);
+
+    let reasonHtml: string;
+    const infoIcon = reasonTitle ? ' <span class="info-icon">ⓘ</span>' : '';
+    if (isHighlightReason && reasonTitle) {
+      reasonHtml = `<span class="adjustment-reason adjustment-reason-highlighted">Reason ${escapeHtml(reason)} - ${escapeHtml(reasonTitle)}</span>`;
+    } else if (reasonTitle) {
+      reasonHtml = `<span class="adjustment-reason" title="${escapeHtml(reasonTitle)}">Reason ${escapeHtml(reason)}${infoIcon}</span>`;
+    } else {
+      reasonHtml = `<span class="adjustment-reason">Reason ${escapeHtml(reason)}</span>`;
+    }
+
     html += '<div class="adjustment-row">' +
       `<span class="adjustment-group ${groupClass}" title="${escapeHtml(groupTitle)}">${escapeHtml(group || '')}</span>` +
-      `<span class="adjustment-reason">Reason ${escapeHtml(reason)}</span>` +
+      reasonHtml +
       (quantity ? `<span class="adjustment-qty">&times;${escapeHtml(quantity)}</span>` : '<span class="adjustment-qty"></span>') +
       amountHtml(amount) +
       '</div>';

@@ -342,7 +342,13 @@ textarea:focus-visible {
 .output-text.no-wrap pre {
   white-space: pre;
   overflow-wrap: normal;
-  overflow-x: auto;
+  width: fit-content;
+  min-width: 100%;
+}
+
+.output-text.no-wrap {
+  width: fit-content;
+  min-width: 100%;
 }
 
 footer {
@@ -1249,6 +1255,22 @@ details[open] > .service-head::before {
 .adjustment-qty {
   color: var(--text-faint);
   font-size: 0.9em;
+}
+
+.adjustment-reason-highlighted {
+  color: var(--text) !important;
+  font-weight: 500;
+}
+
+.info-icon {
+  opacity: 0.6;
+  font-size: 0.9em;
+  margin-left: 0.3em;
+  cursor: help;
+}
+
+.adjustment-reason:hover .info-icon {
+  opacity: 1;
 }
 
 .service-lines {
