@@ -155,11 +155,6 @@ const patientIdentityGate837 = (docType: string, currentHL: any, currentNM1Quali
   return docType === '837' && isPatientIdentityNM1(docType, currentHL?.kind ?? null, currentNM1Qualifier || '');
 };
 
-// Patient-identity gate for REF rules (Loop2000B + IL only, no payer/PR context)
-const patientIdentityGateREF = (docType: string, currentHL: any, currentNM1Qualifier?: string): boolean => {
-  return docType === '837' && currentHL?.kind === 'Loop2000B' && (currentNM1Qualifier || '') === 'IL';
-};
-
 const ANONYMIZE_CATALOG: CatalogRule[] = [
   // PATIENT-NAME: 837 NM1*IL/QC, 277 NM1*IL in Loop2000D/E (subscriber/dependent)
   {
@@ -178,6 +173,30 @@ const ANONYMIZE_CATALOG: CatalogRule[] = [
     docTypes: ['837', '277'],
     segmentId: 'NM1',
     elemIndex: 3,
+    isPatientContext: patientIdentityGate
+  },
+  {
+    // NM109: an SSN or member ID embedded directly on the patient/subscriber
+    // NM1 segment itself (qualified by NM108), not via a separate REF segment.
+    id: 'patient-nm1-ssn',
+    label: 'Patient/Subscriber SSN embedded on NM1 (qualifier 34)',
+    category: 'ssn',
+    docTypes: ['837', '277'],
+    segmentId: 'NM1',
+    elemIndex: 9,
+    qualifierElemIndex: 8,
+    qualifierValues: ['34'],
+    isPatientContext: patientIdentityGate
+  },
+  {
+    id: 'patient-nm1-member-id',
+    label: 'Patient/Subscriber member ID embedded on NM1 (qualifier MI)',
+    category: 'member-id',
+    docTypes: ['837', '277'],
+    segmentId: 'NM1',
+    elemIndex: 9,
+    qualifierElemIndex: 8,
+    qualifierValues: ['MI'],
     isPatientContext: patientIdentityGate
   },
 
@@ -253,7 +272,7 @@ const ANONYMIZE_CATALOG: CatalogRule[] = [
     elemIndex: 2,
     qualifierElemIndex: 1,
     qualifierValues: ['SY'],
-    isPatientContext: patientIdentityGateREF
+    isPatientContext: patientIdentityGate
   },
   {
     id: 'mrn-ea',
@@ -264,7 +283,7 @@ const ANONYMIZE_CATALOG: CatalogRule[] = [
     elemIndex: 2,
     qualifierElemIndex: 1,
     qualifierValues: ['EA'],
-    isPatientContext: patientIdentityGateREF
+    isPatientContext: patientIdentityGate
   },
   {
     id: 'mrn-1w',
@@ -275,7 +294,7 @@ const ANONYMIZE_CATALOG: CatalogRule[] = [
     elemIndex: 2,
     qualifierElemIndex: 1,
     qualifierValues: ['1W'],
-    isPatientContext: patientIdentityGateREF
+    isPatientContext: patientIdentityGate
   },
   {
     id: 'member-id',
@@ -286,7 +305,7 @@ const ANONYMIZE_CATALOG: CatalogRule[] = [
     elemIndex: 2,
     qualifierElemIndex: 1,
     qualifierValues: ['MI'],
-    isPatientContext: patientIdentityGateREF
+    isPatientContext: patientIdentityGate
   },
 
   // PATIENT-ACCOUNT-NUMBER: CLP01 (835), CLM01 (837)

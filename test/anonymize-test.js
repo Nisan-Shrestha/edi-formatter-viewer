@@ -375,6 +375,45 @@ console.log('\n=== Test 11: REF NM1 qualifier gating (patient vs payer) ===');
   assert(refCount >= 1, `At least one REF segment in output (found ${refCount})`);
 }
 
+// Test 12: REF under dependent (Loop2000C, NM1*QC) is anonymized too, not just Loop2000B/IL
+console.log('\n=== Test 12: REF NM1 qualifier gating covers dependents (Loop2000C/QC) ===');
+{
+  const raw837 = read('837-golden.edi');
+
+  // Inject a REF*SY right after the dependent's NM1*QC (not the subscriber's NM1*IL)
+  const customREF = 'REF*SY*555667777';
+  const dependentModified = raw837.replace(
+    /(NM1\*QC\*1\*PATIENT\*JANE\*B~)/,
+    `$1${customREF}~`
+  );
+
+  const anon837 = anonymizeEdi(dependentModified, 'max', undefined, 77777);
+
+  assert(!anon837.includes('REF*SY*555667777'), 'Dependent (Loop2000C/QC) REF*SY is transformed, not leaked');
+}
+
+// Test 13: SSN/member ID embedded directly on NM1 (NM109) is anonymized, not just via REF
+console.log('\n=== Test 13: NM109 identification code (SSN/member ID on NM1 itself) ===');
+{
+  const raw837 = read('837-golden.edi');
+
+  // Add an SSN (qualifier 34) directly onto the subscriber's own NM1 segment
+  const ssnOnNM1 = raw837.replace(
+    /NM1\*IL\*1\*PATIENT\*JOHN\*A~/,
+    'NM1*IL*1*PATIENT*JOHN*A***34*444556666~'
+  );
+  const anonSsn = anonymizeEdi(ssnOnNM1, 'max', undefined, 77777);
+  assert(!anonSsn.includes('444556666'), 'SSN embedded on NM1 (qualifier 34) is anonymized');
+
+  // Add a member ID (qualifier MI) directly onto the dependent's own NM1 segment
+  const midOnNM1 = raw837.replace(
+    /NM1\*QC\*1\*PATIENT\*JANE\*B~/,
+    'NM1*QC*1*PATIENT*JANE*B***MI*MEMBERID999~'
+  );
+  const anonMid = anonymizeEdi(midOnNM1, 'max', undefined, 77777);
+  assert(!anonMid.includes('MEMBERID999'), 'Member ID embedded on NM1 (qualifier MI) is anonymized');
+}
+
 // Summary
 console.log(`\n=== Summary ===`);
 console.log(`Passed: ${passed}, Failed: ${failed}`);
