@@ -99,6 +99,11 @@
         <button id="closeRulesBtn" type="button" class="btn-ghost" title="Close dialog">×</button>
       </div>
       <p id="ruleError" role="alert" class="rules-error" hidden></p>
+      <div class="rules-actions">
+        <button id="exportRulesBtn" type="button" class="btn-ghost" title="Download current rules as JSON">Export</button>
+        <button id="importRulesBtn" type="button" class="btn-ghost" title="Import rules from JSON file">Import</button>
+        <input type="file" id="rulesFileInput" accept=".json" style="display: none;">
+      </div>
       <div id="rulesList" class="rules-list"></div>
       <div class="rules-add-section">
         <h3>Add Rule</h3>

@@ -26,6 +26,9 @@ const ruleName = document.getElementById('ruleName') as HTMLInputElement;
 const ruleReasonCodes = document.getElementById('ruleReasonCodes') as HTMLInputElement;
 const ruleTargetGroup = document.getElementById('ruleTargetGroup') as HTMLSelectElement;
 const addRuleBtn = document.getElementById('addRuleBtn') as HTMLButtonElement;
+const exportRulesBtn = document.getElementById('exportRulesBtn') as HTMLButtonElement;
+const importRulesBtn = document.getElementById('importRulesBtn') as HTMLButtonElement;
+const rulesFileInput = document.getElementById('rulesFileInput') as HTMLInputElement;
 
 // Debounce timer for formatting
 let formatTimeout: number;
@@ -890,6 +893,135 @@ addRuleBtn.addEventListener('click', () => {
   // Update UI
   renderRulesList();
   refreshClaimsView();
+});
+
+// Export rules to JSON file
+exportRulesBtn.addEventListener('click', () => {
+  const json = JSON.stringify(rulesConfig, null, 2);
+  const filename = `edi-formatter-rules-${new Date().toISOString().slice(0, 10)}.json`;
+  const blob = new Blob([json], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+});
+
+// Import rules from file - button opens file picker
+importRulesBtn.addEventListener('click', () => {
+  rulesFileInput.click();
+});
+
+// Handle file selection for import
+rulesFileInput.addEventListener('change', (e: Event) => {
+  const target = e.target as HTMLInputElement;
+  const file = target.files?.[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = (event: ProgressEvent<FileReader>) => {
+    const content = event.target?.result as string;
+
+    // Parse and validate JSON
+    let importedConfig: any;
+    try {
+      importedConfig = JSON.parse(content);
+    } catch (err) {
+      ruleError.textContent = 'Invalid JSON: ' + (err instanceof Error ? err.message : 'parse error');
+      ruleError.hidden = false;
+      return;
+    }
+
+    // Validate structure
+    if (!importedConfig || typeof importedConfig !== 'object') {
+      ruleError.textContent = 'Invalid config: must be a JSON object.';
+      ruleError.hidden = false;
+      return;
+    }
+
+    if (importedConfig.version !== 1) {
+      ruleError.textContent = 'Invalid config: version must be 1.';
+      ruleError.hidden = false;
+      return;
+    }
+
+    if (!Array.isArray(importedConfig.rules)) {
+      ruleError.textContent = 'Invalid config: rules must be an array.';
+      ruleError.hidden = false;
+      return;
+    }
+
+    // Validate each rule
+    for (let i = 0; i < importedConfig.rules.length; i++) {
+      const rule = importedConfig.rules[i];
+      if (!rule || typeof rule !== 'object') {
+        ruleError.textContent = `Invalid config: rule ${i} is not an object.`;
+        ruleError.hidden = false;
+        return;
+      }
+      if (typeof rule.id !== 'string' || !rule.id) {
+        ruleError.textContent = `Invalid config: rule ${i} must have an id.`;
+        ruleError.hidden = false;
+        return;
+      }
+      if (rule.type !== 'reasonCodeAsGroup') {
+        ruleError.textContent = `Invalid config: rule ${i} type must be 'reasonCodeAsGroup'.`;
+        ruleError.hidden = false;
+        return;
+      }
+      if (typeof rule.name !== 'string' || !rule.name) {
+        ruleError.textContent = `Invalid config: rule ${i} must have a name.`;
+        ruleError.hidden = false;
+        return;
+      }
+      if (typeof rule.enabled !== 'boolean') {
+        ruleError.textContent = `Invalid config: rule ${i} enabled must be a boolean.`;
+        ruleError.hidden = false;
+        return;
+      }
+      if (!Array.isArray(rule.reasonCodes)) {
+        ruleError.textContent = `Invalid config: rule ${i} reasonCodes must be an array.`;
+        ruleError.hidden = false;
+        return;
+      }
+      if (!['PR', 'CO', 'OA', 'PI', 'CR'].includes(rule.targetGroup)) {
+        ruleError.textContent = `Invalid config: rule ${i} targetGroup must be one of PR, CO, OA, PI, CR.`;
+        ruleError.hidden = false;
+        return;
+      }
+    }
+
+    // Merge rules by ID: replace existing, add new
+    const importedRulesById = new Map(importedConfig.rules.map((r: any) => [r.id, r as Rule]));
+
+    // Replace or keep existing rules
+    for (let i = 0; i < rulesConfig.rules.length; i++) {
+      const existingRule = rulesConfig.rules[i];
+      if (importedRulesById.has(existingRule.id)) {
+        rulesConfig.rules[i] = importedRulesById.get(existingRule.id) as Rule;
+        importedRulesById.delete(existingRule.id);
+      }
+    }
+
+    // Add new rules
+    for (const newRule of importedRulesById.values()) {
+      rulesConfig.rules.push(newRule as Rule);
+    }
+
+    // Save and refresh UI
+    saveRulesConfig(rulesConfig);
+    ruleError.hidden = true;
+    renderRulesList();
+    refreshClaimsView();
+  };
+
+  reader.readAsText(file);
+
+  // Reset file input so the same file can be imported again
+  rulesFileInput.value = '';
 });
 
 // Initial state: a synthetic 835 so the app shows real output on first load,

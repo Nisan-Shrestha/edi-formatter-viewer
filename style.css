@@ -1442,6 +1442,18 @@ details[open] > .service-head::before {
   font-size: 0.85rem;
 }
 
+.rules-actions {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.rules-actions button {
+  flex: 1;
+}
+
 .rules-list {
   flex: 1;
   overflow-y: auto;
