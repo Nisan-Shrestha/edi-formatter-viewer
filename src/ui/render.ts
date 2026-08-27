@@ -309,7 +309,7 @@ function renderAdjustmentTable(casArray: any[] | undefined, title: string): stri
   for (const { group, reason, amount, quantity } of rows) {
     const groupClass = getHighlightClass('ClaimAdjustmentGroupCode_01', group);
     const groupTitle = ADJUSTMENT_GROUP[group] || group;
-    const reasonTitle = REASON_CODES[reason] || '';
+    const reasonTitle = (typeof REASON_CODES !== 'undefined' && REASON_CODES[reason]) || '';
     const isHighlightReason = ['1', '2', '3'].includes(reason);
 
     let reasonHtml: string;
