@@ -56,6 +56,7 @@
               <button class="view-toggle" data-view="tree">Tree</button>
               <button class="view-toggle" data-view="validate">Validate</button>
               <button class="view-toggle" data-view="claims">Claims</button>
+              <button class="view-toggle" data-view="anonymize">Anonymize</button>
             </div>
             <div class="controls">
               <label class="wrap-control" title="Wrap long JSON lines, or keep them on one line and scroll horizontally">
@@ -70,6 +71,17 @@
         <div class="pane-content">
           <div class="stats" id="statsDisplay">
             <span id="segmentCount">0</span> segments · <span id="elementSepDisplay">*</span> elem · <span id="termDisplay">~</span> seg · <span id="componentSepDisplay">:</span> comp
+          </div>
+
+          <div class="anonymize-controls stats-hidden" id="anonymizeControls">
+            <div class="anon-level-selector">
+              <label><input type="radio" name="anonLevel" value="light"> Light</label>
+              <label><input type="radio" name="anonLevel" value="standard"> Standard</label>
+              <label><input type="radio" name="anonLevel" value="max"> Max</label>
+              <label><input type="radio" name="anonLevel" value="custom"> Custom</label>
+            </div>
+            <div class="anon-custom-fields stats-hidden" id="anonymizeCustomFields"></div>
+            <button id="useAsInputBtn" class="btn-ghost" title="Replace input with current anonymized output">Use as input</button>
           </div>
 
           <div class="output-text" id="outputText"></div>
@@ -99,6 +111,7 @@
   <script src="dist/core/format.js"></script>
   <script src="dist/core/tokenize.js"></script>
   <script src="dist/core/parse.js"></script>
+  <script src="dist/core/anonymize.js"></script>
   <script src="dist/validate/edi-validate.js"></script>
   <script src="dist/ui/render.js"></script>
   <script src="dist/ui/app.js"></script>

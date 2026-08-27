@@ -18,6 +18,9 @@ const formatBtn = document.getElementById('formatBtn');
 const seekCheckbox = document.getElementById('seekCheckbox');
 const wrapCheckbox = document.getElementById('wrapCheckbox');
 const statsDisplay = document.getElementById('statsDisplay');
+const anonymizeControls = document.getElementById('anonymizeControls');
+const anonymizeCustomFields = document.getElementById('anonymizeCustomFields');
+const useAsInputBtn = document.getElementById('useAsInputBtn');
 // Debounce timer for formatting
 let formatTimeout;
 let seekTimeout;
@@ -29,11 +32,15 @@ let cachedJsonText = '';
 let cachedTreeHtml = '';
 let cachedValidateHtml = '';
 let cachedClaimsHtml = '';
+let cachedAnonymizeText = '';
 let cachedSegments = null;
 let cachedSegmentPaths = null;
 let cachedSegmentSchemaKind = null;
 let cachedLineIndex = null;
 let cachedInputHighlightHtml = '';
+// Anonymization state
+let currentAnonLevel = 'light';
+let currentCustomFieldIds = new Set();
 // Build line index mapping from JSON paths to line numbers in stringified JSON
 function buildLineIndex(jsonText) {
     const lineIndex = new Map();
@@ -106,6 +113,32 @@ function buildLineIndex(jsonText) {
     }
     return lineIndex;
 }
+// Update anonymized text cache
+function updateAnonymizeCache() {
+    const text = inputText.value;
+    if (text.trim().length === 0) {
+        cachedAnonymizeText = '';
+        return;
+    }
+    try {
+        // Determine which args to pass to anonymizeEdi
+        let customFieldIds;
+        let level;
+        if (currentAnonLevel === 'custom') {
+            level = 'custom';
+            customFieldIds = Array.from(currentCustomFieldIds);
+        }
+        else {
+            level = currentAnonLevel;
+            customFieldIds = undefined;
+        }
+        // Fixed seed for stable output
+        cachedAnonymizeText = anonymizeEdi(text, level, customFieldIds, 1);
+    }
+    catch (err) {
+        cachedAnonymizeText = `Error during anonymization: ${err instanceof Error ? err.message : String(err)}`;
+    }
+}
 // Format and update output when input changes
 function updateOutput() {
     const text = inputText.value;
@@ -159,6 +192,10 @@ function updateOutput() {
     if (inputHighlight) {
         inputHighlight.innerHTML = cachedInputHighlightHtml;
     }
+    // Update anonymize cache only when on the anonymize tab
+    if (currentView === 'anonymize') {
+        updateAnonymizeCache();
+    }
     // Render current view
     renderCurrentView();
     segmentCountDisplay.textContent = String(result.segmentCount);
@@ -174,6 +211,13 @@ function renderCurrentView() {
     }
     else {
         statsDisplay.classList.add('stats-hidden');
+    }
+    // Toggle anonymize controls visibility
+    if (currentView === 'anonymize') {
+        anonymizeControls.classList.remove('stats-hidden');
+    }
+    else {
+        anonymizeControls.classList.add('stats-hidden');
     }
     if (currentView === 'json') {
         if (!cachedJsonText.trim()) {
@@ -211,6 +255,15 @@ function renderCurrentView() {
         outputText.innerHTML = cachedClaimsHtml;
         outputText.dataset.jsonText = cachedJsonText; // keep for reference
     }
+    else if (currentView === 'anonymize') {
+        if (!cachedAnonymizeText.trim()) {
+            outputText.innerHTML = '';
+        }
+        else {
+            const escaped = cachedAnonymizeText.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+            outputText.innerHTML = '<pre>' + escaped + '</pre>';
+        }
+    }
 }
 // Debounced input handler
 function onInput() {
@@ -234,6 +287,9 @@ document.querySelectorAll('.view-toggle').forEach((btn) => {
         document.querySelectorAll('.view-toggle').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         currentView = btn.dataset.view || 'json';
+        if (currentView === 'anonymize') {
+            updateAnonymizeCache();
+        }
         renderCurrentView();
         performSeek();
     });
@@ -251,6 +307,9 @@ function getCurrentViewText() {
     }
     else if (currentView === 'claims') {
         return outputText.textContent || '';
+    }
+    else if (currentView === 'anonymize') {
+        return cachedAnonymizeText;
     }
     return '';
 }
@@ -366,6 +425,135 @@ applyWrapPreference();
 wrapCheckbox.addEventListener('change', () => {
     localStorage.setItem('edi-wrap-enabled', wrapCheckbox.checked ? 'true' : 'false');
     applyWrapPreference();
+});
+// Anonymize controls initialization and handlers
+function humanizeCategory(category) {
+    return category
+        .split('-')
+        .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+        .join(' ');
+}
+function buildCustomFieldCheckboxes() {
+    if (typeof ANONYMIZE_CATALOG === 'undefined')
+        return;
+    // Group catalog by category
+    const byCategory = {};
+    for (const rule of ANONYMIZE_CATALOG) {
+        if (!byCategory[rule.category]) {
+            byCategory[rule.category] = [];
+        }
+        byCategory[rule.category].push(rule);
+    }
+    // Build HTML
+    let html = '';
+    const categories = Object.keys(byCategory).sort();
+    for (const category of categories) {
+        html += `<div class="anon-category-group"><div class="anon-category-label">${escapeHtml(humanizeCategory(category))}</div>`;
+        for (const rule of byCategory[category]) {
+            const checked = currentCustomFieldIds.has(rule.id) ? 'checked' : '';
+            html += `<label class="anon-field-checkbox"><input type="checkbox" data-field-id="${escapeHtml(rule.id)}" ${checked}> ${escapeHtml(rule.label)}</label>`;
+        }
+        html += '</div>';
+    }
+    anonymizeCustomFields.innerHTML = html;
+    // Add event listeners
+    anonymizeCustomFields.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
+        checkbox.addEventListener('change', (e) => {
+            const target = e.target;
+            const fieldId = target.dataset.fieldId || '';
+            if (target.checked) {
+                currentCustomFieldIds.add(fieldId);
+            }
+            else {
+                currentCustomFieldIds.delete(fieldId);
+            }
+            saveAnonymizeCustomFields();
+            updateAnonymizeCache();
+            renderCurrentView();
+        });
+    });
+}
+function saveAnonymizeLevel() {
+    localStorage.setItem('edi-anonymize-level', currentAnonLevel);
+}
+function saveAnonymizeCustomFields() {
+    const fieldsArray = Array.from(currentCustomFieldIds);
+    localStorage.setItem('edi-anonymize-custom-fields', JSON.stringify(fieldsArray));
+}
+function loadAnonymizeSettings() {
+    // Load level
+    const savedLevel = localStorage.getItem('edi-anonymize-level');
+    if (savedLevel && ['light', 'standard', 'max', 'custom'].includes(savedLevel)) {
+        currentAnonLevel = savedLevel;
+    }
+    else {
+        currentAnonLevel = 'light';
+    }
+    // Load custom fields
+    try {
+        const savedCustom = localStorage.getItem('edi-anonymize-custom-fields');
+        if (savedCustom) {
+            const fieldsArray = JSON.parse(savedCustom);
+            if (Array.isArray(fieldsArray)) {
+                currentCustomFieldIds = new Set(fieldsArray);
+            }
+        }
+        else if (currentAnonLevel === 'custom') {
+            // If in custom mode but no saved fields, default to light preset
+            if (typeof ANONYMIZE_CATALOG !== 'undefined' && typeof ANONYMIZE_LEVELS !== 'undefined') {
+                const lightCategories = ANONYMIZE_LEVELS['light'];
+                for (const rule of ANONYMIZE_CATALOG) {
+                    if (lightCategories.includes(rule.category)) {
+                        currentCustomFieldIds.add(rule.id);
+                    }
+                }
+            }
+        }
+    }
+    catch (err) {
+        currentCustomFieldIds = new Set();
+    }
+}
+function updateAnonymizeUI() {
+    // Update radio buttons
+    const radios = document.querySelectorAll('input[name="anonLevel"]');
+    radios.forEach(radio => {
+        radio.checked = radio.value === currentAnonLevel;
+    });
+    // Show/hide custom fields based on level
+    if (currentAnonLevel === 'custom') {
+        anonymizeCustomFields.classList.remove('stats-hidden');
+    }
+    else {
+        anonymizeCustomFields.classList.add('stats-hidden');
+    }
+    // Rebuild checkboxes if needed
+    if (currentAnonLevel === 'custom' && anonymizeCustomFields.innerHTML === '') {
+        buildCustomFieldCheckboxes();
+    }
+}
+// Initialize anonymize settings
+loadAnonymizeSettings();
+updateAnonymizeUI();
+// Level radio button listeners
+document.querySelectorAll('input[name="anonLevel"]').forEach((radio) => {
+    radio.addEventListener('change', (e) => {
+        const target = e.target;
+        currentAnonLevel = target.value;
+        saveAnonymizeLevel();
+        updateAnonymizeUI();
+        updateAnonymizeCache();
+        renderCurrentView();
+    });
+});
+// Use as input button
+useAsInputBtn.addEventListener('click', () => {
+    if (!cachedAnonymizeText) {
+        alert('No anonymized output to use');
+        return;
+    }
+    inputText.value = cachedAnonymizeText;
+    updateOutput();
 });
 // Helper to resolve the JSON path for a specific element within a segment
 function resolveSeekPath(segmentIndex, elemIndex) {

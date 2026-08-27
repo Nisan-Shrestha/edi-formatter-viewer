@@ -514,11 +514,11 @@ function anonymizeEdi(text: string, level: 'light' | 'standard' | 'max' | 'custo
     if (segmentId === 'HL' && elements.length > 3) {
       const levelCode = elements[3];
       if (currentDocType === '837') {
-        const schema837 = require('../schemas/schema-837');
+        const schema837 = typeof X12_837_SCHEMA !== 'undefined' ? { X12_837_SCHEMA } : require('../schemas/schema-837');
         const hlInfo = schema837.X12_837_SCHEMA.hlLevels[levelCode];
         currentHL = hlInfo ? { kind: hlInfo.kind } : null;
       } else if (currentDocType === '277') {
-        const schema277 = require('../schemas/schema-277');
+        const schema277 = typeof X12_277_SCHEMA !== 'undefined' ? { X12_277_SCHEMA } : require('../schemas/schema-277');
         const hlInfo = schema277.X12_277_SCHEMA.hlLevels[levelCode];
         currentHL = hlInfo ? { kind: hlInfo.kind } : null;
       }
