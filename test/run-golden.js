@@ -20,8 +20,10 @@ const { formatEdi } = require('../dist/core/format.js');
 const { deepDiff } = require('./deep-diff.js');
 const { tokenize, elementIndexAt } = require('../dist/core/tokenize.js');
 const { detectDelimiters } = require('../dist/core/format.js');
+require('../dist/schemas/reason-codes.js');
 const render = require('../dist/ui/render.js');
 const { validateEdi } = require('../dist/validate/edi-validate.js');
+const { effectiveAdjustmentGroup, defaultRulesConfig } = require('../dist/core/rules.js');
 
 const FIXTURES = ['835', '277', '837'];
 const fixtureDir = path.join(__dirname, 'fixtures');
@@ -174,6 +176,88 @@ if (!update) {
     problems.push('first segment: caret in ISA01 did not resolve to element 1');
   }
   check('caret resolves to the element it sits in', problems);
+}
+
+if (!update) {
+  console.log('rules engine:');
+  const presetRule = defaultRulesConfig().rules[0];
+  const problems = [];
+
+  // Test: preset disabled -> group passes through
+  const resultDisabled = effectiveAdjustmentGroup([presetRule], 'CO', '100');
+  if (resultDisabled !== 'CO') {
+    problems.push(`preset disabled, reason 100: got '${resultDisabled}', expected 'CO'`);
+  }
+
+  // Test: preset enabled -> reason codes 100, 187, 275 remap to PR
+  const enabledRule = { ...presetRule, enabled: true };
+  const testCodes = ['100', '187', '275'];
+  for (const code of testCodes) {
+    const result = effectiveAdjustmentGroup([enabledRule], 'CO', code);
+    if (result !== 'PR') {
+      problems.push(`preset enabled, reason ${code}: got '${result}', expected 'PR'`);
+    }
+  }
+
+  // Test: preset enabled -> unrelated reason code leaves group unchanged
+  const resultUnrelated = effectiveAdjustmentGroup([enabledRule], 'CO', '45');
+  if (resultUnrelated !== 'CO') {
+    problems.push(`preset enabled, reason 45: got '${resultUnrelated}', expected 'CO'`);
+  }
+
+  // Test: empty rules list -> group passes through
+  const resultEmpty = effectiveAdjustmentGroup([], 'CO', '100');
+  if (resultEmpty !== 'CO') {
+    problems.push(`no rules, reason 100: got '${resultEmpty}', expected 'CO'`);
+  }
+
+  check('rules engine evaluates correctly', problems);
+
+  // Test renderClaimsView with rules: verify a reclassified adjustment appears with the new group's CSS class
+  console.log('renderer with rules:');
+  const raw835 = read('835-golden.edi');
+  const envelope = ediToJson(raw835)[0];
+
+  // Create a rule that remaps reason code 45 to PR (the fixture's CAS segments use reason 45, group CO)
+  const ruleRemapTo45 = {
+    id: 'test-remap-45-to-pr',
+    type: 'reasonCodeAsGroup',
+    name: 'Test: reason 45 -> PR',
+    enabled: true,
+    reasonCodes: ['45'],
+    targetGroup: 'PR'
+  };
+
+  const htmlWithoutRules = render.renderClaimsView(envelope, []);
+  const htmlWithRules = render.renderClaimsView(envelope, [ruleRemapTo45]);
+
+  const rulesProblems = [];
+  // Without rules: reason 45 is in group CO, so should show hl-group-other (CO is not PR)
+  if (!htmlWithoutRules.includes('hl-group-other')) {
+    rulesProblems.push('without rules: expected hl-group-other class for CO group');
+  }
+  if (htmlWithoutRules.includes('adjustment-rule-note')) {
+    rulesProblems.push('without rules: should not contain adjustment-rule-note');
+  }
+  // With rules: reason 45 is remapped to PR, but the display badge should still show CO (hl-group-other)
+  if (!htmlWithRules.includes('hl-group-other')) {
+    rulesProblems.push('with rules: expected hl-group-other class (original group) still visible');
+  }
+  // The disclaimer should appear when rules reclassify
+  if (!htmlWithRules.includes('adjustment-rule-note')) {
+    rulesProblems.push('with rules: expected adjustment-rule-note class for rule override');
+  }
+  if (!htmlWithRules.includes('treated as PR')) {
+    rulesProblems.push('with rules: expected "treated as PR" text in the rule note');
+  }
+  // The totals (PR bucket) should differ: with rules, PR total should be non-zero
+  if (!htmlWithRules.includes('PR<')) {
+    rulesProblems.push('with rules: expected PR figure in the claim totals');
+  }
+  if (htmlWithoutRules.includes('PR<')) {
+    rulesProblems.push('without rules: should not show PR figure (no PR adjustments)');
+  }
+  check('renderClaimsView respects rules for adjustment group reclassification', rulesProblems);
 }
 
 if (update) {

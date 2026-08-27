@@ -238,7 +238,7 @@ function claimStatusTone(code) {
  * A CAS segment carries one group code and up to six (reason, amount, quantity)
  * triples. Flatten it into one row per triple.
  */
-function casAdjustments(casArray) {
+function casAdjustments(casArray, rules = []) {
     if (!casArray || !Array.isArray(casArray))
         return [];
     const rows = [];
@@ -252,21 +252,23 @@ function casAdjustments(casArray) {
                 group,
                 reason,
                 amount: cas[`AdjustmentAmount_${String(i * 3 + 3).padStart(2, '0')}`],
-                quantity: cas[`Quantity_${String(i * 3 + 4).padStart(2, '0')}`]
+                quantity: cas[`Quantity_${String(i * 3 + 4).padStart(2, '0')}`],
+                effectiveGroup: effectiveAdjustmentGroup(rules, group, reason),
+                ruleOverride: resolveRuleOverride(rules, group, reason)
             });
         }
     }
     return rows;
 }
-function sumAdjustments(casArrays) {
+function sumAdjustments(casArrays, rules = []) {
     let pr = 0;
     let other = 0;
     for (const casArray of casArrays) {
-        for (const row of casAdjustments(casArray)) {
+        for (const row of casAdjustments(casArray, rules)) {
             const amount = parseFloat(row.amount);
             if (isNaN(amount))
                 continue;
-            if (row.group === 'PR')
+            if (row.effectiveGroup === 'PR')
                 pr += amount;
             else
                 other += amount;
@@ -274,12 +276,12 @@ function sumAdjustments(casArrays) {
     }
     return { pr, other };
 }
-function renderAdjustmentTable(casArray, title) {
-    const rows = casAdjustments(casArray);
+function renderAdjustmentTable(casArray, title, rules = []) {
+    const rows = casAdjustments(casArray, rules);
     if (rows.length === 0)
         return '';
     let html = `<section class="adjustments"><h4 class="adjustments-title">${escapeHtml(title)}</h4>`;
-    for (const { group, reason, amount, quantity } of rows) {
+    for (const { group, reason, amount, quantity, ruleOverride } of rows) {
         const groupClass = getHighlightClass('ClaimAdjustmentGroupCode_01', group);
         const groupTitle = ADJUSTMENT_GROUP[group] || group;
         const reasonTitle = REASON_CODES[reason] || '';
@@ -295,8 +297,12 @@ function renderAdjustmentTable(casArray, title) {
         else {
             reasonHtml = `<span class="adjustment-reason">Reason ${escapeHtml(reason)}</span>`;
         }
+        const ruleNoteHtml = ruleOverride
+            ? ` <span class="adjustment-rule-note" title="Reclassified by custom rule: ${escapeHtml(ruleOverride.ruleName)}">→ treated as ${escapeHtml(ruleOverride.targetGroup)}</span>`
+            : '';
         html += '<div class="adjustment-row">' +
             `<span class="adjustment-group ${groupClass}" title="${escapeHtml(groupTitle)}">${escapeHtml(group || '')}</span>` +
+            ruleNoteHtml +
             reasonHtml +
             (quantity ? `<span class="adjustment-qty">&times;${escapeHtml(quantity)}</span>` : '<span class="adjustment-qty"></span>') +
             amountHtml(amount) +
@@ -310,7 +316,7 @@ function factRow(label, valueHtml) {
 function figureHtml(label, valueHtml) {
     return `<span class="figure"><span class="figure-label">${escapeHtml(label)}</span>${valueHtml}</span>`;
 }
-function renderClaimsView(envelope) {
+function renderClaimsView(envelope, rules = []) {
     if (!envelope)
         return '<div class="claims-view"></div>';
     let claimsHtml = '';
@@ -335,7 +341,7 @@ function renderClaimsView(envelope) {
                     const filingCode = clp['ClaimFilingIndicatorCode_06'];
                     const services = Array.isArray(claim.Loop2110) ? claim.Loop2110 : [];
                     const claimCas = claim.CAS_ClaimsAdjustment;
-                    const totals = sumAdjustments([claimCas, ...services.map((s) => s.CAS_ServiceAdjustment)]);
+                    const totals = sumAdjustments([claimCas, ...services.map((s) => s.CAS_ServiceAdjustment)], rules);
                     claimCount++;
                     totalBilled += parseFloat(billed) || 0;
                     totalPaid += parseFloat(paid) || 0;
@@ -372,7 +378,7 @@ function renderClaimsView(envelope) {
                         facts += factRow('Filing indicator', escapeHtml(filingCode));
                     if (facts)
                         claimsHtml += `<dl class="facts">${facts}</dl>`;
-                    claimsHtml += renderAdjustmentTable(claimCas, 'Claim adjustments');
+                    claimsHtml += renderAdjustmentTable(claimCas, 'Claim adjustments', rules);
                     if (services.length > 0) {
                         claimsHtml += `<div class="service-lines"><h4 class="service-lines-title">Service lines<span class="tree-count">${services.length}</span></h4>`;
                         for (const service of services) {
@@ -396,7 +402,7 @@ function renderClaimsView(envelope) {
                                 claimsHtml += `<span class="proc-modifiers" title="Procedure modifiers">${escapeHtml(modifiers.join(' '))}</span>`;
                             }
                             claimsHtml += '</span>';
-                            const lineTotals = sumAdjustments([service.CAS_ServiceAdjustment]);
+                            const lineTotals = sumAdjustments([service.CAS_ServiceAdjustment], rules);
                             // Same principle as the claim header: PR and the other adjustments
                             // are what turned Billed into Paid, not a footnote to it.
                             claimsHtml += '<span class="figures">';
@@ -417,7 +423,7 @@ function renderClaimsView(envelope) {
                                 serviceFacts += factRow('Revenue code', escapeHtml(revenueCode));
                             if (serviceFacts)
                                 claimsHtml += `<dl class="facts">${serviceFacts}</dl>`;
-                            claimsHtml += renderAdjustmentTable(service.CAS_ServiceAdjustment, 'Line adjustments');
+                            claimsHtml += renderAdjustmentTable(service.CAS_ServiceAdjustment, 'Line adjustments', rules);
                             claimsHtml += '</div></details>';
                         }
                         claimsHtml += '</div>';

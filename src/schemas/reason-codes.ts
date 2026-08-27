@@ -299,7 +299,12 @@ const REASON_CODES: Record<string, string> = {
   'P9': 'No available or correlating CPT/HCPCS code to describe this service',
 };
 
-// Make REASON_CODES available in browser global scope
-if (typeof window !== 'undefined') {
-  (window as any).REASON_CODES = REASON_CODES;
+// Make REASON_CODES available in browser/Node global scope
+if (typeof globalThis !== 'undefined') {
+  (globalThis as any).REASON_CODES = REASON_CODES;
+}
+
+// Export for Node/test environments
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { REASON_CODES };
 }

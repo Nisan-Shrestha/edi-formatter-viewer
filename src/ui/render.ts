@@ -267,9 +267,9 @@ function claimStatusTone(code: string): string {
  * A CAS segment carries one group code and up to six (reason, amount, quantity)
  * triples. Flatten it into one row per triple.
  */
-function casAdjustments(casArray: any[] | undefined): Array<{ group: string; reason: string; amount: string; quantity: string }> {
+function casAdjustments(casArray: any[] | undefined, rules: Rule[] = []): Array<{ group: string; reason: string; amount: string; quantity: string; effectiveGroup: string; ruleOverride: { targetGroup: string; ruleName: string } | null }> {
   if (!casArray || !Array.isArray(casArray)) return [];
-  const rows: Array<{ group: string; reason: string; amount: string; quantity: string }> = [];
+  const rows: Array<{ group: string; reason: string; amount: string; quantity: string; effectiveGroup: string; ruleOverride: { targetGroup: string; ruleName: string } | null }> = [];
 
   for (const cas of casArray) {
     const group = cas['ClaimAdjustmentGroupCode_01'];
@@ -280,33 +280,35 @@ function casAdjustments(casArray: any[] | undefined): Array<{ group: string; rea
         group,
         reason,
         amount: cas[`AdjustmentAmount_${String(i * 3 + 3).padStart(2, '0')}`],
-        quantity: cas[`Quantity_${String(i * 3 + 4).padStart(2, '0')}`]
+        quantity: cas[`Quantity_${String(i * 3 + 4).padStart(2, '0')}`],
+        effectiveGroup: effectiveAdjustmentGroup(rules, group, reason),
+        ruleOverride: resolveRuleOverride(rules, group, reason)
       });
     }
   }
   return rows;
 }
 
-function sumAdjustments(casArrays: Array<any[] | undefined>): { pr: number; other: number } {
+function sumAdjustments(casArrays: Array<any[] | undefined>, rules: Rule[] = []): { pr: number; other: number } {
   let pr = 0;
   let other = 0;
   for (const casArray of casArrays) {
-    for (const row of casAdjustments(casArray)) {
+    for (const row of casAdjustments(casArray, rules)) {
       const amount = parseFloat(row.amount);
       if (isNaN(amount)) continue;
-      if (row.group === 'PR') pr += amount;
+      if (row.effectiveGroup === 'PR') pr += amount;
       else other += amount;
     }
   }
   return { pr, other };
 }
 
-function renderAdjustmentTable(casArray: any[] | undefined, title: string): string {
-  const rows = casAdjustments(casArray);
+function renderAdjustmentTable(casArray: any[] | undefined, title: string, rules: Rule[] = []): string {
+  const rows = casAdjustments(casArray, rules);
   if (rows.length === 0) return '';
 
   let html = `<section class="adjustments"><h4 class="adjustments-title">${escapeHtml(title)}</h4>`;
-  for (const { group, reason, amount, quantity } of rows) {
+  for (const { group, reason, amount, quantity, ruleOverride } of rows) {
     const groupClass = getHighlightClass('ClaimAdjustmentGroupCode_01', group);
     const groupTitle = ADJUSTMENT_GROUP[group] || group;
     const reasonTitle = REASON_CODES[reason] || '';
@@ -322,8 +324,13 @@ function renderAdjustmentTable(casArray: any[] | undefined, title: string): stri
       reasonHtml = `<span class="adjustment-reason">Reason ${escapeHtml(reason)}</span>`;
     }
 
+    const ruleNoteHtml = ruleOverride
+      ? ` <span class="adjustment-rule-note" title="Reclassified by custom rule: ${escapeHtml(ruleOverride.ruleName)}">→ treated as ${escapeHtml(ruleOverride.targetGroup)}</span>`
+      : '';
+
     html += '<div class="adjustment-row">' +
       `<span class="adjustment-group ${groupClass}" title="${escapeHtml(groupTitle)}">${escapeHtml(group || '')}</span>` +
+      ruleNoteHtml +
       reasonHtml +
       (quantity ? `<span class="adjustment-qty">&times;${escapeHtml(quantity)}</span>` : '<span class="adjustment-qty"></span>') +
       amountHtml(amount) +
@@ -340,7 +347,7 @@ function figureHtml(label: string, valueHtml: string): string {
   return `<span class="figure"><span class="figure-label">${escapeHtml(label)}</span>${valueHtml}</span>`;
 }
 
-function renderClaimsView(envelope: Record<string, any>): string {
+function renderClaimsView(envelope: Record<string, any>, rules: Rule[] = []): string {
   if (!envelope) return '<div class="claims-view"></div>';
 
   let claimsHtml = '';
@@ -367,7 +374,7 @@ function renderClaimsView(envelope: Record<string, any>): string {
 
           const services = Array.isArray(claim.Loop2110) ? claim.Loop2110 : [];
           const claimCas = claim.CAS_ClaimsAdjustment;
-          const totals = sumAdjustments([claimCas, ...services.map((s: any) => s.CAS_ServiceAdjustment)]);
+          const totals = sumAdjustments([claimCas, ...services.map((s: any) => s.CAS_ServiceAdjustment)], rules);
 
           claimCount++;
           totalBilled += parseFloat(billed) || 0;
@@ -401,7 +408,7 @@ function renderClaimsView(envelope: Record<string, any>): string {
           if (filingCode) facts += factRow('Filing indicator', escapeHtml(filingCode));
           if (facts) claimsHtml += `<dl class="facts">${facts}</dl>`;
 
-          claimsHtml += renderAdjustmentTable(claimCas, 'Claim adjustments');
+          claimsHtml += renderAdjustmentTable(claimCas, 'Claim adjustments', rules);
 
           if (services.length > 0) {
             claimsHtml += `<div class="service-lines"><h4 class="service-lines-title">Service lines<span class="tree-count">${services.length}</span></h4>`;
@@ -426,7 +433,7 @@ function renderClaimsView(envelope: Record<string, any>): string {
                 claimsHtml += `<span class="proc-modifiers" title="Procedure modifiers">${escapeHtml(modifiers.join(' '))}</span>`;
               }
               claimsHtml += '</span>';
-              const lineTotals = sumAdjustments([service.CAS_ServiceAdjustment]);
+              const lineTotals = sumAdjustments([service.CAS_ServiceAdjustment], rules);
               // Same principle as the claim header: PR and the other adjustments
               // are what turned Billed into Paid, not a footnote to it.
               claimsHtml += '<span class="figures">';
@@ -441,7 +448,7 @@ function renderClaimsView(envelope: Record<string, any>): string {
               if (units) serviceFacts += factRow('Units', escapeHtml(units));
               if (revenueCode) serviceFacts += factRow('Revenue code', escapeHtml(revenueCode));
               if (serviceFacts) claimsHtml += `<dl class="facts">${serviceFacts}</dl>`;
-              claimsHtml += renderAdjustmentTable(service.CAS_ServiceAdjustment, 'Line adjustments');
+              claimsHtml += renderAdjustmentTable(service.CAS_ServiceAdjustment, 'Line adjustments', rules);
               claimsHtml += '</div></details>';
             }
             claimsHtml += '</div>';

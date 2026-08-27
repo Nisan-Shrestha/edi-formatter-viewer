@@ -18,6 +18,14 @@ const formatBtn = document.getElementById('formatBtn') as HTMLButtonElement;
 const seekCheckbox = document.getElementById('seekCheckbox') as HTMLInputElement;
 const wrapCheckbox = document.getElementById('wrapCheckbox') as HTMLInputElement;
 const statsDisplay = document.getElementById('statsDisplay') as HTMLDivElement;
+const rulesBtn = document.getElementById('rulesBtn') as HTMLButtonElement;
+const rulesDialog = document.getElementById('rulesDialog') as HTMLDialogElement;
+const rulesList = document.getElementById('rulesList') as HTMLDivElement;
+const ruleError = document.getElementById('ruleError') as HTMLElement;
+const ruleName = document.getElementById('ruleName') as HTMLInputElement;
+const ruleReasonCodes = document.getElementById('ruleReasonCodes') as HTMLInputElement;
+const ruleTargetGroup = document.getElementById('ruleTargetGroup') as HTMLSelectElement;
+const addRuleBtn = document.getElementById('addRuleBtn') as HTMLButtonElement;
 
 // Debounce timer for formatting
 let formatTimeout: number;
@@ -36,6 +44,84 @@ let cachedSegmentPaths: (Array<string | number> | undefined)[] | null = null;
 let cachedSegmentSchemaKind: (string | null)[] | null = null;
 let cachedLineIndex: Map<string, number> | null = null;
 let cachedInputHighlightHtml: string = '';
+
+// Rules configuration
+let rulesConfig: RulesConfig = loadRulesConfig();
+
+// Get active (enabled) rules
+function activeRules(): Rule[] {
+  return rulesConfig.rules.filter(r => r.enabled);
+}
+
+// Populate cachedClaimsHtml from cached JSON and current rules - the single
+// place that decides claims-cache content, so updateOutput and rule-change
+// handlers can't drift apart on the condition/render-call.
+function updateClaimsCache(): void {
+  if (inputText.value.trim().length > 0 && cachedJsonObject) {
+    cachedClaimsHtml = renderClaimsView(cachedJsonObject, activeRules());
+  } else {
+    cachedClaimsHtml = '';
+  }
+}
+
+// Refresh claims view from cached JSON and current rules
+function refreshClaimsView(): void {
+  updateClaimsCache();
+  if (currentView === 'claims') {
+    renderCurrentView();
+  }
+}
+
+// Render rules list from current config
+function renderRulesList(): void {
+  if (rulesConfig.rules.length === 0) {
+    rulesList.innerHTML = '<p class="rules-empty">No rules yet. Add one below to get started.</p>';
+    return;
+  }
+
+  const rows = rulesConfig.rules.map(rule => `
+    <div class="rule-item" data-rule-id="${escapeHtml(rule.id)}">
+      <div class="rule-info">
+        <div class="rule-name">${escapeHtml(rule.name)}</div>
+        <div class="rule-detail">Codes: ${escapeHtml(rule.reasonCodes.join(', '))} → ${escapeHtml(rule.targetGroup)}</div>
+      </div>
+      <label class="rule-checkbox">
+        <input type="checkbox" class="rule-enabled" ${rule.enabled ? 'checked' : ''}>
+        <span>Enabled</span>
+      </label>
+      <button type="button" class="rule-delete btn-ghost" title="Delete rule">Delete</button>
+    </div>
+  `).join('');
+  rulesList.innerHTML = `<div class="rules-items">${rows}</div>`;
+}
+
+// Event delegation for checkbox and delete - registered once on the persistent
+// rulesList container (innerHTML is rebuilt on every renderRulesList() call,
+// but the container itself never is, so these must live outside that function).
+rulesList.addEventListener('change', (e: Event) => {
+  const target = e.target as HTMLInputElement;
+  if (!target.classList.contains('rule-enabled')) return;
+  const ruleId = target.closest('.rule-item')?.getAttribute('data-rule-id');
+  if (!ruleId) return;
+  const rule = rulesConfig.rules.find(r => r.id === ruleId);
+  if (rule) {
+    rule.enabled = target.checked;
+    saveRulesConfig(rulesConfig);
+    refreshClaimsView();
+  }
+});
+
+rulesList.addEventListener('click', (e: Event) => {
+  const target = e.target as HTMLElement;
+  const deleteBtn = target.closest('.rule-delete') as HTMLButtonElement | null;
+  if (!deleteBtn) return;
+  const ruleId = deleteBtn.closest('.rule-item')?.getAttribute('data-rule-id');
+  if (!ruleId) return;
+  rulesConfig.rules = rulesConfig.rules.filter(r => r.id !== ruleId);
+  saveRulesConfig(rulesConfig);
+  renderRulesList();
+  refreshClaimsView();
+});
 
 // Build line index mapping from JSON paths to line numbers in stringified JSON
 function buildLineIndex(jsonText: string): Map<string, number> {
@@ -162,7 +248,7 @@ function updateOutput(): void {
 
   // Render claims view
   if (text.trim().length > 0 && cachedJsonObject) {
-    cachedClaimsHtml = renderClaimsView(cachedJsonObject);
+    cachedClaimsHtml = renderClaimsView(cachedJsonObject, activeRules());
   } else {
     cachedClaimsHtml = '';
   }
@@ -742,6 +828,69 @@ function loadSample(): void {
 
 const loadSampleBtn = document.getElementById('loadSampleBtn') as HTMLButtonElement | null;
 loadSampleBtn?.addEventListener('click', loadSample);
+
+// Rules dialog
+rulesBtn.addEventListener('click', () => {
+  renderRulesList();
+  rulesDialog.showModal();
+});
+
+// Close button is type="button" (not a form submit) so pressing Enter in the
+// Name/Reason-Codes inputs can't implicitly trigger it and silently discard
+// what the user typed instead of adding the rule.
+const closeRulesBtn = document.getElementById('closeRulesBtn') as HTMLButtonElement;
+closeRulesBtn.addEventListener('click', () => {
+  rulesDialog.close();
+});
+
+addRuleBtn.addEventListener('click', () => {
+  const nameVal = ruleName.value.trim();
+  const codesVal = ruleReasonCodes.value.trim();
+  const groupVal = ruleTargetGroup.value;
+
+  // Validate inputs
+  if (!nameVal) {
+    ruleError.textContent = 'Rule name is required.';
+    ruleError.hidden = false;
+    return;
+  }
+
+  const parsedCodes = codesVal
+    .split(',')
+    .map(c => c.trim())
+    .filter(c => c.length > 0);
+
+  if (parsedCodes.length === 0) {
+    ruleError.textContent = 'At least one reason code is required.';
+    ruleError.hidden = false;
+    return;
+  }
+
+  // Clear error on success
+  ruleError.hidden = true;
+
+  // Create and add rule
+  const newRule: ReasonCodeGroupRule = {
+    id: crypto.randomUUID(),
+    type: 'reasonCodeAsGroup',
+    name: nameVal,
+    enabled: true,
+    reasonCodes: parsedCodes,
+    targetGroup: groupVal as RuleGroupCode
+  };
+
+  rulesConfig.rules.push(newRule);
+  saveRulesConfig(rulesConfig);
+
+  // Clear form
+  ruleName.value = '';
+  ruleReasonCodes.value = '';
+  ruleTargetGroup.value = 'PR';
+
+  // Update UI
+  renderRulesList();
+  refreshClaimsView();
+});
 
 // Initial state: a synthetic 835 so the app shows real output on first load,
 // not an empty pane. No PHI risk - see SAMPLE_835 above.
