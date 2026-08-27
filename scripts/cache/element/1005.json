@@ -1,0 +1,551 @@
+{
+  "elt": {
+    "data_element_number": "1005",
+    "data_element_name": "Hierarchical Structure Code",
+    "data_element_type": "ID",
+    "definition": "Code indicating the hierarchical application structure of a transaction set that utilizes the HL segment to define the structure of the transaction set",
+    "maximum_length": 4,
+    "minimum_length": 4,
+    "codes": [
+      {
+        "code_value": "0001",
+        "content": "Shipment, Order, Packaging, Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0002",
+        "content": "Shipment, Order, Item, Packaging",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0003",
+        "content": "Shipment, Packaging, Order, Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0004",
+        "content": "Shipment, Order, Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0005",
+        "content": "Financial Institution; Client or Party; Contract; Component; Account; Item; Coverage, Rider or Supplementary Benefit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0006",
+        "content": "Financial Institution; Client or Party; Contract; Account; Coverage, Rider or Supplementary Benefit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0007",
+        "content": "Information Source, Information Receiver, Subscriber, Dependent, Event, Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0010",
+        "content": "Information Source, Information Receiver, Provider of Service, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0011",
+        "content": "Information Receiver, Information Source, Provider of Service, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0012",
+        "content": "Information Source, Provider of Service, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0013",
+        "content": "Provider of Service, Information Source, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0014",
+        "content": "Provider of Service, Information Source, Information Receiver, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0015",
+        "content": "Information Receiver, Provider of Service, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0016",
+        "content": "Provider of Service, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0017",
+        "content": "Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0018",
+        "content": "Information Receiver, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0019",
+        "content": "Information Source, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0020",
+        "content": "Information Source, Information Receiver, Group Coverage Options, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0021",
+        "content": "Information Source, Information Receiver, Group Coverage Options",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0022",
+        "content": "Information Source, Information Receiver, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0023",
+        "content": "Information Receiver, Information Source, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0024",
+        "content": "Information Source, Information Receiver, Provider, Group, Site of Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0025",
+        "content": "Information Source, Information Receiver, Group, Provider, Site of Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0026",
+        "content": "Information Source, Information Receiver, Site of Service, Provider, Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0027",
+        "content": "Information Source, Information Receiver, Provider, Site of Service, Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0028",
+        "content": "Information Source, Information Receiver, Group, Site of Service, Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0029",
+        "content": "Information Source, Information Receiver, Site of Service, Group, Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0035",
+        "content": "Address, Shipment, Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0036",
+        "content": "Address, Transaction Reference Number, Suffix, Serial Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The hierarchical structure differentiates between information associated with transaction addressees, reference number, suffix designation of the transaction number, and serial number of material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "0055",
+        "content": "Supergroup, Group, Subgroup, Member",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0056",
+        "content": "Supergroup, subgroup, member, ancillary facility or department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0057",
+        "content": "Supergroup, subgroup, member",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0058",
+        "content": "Group, member, ancillary facility or department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0059",
+        "content": "Group, member",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0060",
+        "content": "Hospital, ancillary facility or department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0061",
+        "content": "Health Industry Business Communications Council (HIBCC) Health Industry Number (HIN) database, facility record, location record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0062",
+        "content": "Franchisor, franchisee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0063",
+        "content": "Franchisee association, franchisee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0064",
+        "content": "Company, Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0065",
+        "content": "Company, Operating Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0066",
+        "content": "Operating Unit, Operating Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0067",
+        "content": "Company, Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0068",
+        "content": "Company, Property Property, Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0069",
+        "content": "Operating Unit, Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0070",
+        "content": "Property, Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0071",
+        "content": "Company, Tradename",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0072",
+        "content": "Operating Unit, Tradename",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0073",
+        "content": "Property, Tradename",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0074",
+        "content": "Company, Operating Unit, Operating Unit, Operating Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0075",
+        "content": "Operating Unit, Operating Unit, Operating Unit, Operating Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0076",
+        "content": "Company, Operating Unit, Operating Unit, Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0077",
+        "content": "Tradename, Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0078",
+        "content": "Information Source, Information Receiver, Subscriber, Dependent, Provider of Service, Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0079",
+        "content": "Information Source, Information Receiver, Company/Corporation, Operating Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0080",
+        "content": "Information Source, Employer, Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0081",
+        "content": "Information Source, Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0082",
+        "content": "Information Source, Employer, Subscriber, Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0083",
+        "content": "Information Source, Information Receiver, Subscriber, Dependent, Referring Provider, Provider of Service, Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0084",
+        "content": "Report, Site, Sample, Test",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0085",
+        "content": "Information Source, Information Receiver, Provider of Service, Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0200",
+        "content": "Credential Action (AP), Company/Corporation (35), Quantity (R), Transportation Equipment (E), Fleet (FL), Jurisdiction (JU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0201",
+        "content": "Credential Action (AP), Company/Corporation (35), Transportation Equipment (E)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0202",
+        "content": "Credential Action (AP), Company/Corporation (35), Quantity (R), Transportation Equipment (E), Jurisdiction (JU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0203",
+        "content": "Credential Action (AP), Company/Corporation (35), Quantity (R), Transportation Equipment (E)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0204",
+        "content": "Report (RP), Jurisdiction (JU), Company/Corporation (35)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0205",
+        "content": "Report (RP), Company/Corporation (35), Fleet (FL), Jurisdiction (JU), Transportation Equipment (E)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0206",
+        "content": "Credential Action (AP), Company/Corporation (35), Jurisdiction (JU), Transportation Equipment (E)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0207",
+        "content": "Credential Action (AP), Company/Corporation (35), Transportation Equipment (E), Component (F), Measurement (M), Jurisdiction (JU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0208",
+        "content": "Credential Action (AP), Company/Corporation (35), Cost Type (CT), Jurisdiction (JU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0209",
+        "content": "Credential Action (AP), Company/Corporation (35)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0210",
+        "content": "Credential Action (AP)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0211",
+        "content": "Reporting Agency, Claim Administrator, Insurer, Insured, Employer, Claimant, Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0212",
+        "content": "Reporting Agency, Employer, Claimant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0213",
+        "content": "Reporting Agency, Claim Administrator, Employer, Claimant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0214",
+        "content": "Information Source, Information Receiver, Response Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0400",
+        "content": "Credential Action (AP), Company/Corporation (35), Quantity (R), Transportation Equipment (E), Fleet (FL), Jurisdiction (JU), Payment Detail (PY)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0401",
+        "content": "Credential Action (AP), Company/Corporation (35), Transportation Equipment (E), Payment Detail (PY)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0402",
+        "content": "Credential Action (AP), Company/Corporation (35), Quantity (R), Transportation Equipment (E), Jurisdiction (JU), Payment Detail (PY)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0403",
+        "content": "Credential Action (AP), Company/Corporation (35), Quantity (R), Transportation Equipment (E), Payment Detail (PY)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0407",
+        "content": "Credential Action (AP), Company/Corporation (35), Transportation Equipment (E), Component (F), Measurement (M), Jurisdiction (JU), Payment Detail (PY)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 81
+  },
+  "appearsInSegments": [
+    {
+      "id": "BHT",
+      "name": "Beginning of Hierarchical Transaction"
+    },
+    {
+      "id": "BIG",
+      "name": "Beginning Segment for Invoice"
+    },
+    {
+      "id": "BSN",
+      "name": "Beginning Segment for Ship Notice"
+    },
+    {
+      "id": "BTR",
+      "name": "Beginning Segment for Test Results"
+    },
+    {
+      "id": "SPI",
+      "name": "Specification Identifier"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1005",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1005&title=Hierarchical+Structure+Code&signature=99981286c859edddb519e9d15d8f808dfa1a8d7639969ba0d428996f4aad19c5",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

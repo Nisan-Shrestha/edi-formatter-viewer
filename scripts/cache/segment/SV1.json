@@ -1,0 +1,676 @@
+{
+  "seg": {
+    "segment_id": "SV1",
+    "segment_name": "Professional Service",
+    "purpose": "To specify the service line item detail for a health care professional",
+    "relational_conditions": [
+      {
+        "elements": [
+          "03",
+          "04"
+        ],
+        "type": "P"
+      }
+    ],
+    "elements": [
+      {
+        "composite_data_element_number": "C003",
+        "requirement": "M",
+        "sequence": "01",
+        "repetition_count": "1",
+        "composite_name": "Composite Medical Procedure Identifier",
+        "purpose": "To identify a medical procedure by its standardized codes and applicable modifiers",
+        "elements": [
+          {
+            "data_element_number": "235",
+            "requirement": "M",
+            "sequence": "01",
+            "notes": [
+              {
+                "content": "C003-01 qualifies C003-02 and C003-08.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Product/Service ID Qualifier",
+            "data_element_type": "ID",
+            "definition": "Code identifying the type/source of the descriptive number used in Product/Service ID (234)",
+            "maximum_length": 2,
+            "minimum_length": 2,
+            "codeCount": 519
+          },
+          {
+            "data_element_number": "234",
+            "requirement": "M",
+            "sequence": "02",
+            "notes": [
+              {
+                "content": "If C003-08 is used, then C003-02 represents the beginning value in the range in which the code occurs.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Product/Service ID",
+            "data_element_type": "AN",
+            "definition": "Identifying number for a product or service",
+            "maximum_length": 48,
+            "minimum_length": 1,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1339",
+            "requirement": "O",
+            "sequence": "03",
+            "notes": [
+              {
+                "content": "C003-03 modifies the value in C003-02 and C003-08.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Procedure Modifier",
+            "data_element_type": "AN",
+            "definition": "This identifies special circumstances related to the performance of the service, as defined by trading partners",
+            "maximum_length": 2,
+            "minimum_length": 2,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1339",
+            "requirement": "O",
+            "sequence": "04",
+            "notes": [
+              {
+                "content": "C003-04 modifies the value in C003-02 and C003-08.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Procedure Modifier",
+            "data_element_type": "AN",
+            "definition": "This identifies special circumstances related to the performance of the service, as defined by trading partners",
+            "maximum_length": 2,
+            "minimum_length": 2,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1339",
+            "requirement": "O",
+            "sequence": "05",
+            "notes": [
+              {
+                "content": "C003-05 modifies the value in C003-02 and C003-08.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Procedure Modifier",
+            "data_element_type": "AN",
+            "definition": "This identifies special circumstances related to the performance of the service, as defined by trading partners",
+            "maximum_length": 2,
+            "minimum_length": 2,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1339",
+            "requirement": "O",
+            "sequence": "06",
+            "notes": [
+              {
+                "content": "C003-06 modifies the value in C003-02 and C003-08.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Procedure Modifier",
+            "data_element_type": "AN",
+            "definition": "This identifies special circumstances related to the performance of the service, as defined by trading partners",
+            "maximum_length": 2,
+            "minimum_length": 2,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "352",
+            "requirement": "O",
+            "sequence": "07",
+            "notes": [
+              {
+                "content": "C003-07 is the description of the procedure identified in C003-02.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Description",
+            "data_element_type": "AN",
+            "definition": "A free-form description to clarify the related data elements and their content",
+            "maximum_length": 80,
+            "minimum_length": 1,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "234",
+            "requirement": "O",
+            "sequence": "08",
+            "notes": [
+              {
+                "content": "C003-08 represents the ending value in the range in which the code occurs.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Product/Service ID",
+            "data_element_type": "AN",
+            "definition": "Identifying number for a product or service",
+            "maximum_length": 48,
+            "minimum_length": 1,
+            "codeCount": 0
+          }
+        ],
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "02",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV102 is the submitted service line item amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "355",
+        "requirement": "C",
+        "sequence": "03",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "P0304",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Unit or Basis for Measurement Code",
+        "data_element_type": "ID",
+        "definition": "Code specifying the units in which a value is being expressed, or manner in which a measurement has been taken",
+        "maximum_length": 2,
+        "minimum_length": 2,
+        "codeCount": 844
+      },
+      {
+        "data_element_number": "380",
+        "requirement": "C",
+        "sequence": "04",
+        "repetition_count": "1",
+        "data_element_name": "Quantity",
+        "data_element_type": "R",
+        "definition": "Numeric value of quantity",
+        "maximum_length": 15,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1331",
+        "requirement": "O",
+        "sequence": "05",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV105 is the place of service.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Facility Code Value",
+        "data_element_type": "AN",
+        "definition": "Code identifying where services were, or may be, performed; the first and second positions of the Uniform Bill Type Code for Institutional Services or the Place of Service Codes for Professional or Dental Services.",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1365",
+        "requirement": "O",
+        "sequence": "06",
+        "repetition_count": "1",
+        "data_element_name": "Service Type Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the classification of service",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 190
+      },
+      {
+        "composite_data_element_number": "C004",
+        "requirement": "O",
+        "sequence": "07",
+        "repetition_count": "1",
+        "composite_name": "Composite Diagnosis Code Pointer",
+        "purpose": "To identify one or more diagnosis code pointers",
+        "elements": [
+          {
+            "data_element_number": "1328",
+            "requirement": "M",
+            "sequence": "01",
+            "notes": [
+              {
+                "content": "C004-01 identifies the primary diagnosis code for this service line.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Diagnosis Code Pointer",
+            "data_element_type": "N0",
+            "definition": "A pointer to the diagnosis code in the order of importance to this service",
+            "maximum_length": 2,
+            "minimum_length": 1,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1328",
+            "requirement": "O",
+            "sequence": "02",
+            "notes": [
+              {
+                "content": "C004-02 identifies the second diagnosis code for this service line.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Diagnosis Code Pointer",
+            "data_element_type": "N0",
+            "definition": "A pointer to the diagnosis code in the order of importance to this service",
+            "maximum_length": 2,
+            "minimum_length": 1,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1328",
+            "requirement": "O",
+            "sequence": "03",
+            "notes": [
+              {
+                "content": "C004-03 identifies the third diagnosis code for this service line.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Diagnosis Code Pointer",
+            "data_element_type": "N0",
+            "definition": "A pointer to the diagnosis code in the order of importance to this service",
+            "maximum_length": 2,
+            "minimum_length": 1,
+            "codeCount": 0
+          },
+          {
+            "data_element_number": "1328",
+            "requirement": "O",
+            "sequence": "04",
+            "notes": [
+              {
+                "content": "C004-04 identifies the fourth diagnosis code for this service line.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Diagnosis Code Pointer",
+            "data_element_type": "N0",
+            "definition": "A pointer to the diagnosis code in the order of importance to this service",
+            "maximum_length": 2,
+            "minimum_length": 1,
+            "codeCount": 0
+          }
+        ],
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "08",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV108 is the independent lab charges.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1073",
+        "requirement": "O",
+        "sequence": "09",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV109 is the emergency-related indicator; a \"Y\" value indicates service provided was emergency related; an \"N\" value indicates service provided was not emergency related.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Yes/No Condition or Response Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating a Yes or No condition or response",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 4
+      },
+      {
+        "data_element_number": "1340",
+        "requirement": "O",
+        "sequence": "10",
+        "repetition_count": "1",
+        "data_element_name": "Multiple Procedure Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating proper adjudication and payment determination in cases involving multiple surgical procedures during the same surgical session",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 3
+      },
+      {
+        "data_element_number": "1073",
+        "requirement": "O",
+        "sequence": "11",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV111 is early and periodic screen for diagnosis and treatment of children (EPSDT) involvement; a \"Y\" value indicates EPSDT involvement; an \"N\" value indicates no EPSDT involvement.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Yes/No Condition or Response Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating a Yes or No condition or response",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 4
+      },
+      {
+        "data_element_number": "1073",
+        "requirement": "O",
+        "sequence": "12",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV112 is the family planning involvement indicator. A \"Y\" value indicates family planning services involvement; an \"N\" value indicates no family planning services involvement.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Yes/No Condition or Response Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating a Yes or No condition or response",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 4
+      },
+      {
+        "data_element_number": "1364",
+        "requirement": "O",
+        "sequence": "13",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "If SV113 is equal to \"L\" or \"N\", then SV114 is required.",
+            "paragraph_number": "1",
+            "note_type": "C"
+          }
+        ],
+        "data_element_name": "Review Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying extenuating circumstances or justifications which might assist any review of the medical necessity for this service",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 8
+      },
+      {
+        "data_element_number": "1341",
+        "requirement": "O",
+        "sequence": "14",
+        "repetition_count": "1",
+        "data_element_name": "National or Local Assigned Review Value",
+        "data_element_type": "AN",
+        "definition": "Value assigned by national or local organizations for various healthcare data elements",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1327",
+        "requirement": "O",
+        "sequence": "15",
+        "repetition_count": "1",
+        "data_element_name": "Copay Status Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating whether or not co-payment requirements were met on a line by line basis",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 4
+      },
+      {
+        "data_element_number": "1334",
+        "requirement": "O",
+        "sequence": "16",
+        "repetition_count": "1",
+        "data_element_name": "Health Care Professional Shortage Area Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the Health Care Professional Shortage Area Code (HPSA)",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "17",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV117 is the health care manpower shortage area (HMSA) facility identification.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "116",
+        "requirement": "O",
+        "sequence": "18",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV118 is the health care manpower shortage area (HMSA) zip code.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Postal Code",
+        "data_element_type": "ID",
+        "definition": "Code defining international postal zone code excluding punctuation and blanks (zip code for United States)",
+        "maximum_length": 15,
+        "minimum_length": 3,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "19",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "SV119 is a non-covered service amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1337",
+        "requirement": "O",
+        "sequence": "20",
+        "repetition_count": "1",
+        "data_element_name": "Level of Care Code",
+        "data_element_type": "ID",
+        "definition": "Code specifying the level of care provided by a nursing home facility",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 8
+      },
+      {
+        "data_element_number": "1360",
+        "requirement": "O",
+        "sequence": "21",
+        "repetition_count": "1",
+        "data_element_name": "Provider Agreement Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating the type of agreement under which the provider is submitting this claim",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 7
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "278",
+      "name": "Health Care Services Review Information"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "SV1",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=SV1&title=Professional+Service&signature=9717be7502e53d6b6e4655a0768f25742c866ef46af21aa528d6b8ea84042fa5",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

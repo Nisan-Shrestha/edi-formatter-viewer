@@ -1,0 +1,1777 @@
+{
+  "elt": {
+    "data_element_number": "66",
+    "data_element_name": "Identification Code Qualifier",
+    "data_element_type": "ID",
+    "definition": "Code designating the system/method of code structure used for Identification Code (67)",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "0",
+        "content": "Petroleum Industry Exchange (PETROEX) Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1",
+        "content": "D-U-N-S Number, Dun & Bradstreet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2",
+        "content": "Standard Carrier Alpha Code (SCAC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3",
+        "content": "Federal Maritime Commission (Ocean) (FMC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4",
+        "content": "International Air Transport Association (IATA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6",
+        "content": "Plant Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7",
+        "content": "Loading Dock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9",
+        "content": "D-U-N-S+4, D-U-N-S Number with Four Character Suffix",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Department of Defense Activity Address Code (DODAAC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Drug Enforcement Administration (DEA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Telephone Number (Phone)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Federal Reserve Routing Code (FRRC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Standard Address Number (SAN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "ZIP Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Automated Broker Interface (ABI) Routing Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "FIPS-55 (Named Populated Places)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Standard Point Location Code (SPLC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Health Industry Number (HIN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Council of Petroleum Accounting Societies code (COPAS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Journal of Commerce (JOC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Employer's Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Carrier's Customer Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Petroleum Accountants Society of Canada Company Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Government Bill Of Lading Office Code (GBLOC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "American Paper Institute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Grid Location and Facility Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "American Petroleum Institute Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Bank Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned to a bank within a country (non-USA); also called a Bank Sort Code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "32",
+        "content": "Assigned by Property Operator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Commercial and Government Entity (CAGE)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Social Security Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Electronic Mail Internal System Address Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "Customs House Broker License Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "37",
+        "content": "United Nations Vendor Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Country Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Local Union Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Electronic Mail User Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the Electronic Mail User locally defined and maintained between trading partners",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "41",
+        "content": "Telecommunications Carrier Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the Interexchange carrier for the charges being billed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "42",
+        "content": "Telecommunications Pseudo Carrier Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A code similar to the standard Carrier Identification Code which is used to identify the local exchange service providers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "43",
+        "content": "Alternate Social Security Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The social security number attributed to the secondary taxpayer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "44",
+        "content": "Return Sequence Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique 16-digit number that is assigned by the transmitter to each return within a transmission",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "45",
+        "content": "Declaration Control Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique 14-digit number assigned to each taxpayer's Form 8453 (Individual Income Tax Declaration for Electronic Filing) which is used to match this form to the filed return",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "46",
+        "content": "Electronic Transmitter Identification Number (ETIN)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique number assigned to each transmitter and software developer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "47",
+        "content": "Tax Authority Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Electronic Filer Identification Number (EFIN)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique number assigned to each firm, organization, or individual who is authorized to electronically file tax returns",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "49",
+        "content": "State Identification Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique number that a state taxing authority assigns an organization, firm, or individual",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "50",
+        "content": "Business License Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Fuel Inventory Adjustment Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Building",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Warehouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Post Office Box",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Division",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Originating Company Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Receiving Company Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "Holding Mortgagee Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Servicing Mortgagee Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Servicer-holder Mortgagee Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "One Call Agency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Integrated Postsecondary Education Data System (IPEDS) set of codes maintained by the U.S. Department of Education's National Center of Education Statistics, Washington, D.C.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "The College Board's Admission Testing Program (ATP), administered by the Educational Testing Service (ETS), 4-digit list of postsecondary educational institutions.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Federal Interagency Commission on Education (FICE) number. Available from the United States Department of Education, National Center for Education Statistics.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "American College Testing (ACT) list of postsecondary educational institutions.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "State or Province Assigned Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Local School District or Jurisdiction Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "National Center for Education Statistics (NCES) Common Core of Data (CCD) number for PreK - 12 institutions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "The College Board and ACT 6 digit code list of secondary educational institutions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Classification of Instructional Programs (CIP) coding structure maintained by the U.S. Department of Education's National Center for Education Statistics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Higher Education General Information Survey (HEGIS) maintained by the U.S.\nDepartment of Education's National Center for Education Statistics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Congressional District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "California Ethnic Subgroups Code Table",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "91",
+        "content": "Assigned by Seller or Seller's Agent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "92",
+        "content": "Assigned by Buyer or Buyer's Agent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Code assigned by the organization originating the transaction set",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Code assigned by the organization that is the ultimate destination of the transaction set",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "Assigned By Transporter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "96",
+        "content": "Assigned By Pipeline Operator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "97",
+        "content": "Receiver's Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Derived from the entries in the Military Assistance Program Address Directory (MAPAD) or the Department of Defense Active Address Code (DoDAAC). Represents the location of the ultimate consignee",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "98",
+        "content": "Purchasing Office",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Purchasing Office (location and address) identified by a unique number found in Appendix N of the Defense Federal Acquisition Regulation Supplement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "99",
+        "content": "Office of Workers Compensation Programs (OWCP) Agency Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A",
+        "content": "U.S. Customs Carrier Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Approver ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A2",
+        "content": "Military Assistance Program Address Code (MAPAC)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Contained in the Military Assistance Program Address Directory (MAPAD); represents the location of an entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A3",
+        "content": "Assigned by Third Party",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A4",
+        "content": "Assigned by Clearinghouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A5",
+        "content": "Committee on Uniform Security Identification Procedures (CUSIP) Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Financial Identification Numbering System (FINS) Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A7",
+        "content": "Automated Commercial Environment Identification Code (ACEID)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Postal Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "US Environmental Protection Agency (EPA) Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Attachment Control Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Means of associating electronic claim with documentation forwarded by other means",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AD",
+        "content": "Blue Cross Blue Shield Association Plan Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unique 3-digit number assigned to independent Blue Cross or Blue Shield plans by Blue Cross/Blue Shield Association",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AE",
+        "content": "Alberta Energy Resources Conservation Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Rental Location Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Automotive Identifier for Canada Customs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Anesthesia License Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "License number issued by Board of Anesthesiologist",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AP",
+        "content": "Alberta Petroleum Marketing Commission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "British Columbia Ministry of Energy Mines and Petroleum Resources",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Blue Cross Provider Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned by Blue Cross Plan to a provider of services",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BE",
+        "content": "Common Language Location Identification (CLLI)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The standard address location code for a specific equipment location as used in the telephone industry",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BG",
+        "content": "Badge Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Canada Customs & Revenue Agency (CCRA) Business Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Benefit Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Blue Shield Provider Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned by Blue Shield Plan to a provider of services",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "C",
+        "content": "Insured's Changed Unique Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Insured or Subscriber",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Health Maintenance Organization (HMO) Provider Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C5",
+        "content": "Customer Identification File",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Statistics Canada Canadian College Student Information System Course Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Statistics Canada Canadian College Student Information System Institution Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Statistics Canada University Student Information System Curriculum Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Contract Division",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Bureau of the Census Filer Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Canadian Financial Institution Routing Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "CHAMPUS (Civilian Health and Medical Program of the Uniformed Services) Identification Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number issued by CHAMPUS organization to a unique provider of services",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CL",
+        "content": "Corrected Loan Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A new or corrected number used to identify a loan",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CM",
+        "content": "U.S. Customs Service (USCS) Manufacturer Identifier (MID)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An identification code for a manufacturer which is constructed according to U.S. Customs Service Directive 3500-13",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CN",
+        "content": "National Center for Education Statistics (NCES) Course Classification System for Secondary Schools",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Canadian Petroleum Association",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Credit Repository",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Statistics Canada University Student Information System University Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Court Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Census Schedule D",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "United States Department of Education Guarantor Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "United States Department of Education Lender Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DN",
+        "content": "Dentist License Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "License number issued by American Dental Association",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DO",
+        "content": "Door",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Data Processing Point",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Gas Industry Standards Board (GISB) Data Reference Number (DRN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "United States Department of Education School Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Hazard Insurance Policy Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "ARI Electronic Commerce Location ID Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Theatre Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned by the exhibition company",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EI",
+        "content": "Employee Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EL",
+        "content": "Elevator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "U.S. Environmental Protection Agency (EPA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EQ",
+        "content": "Insurance Company Assigned Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Mortgagee Assigned Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ES",
+        "content": "Automated Export System (AES) Filer Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ET",
+        "content": "Educational Testing Service List of International Postsecondary Institutions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F",
+        "content": "Document Custodian Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Facility Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Field Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A code assigned by regulatory agencies to a surface area",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FC",
+        "content": "Federal Court Jurisdiction Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FD",
+        "content": "Federal Court Divisional Office Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FE",
+        "content": "Facility Federal Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Federal Taxpayer's Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJ",
+        "content": "Federal Jurisdiction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Floor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FN",
+        "content": "U.S. Environmental Protection Agency (EPA) Laboratory Certification Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Payee Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GA",
+        "content": "Primary Agent Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GC",
+        "content": "GAS*CODE",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Centers for Medicare and Medicaid Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HN",
+        "content": "Health Insurance Claim (HIC) Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unique number assigned to individual for submitting claims covered by Medicare benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HS",
+        "content": "House (Canadian Grain Elevator)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Secondary Marketing Investor Assigned Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "UCC EDI Communications ID (Comm ID)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "II",
+        "content": "Standard Unique Health Identifier for each Individual in the United States",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IP",
+        "content": "U.S. Customs Carrier Initiative Program (CIP) Participant Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J",
+        "content": "Mortgage Electronic Registration System Organization Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "Census Schedule K",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L",
+        "content": "Investor Assigned Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Agency Location Code (U.S. Government)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LD",
+        "content": "NISO Z39.53 Language Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "ISO 639 Language Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Labeler Identification Code (LIC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Loan Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique number used to identify a loan on a property, entity, or location at a financial institution or mortgage broker",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "M",
+        "content": "Certificate Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M3",
+        "content": "Disbursing Station",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "DOD Disbursing Offices (location and address) can be identified by a unique number found in departmental regulations",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "M4",
+        "content": "Department of Defense Routing Identifier Code (RIC)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An integral and predetermined participant in an established logistical system performing general logistic control, distribution, and storage functions",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "M5",
+        "content": "Jurisdiction Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M6",
+        "content": "Division Office Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Mail Stop",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Medical Information Bureau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Medicaid Provider Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned to a health care provider for submitting claims covered by Medicaid benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MD",
+        "content": "Manitoba Department of Mines and Resources",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Member Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Market",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Multiple Listing Service Vendor - Multiple Listing Service Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Mortgage Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Major Organizational Entity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "Medicare Provider Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned to a health care provider for submitting claims covered by Medicare benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MR",
+        "content": "Medicaid Recipient Identification Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unique identification number assigned to each member covered under a subscriber's contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N",
+        "content": "Insured's Unique Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "National Association of Realtors - Multiple Listing Service Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "Mode Designator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NI",
+        "content": "National Association of Insurance Commissioners (NAIC) Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NO",
+        "content": "National Criminal Information Center Originating Agency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NR",
+        "content": "Non Resident Alien Registration Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Occupation Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies individual's occupation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OP",
+        "content": "On-line Payment and Collection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Secondary Agent Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Public Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Provider Commercial Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unique number assigned to the provider for submitting claims to commercial insurance carriers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PI",
+        "content": "Payor Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Pharmacy Processor Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unique number assigned to each pharmacy for submitting claims",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PR",
+        "content": "Pier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Regulatory Agency Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A number assigned to a regulatory jurisdiction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RB",
+        "content": "Real Estate Agent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Real Estate Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Real Estate Broker Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Real Estate License Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Office of Regulatory Information Systems (ORIS) Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Ramp",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Railroad Track",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S",
+        "content": "Title Insurance Policy Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Tertiary Agent Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Social Insurance Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Saskatchewan Department of Energy Mines and Resources",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SF",
+        "content": "Suffix Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A code assigned by a regulatory agency to operator numbers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SI",
+        "content": "Standard Industry Code (SIC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "State or Province Jurisdiction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SK",
+        "content": "State/Provincial Lottery License Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "State License Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number uniquely issued to provider by state licensing board",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SP",
+        "content": "Specialty License Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "License number issued to identify providers unique area of practice",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ST",
+        "content": "State/Province License Tag",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Service Provider Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Society for Worldwide Interbank Financial Telecommunications (SWIFT) Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Taxpayer ID Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Internal Revenue Service Terminal Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Transport4 Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Transport4 Shipper Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TZ",
+        "content": "Department Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UC",
+        "content": "Consumer Credit Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UI",
+        "content": "Unit Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UL",
+        "content": "Global Location Number (GLN)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A globally unique 13 digit code for the identification of a legal, functional or physical location within the Uniform Code Council (UCC) and International Article Number Association (EAN) numbering system",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UP",
+        "content": "Unique Physician Identification Number (UPIN)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned to the provider by the National Registry for Medicare identification purposes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UR",
+        "content": "Uniform Resource Locator (URL)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "US",
+        "content": "Unique Supplier Identification Number (USIN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WR",
+        "content": "Wine Region Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WS",
+        "content": "Education Language Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X1",
+        "content": "National Center for Education Statistics Unit Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XV",
+        "content": "Centers for Medicare and Medicaid Services PlanID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XX",
+        "content": "Centers for Medicare and Medicaid Services National Provider Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XY",
+        "content": "District Assigned Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZC",
+        "content": "Contractor Establishment Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZN",
+        "content": "Zone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZY",
+        "content": "Temporary Identification Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A temporary ID to be used until a permanent ID is processed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 241
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACT",
+      "name": "Account Identification"
+    },
+    {
+      "id": "B11",
+      "name": "Beginning Segment for Shipment Status Inquiry"
+    },
+    {
+      "id": "BIX",
+      "name": "Beginning Segment for Automotive Inspection"
+    },
+    {
+      "id": "BR",
+      "name": "Beginning Segment for Material Management"
+    },
+    {
+      "id": "BTI",
+      "name": "Beginning Tax Information"
+    },
+    {
+      "id": "BVA",
+      "name": "Beginning Vehicle Advice"
+    },
+    {
+      "id": "BVB",
+      "name": "Beginning Segment for Vehicle Baying Order"
+    },
+    {
+      "id": "BVP",
+      "name": "Beginning Segment for Vehicle Shipping Order"
+    },
+    {
+      "id": "BVS",
+      "name": "Beginning Segment for Vehicle Service"
+    },
+    {
+      "id": "C2",
+      "name": "Bank ID"
+    },
+    {
+      "id": "CDS",
+      "name": "Case Description"
+    },
+    {
+      "id": "CI",
+      "name": "Carrier Interchange Agreement"
+    },
+    {
+      "id": "CLR",
+      "name": "Car Location Routing Request"
+    },
+    {
+      "id": "CQ",
+      "name": "Credentials and Qualifications"
+    },
+    {
+      "id": "CRS",
+      "name": "Course Record"
+    },
+    {
+      "id": "CSE",
+      "name": "Educational Course Information"
+    },
+    {
+      "id": "DEL",
+      "name": "Delivery Logistics"
+    },
+    {
+      "id": "E1",
+      "name": "Empty Car Disposition - Pended Destination Consignee"
+    },
+    {
+      "id": "EMS",
+      "name": "Employment Position"
+    },
+    {
+      "id": "ENE",
+      "name": "Electronic Systems Environment"
+    },
+    {
+      "id": "ENT",
+      "name": "Entity"
+    },
+    {
+      "id": "ERI",
+      "name": "Entity Relationship"
+    },
+    {
+      "id": "F01",
+      "name": "Identification of Claim (Claimant Originated)"
+    },
+    {
+      "id": "F6X",
+      "name": "Identification (Automotive)"
+    },
+    {
+      "id": "FBB",
+      "name": "Foreign and Industry Business"
+    },
+    {
+      "id": "FOS",
+      "name": "Field of Study"
+    },
+    {
+      "id": "IND",
+      "name": "Additional Individual Demographic Information"
+    },
+    {
+      "id": "LCD",
+      "name": "Place/Location Description"
+    },
+    {
+      "id": "LUI",
+      "name": "Language Use"
+    },
+    {
+      "id": "M13",
+      "name": "Manifest Amendment Details"
+    },
+    {
+      "id": "N1",
+      "name": "Party Identification"
+    },
+    {
+      "id": "NM1",
+      "name": "Individual or Organizational Name"
+    },
+    {
+      "id": "OPS",
+      "name": "Program Subject Area and Eligibility"
+    },
+    {
+      "id": "PCL",
+      "name": "Previous College"
+    },
+    {
+      "id": "PR2",
+      "name": "Price Request Parameter List 2"
+    },
+    {
+      "id": "PSA",
+      "name": "Partner Share Accounting"
+    },
+    {
+      "id": "PT",
+      "name": "Patron"
+    },
+    {
+      "id": "PWK",
+      "name": "Paperwork"
+    },
+    {
+      "id": "RT",
+      "name": "Rate Destination"
+    },
+    {
+      "id": "RYL",
+      "name": "Royalty Payment"
+    },
+    {
+      "id": "S1",
+      "name": "Stop-off Name"
+    },
+    {
+      "id": "SDQ",
+      "name": "Destination Quantity"
+    },
+    {
+      "id": "SES",
+      "name": "Academic Session Header"
+    },
+    {
+      "id": "SPK",
+      "name": "Specimen Kit Information"
+    },
+    {
+      "id": "TD5",
+      "name": "Carrier Details (Routing Sequence/Transit Time)"
+    },
+    {
+      "id": "TFS",
+      "name": "Tax Form"
+    },
+    {
+      "id": "TUD",
+      "name": "Trade Union Data"
+    },
+    {
+      "id": "VR",
+      "name": "Rate Origin"
+    },
+    {
+      "id": "WLD",
+      "name": "Workload Detail"
+    },
+    {
+      "id": "XPO",
+      "name": "Preassigned Purchase Order Numbers"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "66",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=66&title=Identification+Code+Qualifier&signature=450a53c431d2eae165e50e03af9662f1f9e62fa8a1b4018b681a5931248563c1",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

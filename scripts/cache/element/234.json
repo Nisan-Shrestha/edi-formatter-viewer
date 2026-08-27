@@ -1,0 +1,355 @@
+{
+  "elt": {
+    "data_element_number": "234",
+    "data_element_name": "Product/Service ID",
+    "data_element_type": "AN",
+    "definition": "Identifying number for a product or service",
+    "maximum_length": 48,
+    "minimum_length": 1,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACK",
+      "name": "Line Item Acknowledgment"
+    },
+    {
+      "id": "ADJ",
+      "name": "Adjustments to Balances or Services"
+    },
+    {
+      "id": "AM1",
+      "name": "Informational Values"
+    },
+    {
+      "id": "AP1",
+      "name": "Alternate Parts"
+    },
+    {
+      "id": "AXL",
+      "name": "Vehicle Axle Measurements"
+    },
+    {
+      "id": "BLI",
+      "name": "Basic Baseline Item Data"
+    },
+    {
+      "id": "CRO",
+      "name": "Credit Report Order Details"
+    },
+    {
+      "id": "DLV",
+      "name": "Deliverable Information"
+    },
+    {
+      "id": "DP",
+      "name": "Auto Claim Detail - Parts"
+    },
+    {
+      "id": "EMP",
+      "name": "Employer"
+    },
+    {
+      "id": "F07",
+      "name": "Auto Claim Detail"
+    },
+    {
+      "id": "G17",
+      "name": "Item Detail - Invoice"
+    },
+    {
+      "id": "G19",
+      "name": "Line Item Detail - Quantity/Unit of Measure/Price Differences"
+    },
+    {
+      "id": "G21",
+      "name": "Product Information"
+    },
+    {
+      "id": "G28",
+      "name": "Line Item Numbers"
+    },
+    {
+      "id": "G39",
+      "name": "Item Characteristics - Vendor's Selling Unit"
+    },
+    {
+      "id": "G45",
+      "name": "Line Item Detail - Promotion"
+    },
+    {
+      "id": "G51",
+      "name": "Free Goods/Product Condition"
+    },
+    {
+      "id": "G54",
+      "name": "Module Description"
+    },
+    {
+      "id": "G55",
+      "name": "Item Characteristics - Consumer Unit"
+    },
+    {
+      "id": "G68",
+      "name": "Line Item Detail - Product"
+    },
+    {
+      "id": "G83",
+      "name": "Line Item Detail/Direct Store Delivery"
+    },
+    {
+      "id": "G89",
+      "name": "Line Item Detail - Adjustment"
+    },
+    {
+      "id": "HCP",
+      "name": "Health Care Pricing"
+    },
+    {
+      "id": "ID1",
+      "name": "Item Detail Dimensions"
+    },
+    {
+      "id": "ID3",
+      "name": "Dimensions Detail"
+    },
+    {
+      "id": "IT1",
+      "name": "Baseline Item Data (Invoice)"
+    },
+    {
+      "id": "IT8",
+      "name": "Conditions of Sale"
+    },
+    {
+      "id": "JID",
+      "name": "Equipment Detail"
+    },
+    {
+      "id": "JIL",
+      "name": "Line Item Detail for the Operating Expense Statement"
+    },
+    {
+      "id": "LAD",
+      "name": "Lading Detail"
+    },
+    {
+      "id": "LIC",
+      "name": "License Information"
+    },
+    {
+      "id": "LIN",
+      "name": "Item Identification"
+    },
+    {
+      "id": "LS1",
+      "name": "Asset Item Identification"
+    },
+    {
+      "id": "MIC",
+      "name": "Mortgage Insurance Coverage"
+    },
+    {
+      "id": "MII",
+      "name": "Mortgage Insurance Information"
+    },
+    {
+      "id": "MNC",
+      "name": "Mortgage Note Characteristics"
+    },
+    {
+      "id": "PKL",
+      "name": "Multi-Pack Configuration"
+    },
+    {
+      "id": "PO1",
+      "name": "Baseline Item Data"
+    },
+    {
+      "id": "POC",
+      "name": "Line Item Change"
+    },
+    {
+      "id": "Q8",
+      "name": "Detail Delivery Exception Information"
+    },
+    {
+      "id": "RC",
+      "name": "Root Cause"
+    },
+    {
+      "id": "REP",
+      "name": "Repair Action"
+    },
+    {
+      "id": "SCM",
+      "name": "Credit Score Model"
+    },
+    {
+      "id": "SER",
+      "name": "Service Charges"
+    },
+    {
+      "id": "SI",
+      "name": "Service Characteristic Identification"
+    },
+    {
+      "id": "SII",
+      "name": "Sales Item Information"
+    },
+    {
+      "id": "SLN",
+      "name": "Subline Item Detail"
+    },
+    {
+      "id": "SR",
+      "name": "Requested Service Schedule"
+    },
+    {
+      "id": "SV2",
+      "name": "Institutional Service"
+    },
+    {
+      "id": "SVC",
+      "name": "Service Information"
+    },
+    {
+      "id": "SVD",
+      "name": "Service Line Adjudication"
+    },
+    {
+      "id": "TIS",
+      "name": "Title Insurance Services"
+    },
+    {
+      "id": "UCS",
+      "name": "Underwriting Considerations"
+    },
+    {
+      "id": "W01",
+      "name": "Line Item Detail - Warehouse"
+    },
+    {
+      "id": "W04",
+      "name": "Item Detail Total"
+    },
+    {
+      "id": "W07",
+      "name": "Item Detail For Stock Receipt"
+    },
+    {
+      "id": "W12",
+      "name": "Warehouse Item Detail"
+    },
+    {
+      "id": "W19",
+      "name": "Warehouse Adjustment Item Detail"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "234",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=234&title=Product%2FService+ID&signature=78e666e3dc43e278b0e5d6d60e94cf00cdb692f8ec13e75b612d650f5f30399c",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

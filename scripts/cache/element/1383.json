@@ -1,0 +1,228 @@
+{
+  "elt": {
+    "data_element_number": "1383",
+    "data_element_name": "Claim Submission Reason Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying reason for claim submission",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "00",
+        "content": "Original",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "01",
+        "content": "Cancellation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Corrected and Verified Original Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Corrected and Verified Final Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Replace",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Duplicate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Pre-Determination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Encounter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Resubmission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Proposed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Cancel to be Reissued",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Reissue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Final Transmission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Information Copy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Verify",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Late Charges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Predetermination of Dental Benefits",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Information is intended for dental predetermination purposes only",
+            "paragraph_number": "1"
+          }
+        ]
+      }
+    ],
+    "codeCount": 18
+  },
+  "appearsInSegments": [
+    {
+      "id": "CLM",
+      "name": "Health Claim"
+    },
+    {
+      "id": "CSI",
+      "name": "Claim Status Information"
+    },
+    {
+      "id": "OI",
+      "name": "Other Health Insurance Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1383",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1383&title=Claim+Submission+Reason+Code&signature=7fade79c08c4c54252f16e52b4277c7be07ec7b6f7b35c2dfc1e531be0ccd46c",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

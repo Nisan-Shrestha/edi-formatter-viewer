@@ -1,0 +1,6368 @@
+{
+  "elt": {
+    "data_element_number": "355",
+    "data_element_name": "Unit or Basis for Measurement Code",
+    "data_element_type": "ID",
+    "definition": "Code specifying the units in which a value is being expressed, or manner in which a measurement has been taken",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "01",
+        "content": "Actual Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1A",
+        "content": "Car Mile",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One freight car moving one mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1B",
+        "content": "Car Count",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of freight cars moving over a specified track",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1C",
+        "content": "Locomotive Count",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of locomotives moved over a specified track",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1D",
+        "content": "Caboose Count",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of cabooses moved over a specified track",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1E",
+        "content": "Empty Car",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unloaded or empty cars moving over a specified track",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1F",
+        "content": "Train Mile",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The first locomotive in a train moving one mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1G",
+        "content": "Fuel Usage (Gallons)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of gallons of diesel fuel used to move a train or all trains over specified trackage",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1H",
+        "content": "Caboose Mile",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One caboose moving one mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1I",
+        "content": "Fixed Rate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates a predetermined or set rate for usage of a facility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1J",
+        "content": "Ton Miles",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Tons of freight multiplied by the number of times moved; includes non-revenue freight such as material used to maintain trackage and right-of-way",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1K",
+        "content": "Locomotive Mile",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One locomotive moving one mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1L",
+        "content": "Total Car Count",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The sum of cars, locomotives, and cabooses moving over a specified track; the conversion rate for locomotives and cabooses is set by contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1M",
+        "content": "Total Car Mile",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The sum of car miles, locomotive miles, and caboose miles moved over a specified track; the conversion rate for locomotives and cabooses is set by contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1N",
+        "content": "Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1O",
+        "content": "Season",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1P",
+        "content": "Tank Car",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1Q",
+        "content": "Frames",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1R",
+        "content": "Transactions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1T",
+        "content": "Terabecquerel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1X",
+        "content": "Quarter Mile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Statute Mile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2A",
+        "content": "Radians Per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of angular velocity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2B",
+        "content": "Radians Per Second Squared",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of angular acceleration",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2C",
+        "content": "Roentgen",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of X-radiation or gamma radiation equal to the amount of radiation that produces in one cubic centimeter of dry air at 0 degrees Celsius and standard atmospheric pressure ionization of either sign equal to one electrostatic unit of charge",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2D",
+        "content": "Ship Set",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2F",
+        "content": "Volts Per Meter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of electrical field strength",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2G",
+        "content": "Volts (Alternating Current)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of electrical potential",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2H",
+        "content": "Volts (Direct Current)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of electrical potential",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2I",
+        "content": "British Thermal Units (BTUs) Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "British thermal units per hour",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2J",
+        "content": "Cubic Centimeters Per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2K",
+        "content": "Cubic Feet Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2L",
+        "content": "Cubic Feet Per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2M",
+        "content": "Centimeters Per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of speed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2N",
+        "content": "Decibels",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit for expressing the relative intensity of sounds on a scale of 0 for the least perceptible sound to about 130 for the average pain level",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2P",
+        "content": "Kilobyte",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of computer storage capacity equal to 1000 bytes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2Q",
+        "content": "Kilobecquerel",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of radiation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2R",
+        "content": "Kilocurie",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of radiation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2U",
+        "content": "Megagram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of mass",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2V",
+        "content": "Megagrams Per Hour",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2W",
+        "content": "Bin",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Storage container used as a unit of measurement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2X",
+        "content": "Meters Per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of linear speed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2Y",
+        "content": "Milliroentgen",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of radiation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2Z",
+        "content": "Millivolts",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of electrical potential",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "03",
+        "content": "Seconds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3B",
+        "content": "Megajoule",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of energy or heat",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "3C",
+        "content": "Manmonth",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of work output by a single person during a typical work month",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "3E",
+        "content": "Pounds Per Pound of Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3F",
+        "content": "Kilograms Per Liter of Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3G",
+        "content": "Pounds Per Piece of Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3H",
+        "content": "Kilograms Per Kilogram of Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3I",
+        "content": "Kilograms Per Piece of Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "Small Spray",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4A",
+        "content": "Bobbin",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylinder or spindle on which yarn or thread is wound",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4B",
+        "content": "Cap",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Designates that the cap of a container is manufactured to dimensions that enable it to be used as a measuring device when mixing the contents of the container with another substance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4C",
+        "content": "Centistokes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "1 * 10/-6 square meters/second",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4D",
+        "content": "Curie",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of radioactivity equal to 3.7 * 10/10 disintegrations per second",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4E",
+        "content": "20-Pack",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Pack containing 20 units",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4F",
+        "content": "100-Pack",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Pack containing 100 units",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4G",
+        "content": "Microliter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "1/1,000,000 liter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4I",
+        "content": "Meters Per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of linear speed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4J",
+        "content": "Meters Per Second Per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of acceleration",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4K",
+        "content": "Milliamperes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of electrical current",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4L",
+        "content": "Megabyte",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of computer storage capacity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4M",
+        "content": "Milligrams Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4N",
+        "content": "Megabecquerel",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of radiation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4O",
+        "content": "Microfarad",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of electrical capacitance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4P",
+        "content": "Newtons Per Meter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of measure for surface tension",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4Q",
+        "content": "Ounce Inch",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of torque",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4R",
+        "content": "Ounce Foot",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of torque",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4S",
+        "content": "Pascal",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of pressure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4T",
+        "content": "Picofarad",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of electrical capacitance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4U",
+        "content": "Pounds Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4V",
+        "content": "Cubic Meter Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4W",
+        "content": "Ton Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4X",
+        "content": "Kiloliter Per Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "05",
+        "content": "Lifts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5A",
+        "content": "Barrels per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of 42 gallon barrels pumped or mixed in a time period of one minute",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5B",
+        "content": "Batch",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The quantity of material produced at one operation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5C",
+        "content": "Gallons per Thousand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of gallons of a component material used per one thousand gallons of a process made",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5D",
+        "content": "Proof Gallons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5E",
+        "content": "MMSCF/Day",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One million standard cubic feet of gas per day",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5F",
+        "content": "Pounds per Thousand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of pounds of solid material used in each 1000 gallons of fluid, mixed or pumped",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5G",
+        "content": "Pump",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of pumps used on a specific job",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5H",
+        "content": "Stage",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A period or step in a process or development",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5I",
+        "content": "Standard Cubic Foot",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One cubic foot of gas measured at a fixed temperature and pressure; the value used for the temperature and pressure varies depending on the type of gas being measured",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5J",
+        "content": "Hydraulic Horse Power",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A calculated measure of Horse Power using the formula rate (barrels per minute) times pressure (pounds per square inch) divided by 40.8",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5K",
+        "content": "Count per Minute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5P",
+        "content": "Seismic Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5Q",
+        "content": "Seismic Line",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Digits",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Expresses a value using total number of digits, e.g., 6 digits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "07",
+        "content": "Strand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Heat Lots",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8C",
+        "content": "Cord",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8D",
+        "content": "Duty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8P",
+        "content": "Project",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8R",
+        "content": "Program",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8S",
+        "content": "Session",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8U",
+        "content": "Square Kilometer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Tire",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Outfit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Packet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Ration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Shot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Stick",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "115 Kilogram Drum",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylindrical container whose contents weigh 115 kilograms when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "17",
+        "content": "100 Pound Drum",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylindrical container whose contents weigh 100 pounds when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "18",
+        "content": "55 Gallon Drum",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylindrical container whose volume is equal to 55 gallons",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "19",
+        "content": "Tank Truck",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A liquid-carrying highway vehicle whose volume is variable according to the customer's needs and which is used as a measure of goods ordered, sold, and delivered; differs from a tank car which transports liquids by rail",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "20",
+        "content": "20 Foot Container",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A sea-land rectangular container box whose capacity is defined by its longest dimension and by which product shipments are measured and billed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "21",
+        "content": "40 Foot Container",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A sea-land rectangular container box whose capacity is defined by its longest dimension and by which product shipments are measured and billed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "22",
+        "content": "Deciliter per Gram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents viscosity, Cuene intrinsic viscosity, and limit intrinsic viscosity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "23",
+        "content": "Grams per Cubic Centimeter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents product density",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "24",
+        "content": "Theoretical Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Grams per Square Centimeter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents product basis weight",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "26",
+        "content": "Actual Tons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Theoretical Tons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Kilograms per Square Meter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents product basis weight",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "29",
+        "content": "Pounds per 1000 Square Feet",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents product basis weight",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "30",
+        "content": "Horsepower Days per Air Dry Metric Tons",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents the energy requirements for processing a product",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "31",
+        "content": "Catchweight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Kilograms per Air Dry Metric Tons",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents chemical addition rate during product manufacture or chemical addition within the finished product",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "33",
+        "content": "Kilopascal Square Meters per Gram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents burst index measurement for pulp products",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "34",
+        "content": "Kilopascals per Millimeter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents hardness index of pulp products",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "35",
+        "content": "Milliliters per Square Centimeter Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents porosity of a sheet of material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "36",
+        "content": "Cubic Feet per Minute per Square Foot",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents porosity of a sheet of material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "37",
+        "content": "Ounces per Square Foot",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents sheet weight",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "38",
+        "content": "Ounces per Square Foot per 0.01 Inch",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents sheet density",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "39",
+        "content": "Basis Points",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Milliliter per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents rate of absorbency",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "41",
+        "content": "Milliliter per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents rate of absorbency",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "43",
+        "content": "Super Bulk Bag",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cloth, plastic, or paper-based bag having the dimensions of the pallet on which it is constructed and varying in height according to the weight and density of product contained; typically transports dry, loose materials in bulk form",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "44",
+        "content": "500 Kilogram Bulk Bag",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A flexible container for bulk goods whose contents weigh 500 kilograms when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "45",
+        "content": "300 Kilogram Bulk Bag",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A flexible container for bulk goods whose contents weigh 300 kilograms when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "46",
+        "content": "25 Kilogram Bulk Bag",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A flexible container for bulk goods whose contents weigh 25 kilograms when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "47",
+        "content": "50 Pound Bag",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A flexible container whose contents weigh 50 pounds when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "48",
+        "content": "Bulk Car Load",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A fully loaded rail car containing dry bulk loose materials",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "50",
+        "content": "Actual Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Actual Tonnes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Credits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Theoretical Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Theoretical Tonnes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Sitas",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Mesh",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Linear measurement of the open area of screen, net, weave, or similarly constructed item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "58",
+        "content": "Net Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Parts Per Million",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Percent Weight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "Parts Per Billion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Percent Per 1000 Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Failure Rate In Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Pounds Per Square Inch Gauge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Coulomb",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of charge",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "66",
+        "content": "Oersteds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Siemens",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of admittance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "68",
+        "content": "Ampere",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Test Specific Scale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Volt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Volt-Ampere Per Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Watts Per Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Ampere Turn Per Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Milli Pascals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Gauss",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Mil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Kilogauss",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Electron Volt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Pounds Per Square Inch Absolute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Henry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of inductance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "82",
+        "content": "Ohm",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of resistance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "83",
+        "content": "Farad",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of capacitance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "84",
+        "content": "Kilo Pounds Per Square Inch (KSI)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "Foot Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "86",
+        "content": "Joules",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Pounds per Cubic Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Poise",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "Saybold Universal Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure of kinematic viscosity, usually of oil",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "91",
+        "content": "Stokes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "92",
+        "content": "Calories per Cubic Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Calories per Gram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Curl Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "20,000 Gallon Tankcar",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A 20,000 gallon liquid capacity enclosed rail car",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "96",
+        "content": "10,000 Gallon Tankcar",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A 10,000 gallon liquid capacity enclosed rail car",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "97",
+        "content": "10 Kilogram Drum",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylindrical container whose contents weigh 10 kilograms when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "98",
+        "content": "15 Kilogram Drum",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylindrical container whose contents weigh 15 kilograms when full",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "99",
+        "content": "Watt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A8",
+        "content": "Dollars per Hours",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A rate expressed in dollars per hour to be charged for each hour worked",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AA",
+        "content": "Ball",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Bulk Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Acre",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Bytes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A computer string of data that consists of a quantity of bits, treated as a unit; a bit is a binary digit",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AE",
+        "content": "Amperes per Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Centigram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of metric weight equal to 0.01 gram or 0.000035 ounce",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AG",
+        "content": "Angstrom",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Additional Minutes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The minutes, usually associated with usage-sensitive pricing of telecommunication services, which are above the minutes allowed for that particular service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AI",
+        "content": "Average Minutes Per Call",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The total number of minutes of a category of calls divided by the total number of calls within the category for telephone services calculated to provide call summary details",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AJ",
+        "content": "Cop",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cylindrical or conical mass of thread, yarn, or cable on a quill or a tube",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AK",
+        "content": "Fathom",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of length equal to 6.0 feet or 1.829 meters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AL",
+        "content": "Access Lines",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of lines subject to Carrier Access Line Charges",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AM",
+        "content": "Ampoule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Minutes or Messages",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of minutes or messages contracted or used in telephone services where either the number of minutes or messages are the unit of measure for the calculation of charges",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AO",
+        "content": "Ampere-turn",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Aluminum Pounds Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Anti-hemophilic Factor (AHF) Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Intravenous administering of blood products that have been tested for potency against the U.S. medical unit of measure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AR",
+        "content": "Suppository",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Assortment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Atmosphere",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Equal to the pressure of the air at sea level, or approximately 14.7 pounds per square inch",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AU",
+        "content": "Ocular Insert System",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A drug delivery system which is placed in the lower conjunctival formix from which the drug diffuses through a membrane at a constant rate over a seven-day period",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AV",
+        "content": "Capsule",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A compact metallic or plastic container for liquids or solids",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AW",
+        "content": "Powder-Filled Vials",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Standard unit of intravenous blood product that has to be reconstituted with a liquid before being administered",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AX",
+        "content": "Twenty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "20 each of an item of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AY",
+        "content": "Assembly",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZ",
+        "content": "British Thermal Units (BTUs) per Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B0",
+        "content": "British Thermal Units (BTUs) per Cubic Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B1",
+        "content": "Barrels per Day",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B2",
+        "content": "Bunks",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B3",
+        "content": "Batting Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B4",
+        "content": "Barrel, Imperial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B5",
+        "content": "Billet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B6",
+        "content": "Bun",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B7",
+        "content": "Cycles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B8",
+        "content": "Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B9",
+        "content": "Batt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Bale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "Base Box",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "Bucket",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Bundle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Beam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Board Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "Bag",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Brush",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Bar",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A centimeter-gram-second unit of pressure, equal to one million dynes per square centimeter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BJ",
+        "content": "Band",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Book",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Block",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Bolt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Bulk",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "Bottle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "100 Board Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BQ",
+        "content": "Brake horse power",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The horsepower made available by an engine or turbine for driving machinery other then itself",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BR",
+        "content": "Barrel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Basket",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BT",
+        "content": "Belt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BU",
+        "content": "Bushel",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "32 dry quarts",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BV",
+        "content": "Bushel, Dry Imperial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Base Weight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BX",
+        "content": "Box",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BY",
+        "content": "British Thermal Unit (BTU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZ",
+        "content": "Million BTU's",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C0",
+        "content": "Calls",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of calls handled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "C1",
+        "content": "Composite Product Pounds (Total Weight)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Carset",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C3",
+        "content": "Centiliter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C4",
+        "content": "Carload",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C5",
+        "content": "Cost",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C6",
+        "content": "Cell",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C7",
+        "content": "Centipoise (CPS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C8",
+        "content": "Cubic Decimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C9",
+        "content": "Coil Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Case",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Carboy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Cubic Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Carat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Centigrade, Celsius",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Cubic Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CH",
+        "content": "Container",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Cubic Inches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CJ",
+        "content": "Cone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Connector",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Cylinder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Can",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Cubic Meters (Net)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Crate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Cartridge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Cubic Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Cassette",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Carton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Cup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CV",
+        "content": "Cover",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CW",
+        "content": "Hundred Pounds (CWT)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CX",
+        "content": "Coil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CY",
+        "content": "Cubic Yard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZ",
+        "content": "Combo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D1",
+        "content": "Dollars, Canadian",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D2",
+        "content": "Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D3",
+        "content": "Square Decimeter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Metric unit of area",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "D5",
+        "content": "Kilogram Per Square Centimeter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of pressure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "D8",
+        "content": "Draize Score",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D9",
+        "content": "Dyne per Square Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DB",
+        "content": "Dry Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Disk (Disc)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Degree",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Deal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Dram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Decigram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DH",
+        "content": "Miles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Dispenser",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJ",
+        "content": "Decagram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Kilometers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Deciliter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Decimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DN",
+        "content": "Deci Newton-Meter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One tenth of a Newton-meter, representing torque. A Newton-meter represents force times distance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DO",
+        "content": "Dollars, U.S.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Dozen Pair",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DQ",
+        "content": "Data Records",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of Data Records handled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DR",
+        "content": "Drum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Display",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Dry Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DU",
+        "content": "Dyne",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The unit of force in the cgs system equal to the force that would give a free mass of one gram an acceleration of one centimeter per second",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DW",
+        "content": "Calendar Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "Dynes per Centimeter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of surface tension",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DY",
+        "content": "Directory Books",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of directory books delivered to customer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DZ",
+        "content": "Dozen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E1",
+        "content": "Hectometer",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of metric length equal to 109.36 yards or 0.062 mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "E3",
+        "content": "Inches, Fraction--Average",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E4",
+        "content": "Inches, Fraction--Minimum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E5",
+        "content": "Inches, Fraction--Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E7",
+        "content": "Inches, Decimal--Average",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E8",
+        "content": "Inches, Decimal--Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E9",
+        "content": "English, (Feet, Inches)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "Each",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Electronic Mail Boxes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of Electronic Mail Boxes established for an account",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EC",
+        "content": "Each per Month",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Inches, Decimal--Nominal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EF",
+        "content": "Inches, Fraction-Nominal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EG",
+        "content": "Double-time Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Knots",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EJ",
+        "content": "Locations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EM",
+        "content": "Inches, Decimal-Minimum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Eleven pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EQ",
+        "content": "Equivalent Gallons",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents number of gallons that syrup and concentrate make of product",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EV",
+        "content": "Envelope",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Feet, Inches and Fraction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EY",
+        "content": "Feet, Inches and Decimal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EZ",
+        "content": "Feet and Decimal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Thousand Cubic Feet Per Day",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The unit of measure of the rate of production of a gas",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F2",
+        "content": "International Unit",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit accepted by an international agency; potency of a drug/vitamin based on a specific weight of that drug/vitamin",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F3",
+        "content": "Equivalent",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Weight of a substance which combines with or replaces one gram atomic weight of hydrogen",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F4",
+        "content": "Minim",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An apothecary's fluid measure; 60 minims = 1 fluid gram (approx. 5 cc)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F5",
+        "content": "MOL",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Gram-molecular weight of a gas",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F6",
+        "content": "Price Per Share",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F9",
+        "content": "Fibers per Cubic Centimeter of Air",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Fahrenheit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Fields",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FD",
+        "content": "Million Particles per Cubic Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FE",
+        "content": "Track Foot",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents rails, all ties and fittings, and subgrade",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FF",
+        "content": "Hundred Cubic Meters",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of metric volume equal to 131.0 cubic yards",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FG",
+        "content": "Transdermal Patch",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A drug delivery system which is placed on the skin and releases a drug at a constant rate through the skin",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FH",
+        "content": "Micromolar",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One millionth of a mole; a mole is a standard chemical unit",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FJ",
+        "content": "Sizing Factor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FK",
+        "content": "Fibers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Flake Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FM",
+        "content": "Million Cubic Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FO",
+        "content": "Fluid Ounce",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FP",
+        "content": "Pounds per Sq. Ft.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Feet Per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of linear speed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FS",
+        "content": "Feet Per Second",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of linear speed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FT",
+        "content": "Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FZ",
+        "content": "Fluid Ounce (Imperial)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A liquid unit of measure equal to 1/20 (.05) pint (Imperial), 28.416 cubic centimeters, or 28.416 milliliters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G2",
+        "content": "U.S. Gallons Per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G3",
+        "content": "Imperial Gallons Per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G4",
+        "content": "Gigabecquerel",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of radiation equal to 27 millicuries",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G5",
+        "content": "Gill (Imperial)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of liquid or dry measure equal to 5 fluid ounces, 8.669 cubic inches, or 142.066 cubic centimeters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G6",
+        "content": "Bit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G7",
+        "content": "Microfiche Sheet",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A film that contains photographed documents greatly reduced in size",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G8",
+        "content": "Gigacalories",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G9",
+        "content": "Gigabyte",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GA",
+        "content": "Gallon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GB",
+        "content": "Gallons/Day",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GC",
+        "content": "Grams per 100 Grams",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GD",
+        "content": "Gross Barrels",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GE",
+        "content": "Pounds per Gallon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GF",
+        "content": "Grams per 100 Centimeters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GG",
+        "content": "Great Gross (Dozen Gross)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GH",
+        "content": "Half Gallon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GI",
+        "content": "Imperial Gallons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GJ",
+        "content": "Grams per Milliliter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GK",
+        "content": "Grams per Kilogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GL",
+        "content": "Grams per Liter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GM",
+        "content": "Grams per Sq. Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GN",
+        "content": "Gross Gallons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GO",
+        "content": "Milligrams per Square Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GP",
+        "content": "Milligrams per Cubic Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GQ",
+        "content": "Micrograms per Cubic Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Gram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GS",
+        "content": "Gross",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GT",
+        "content": "Gross Kilogram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents kilograms of product and package or container",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GU",
+        "content": "Gauss per Oersteds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GV",
+        "content": "Gigajoules",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One billion joules; standard method of expressing absolute heating value of natural gas regardless of volume in the Canadian oil and gas industries",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GW",
+        "content": "Gallons Per Thousand Cubic Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GX",
+        "content": "Grain",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A small unit of weight equal to 1/480 (.002083) troy ounce, or 0.0648 gram",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GY",
+        "content": "Gross Yard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GZ",
+        "content": "Gage Systems",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H1",
+        "content": "Half Pages - Electronic",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of electronic half pages of data delivered",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H2",
+        "content": "Half Liter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of capacity equal to 1/2 liter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H3",
+        "content": "18-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H4",
+        "content": "Hectoliter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Metric measure for 100 liters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H5",
+        "content": "22-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H6",
+        "content": "30-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H7",
+        "content": "38-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H8",
+        "content": "62-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H9",
+        "content": "75-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HA",
+        "content": "Hank",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One hundred feet of rope",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HB",
+        "content": "Hundred Boxes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Hundred Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Half Dozen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HE",
+        "content": "Hundredth of a Carat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HF",
+        "content": "Hundred Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HG",
+        "content": "Hectogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HH",
+        "content": "Hundred Cubic Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HI",
+        "content": "Hundred Sheets",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HJ",
+        "content": "Horsepower",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HK",
+        "content": "Hundred Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HL",
+        "content": "Hundred Feet - Linear",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "Miles Per Hour",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HN",
+        "content": "Millimeters of Mercury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HO",
+        "content": "Hundred Troy Ounces",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HP",
+        "content": "Millimeter H20",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of pressure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HQ",
+        "content": "Hectare",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HR",
+        "content": "Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HS",
+        "content": "Hundred Square Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HT",
+        "content": "Half Hour",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HU",
+        "content": "Hundred",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HV",
+        "content": "Hundred Weight (Short)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HW",
+        "content": "Hundred Weight (Long)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HY",
+        "content": "Hundred Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HZ",
+        "content": "Hertz",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Inch Pound",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of torque",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IB",
+        "content": "Inches Per Second (Vibration Velocity)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of vibration velocity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IC",
+        "content": "Counts per Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IE",
+        "content": "Person",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IF",
+        "content": "Inches of Water",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The maximum differential pressure for which a given meter will measure accurately and is expressed in inches of water",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IG",
+        "content": "Inner Package",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IH",
+        "content": "Inhaler",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Metered-dose pressurized method of getting medication into the lungs or nasal passages",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "II",
+        "content": "Column-Inches",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of area one column wide and one inch high",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IK",
+        "content": "Peaks per Inch (PPI)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IL",
+        "content": "Inches per Minute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Impressions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IP",
+        "content": "Insurance Policy",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An individual insurance contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IS",
+        "content": "Stops",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Counts per Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IU",
+        "content": "Inches Per Second (Linear Speed)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of linear speed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IV",
+        "content": "Inches Per Second Per Second (Acceleration)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of acceleration",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IW",
+        "content": "Inches Per Second Per Second (Vibration Acceleration)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of vibration acceleration",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J1",
+        "content": "80-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J2",
+        "content": "Joule Per Kilogram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of specific energy",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J3",
+        "content": "81-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J4",
+        "content": "82-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J5",
+        "content": "84-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J6",
+        "content": "85-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J7",
+        "content": "96-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J8",
+        "content": "5000-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J9",
+        "content": "Left Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JA",
+        "content": "Job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JB",
+        "content": "Jumbo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JC",
+        "content": "Caplet",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "To denote items in caplet form",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JE",
+        "content": "Joule Per Kelvin",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of heat capacity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JG",
+        "content": "Joule per Gram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Joule is unit of energy and gram is unit of mass",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JK",
+        "content": "Mega Joule per Kilogram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "\"Mega\" means \"millions\" and \"kilo\" means \"thousands\"",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JL",
+        "content": "Refill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Refers to the number of refill units in a package",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JM",
+        "content": "Megajoule/Cubic Meter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A megajoule is one million joules; conventional measurements for expressing the heating value available in a given volume of gas",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JN",
+        "content": "Pan",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Refers to items in a pan (such as eye shadow) and would be associated with the number of different colors",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JO",
+        "content": "Joint",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JP",
+        "content": "Prepack",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "To indicate this is \"n\" assortment product with different UPC codes on it",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JR",
+        "content": "Jar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JS",
+        "content": "Use",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Refers to the number of uses from a product (such as a box of laundry detergent that provides sixty washes)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JT",
+        "content": "Tin",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Refers to giftware products in a tin",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JU",
+        "content": "Jug",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JV",
+        "content": "Ovule",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Refers to products which come in \"ovule\" form",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JX",
+        "content": "Exposure",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "To be used to indicate the number of exposures on a roll of film",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K1",
+        "content": "Kilowatt Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents potential power load measured at predetermined intervals",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K2",
+        "content": "Kilovolt Amperes Reactive Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Reactive power that must be supplied for specific types of customer's equipment; billable when kilowatt demand usage meets or exceeds a defined parameter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K3",
+        "content": "Kilovolt Amperes Reactive Hour",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents actual electricity equivalent to kilowatt hours; billable when usage meets or exceeds defined parameters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K4",
+        "content": "Kilovolt Amperes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of electrical power",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K5",
+        "content": "Kilovolt Amperes Reactive",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of electrical power",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K6",
+        "content": "Kiloliter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One thousand liters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K7",
+        "content": "Kilowatt",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of electrical power",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K9",
+        "content": "Kilograms per Millimeter Squared (KG/MM2)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KA",
+        "content": "Cake",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KB",
+        "content": "Kilocharacters",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Kilocharacters of data transmitted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KC",
+        "content": "Kilograms per Cubic Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KD",
+        "content": "Kilograms Decimal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Keg",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of weight equal to 100 pounds, used for nails",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KF",
+        "content": "Kilopackets",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Kilopackets of data transmitted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KG",
+        "content": "Kilogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KH",
+        "content": "Kilowatt Hour",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Kilograms/Millimeter Width",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KJ",
+        "content": "Kilosegments",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Kilosegments of data transmitted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KK",
+        "content": "100 Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Kilograms/Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Kilograms per Square Meter, Kilograms, Decimal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KO",
+        "content": "Millequivalence Caustic Potash per Gram of Product",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Acid number and saponification number test results have a unit of measure of Millequivalence KOH per Gram",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KP",
+        "content": "Kilometers Per Hour",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KQ",
+        "content": "Kilopascal",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents pressure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KR",
+        "content": "Kiloroentgen",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of radiation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KT",
+        "content": "Kit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KU",
+        "content": "Task",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KV",
+        "content": "Kelvin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KW",
+        "content": "Kilograms per Millimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KX",
+        "content": "Milliliters per Kilogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L1",
+        "content": "Right Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L2",
+        "content": "Liters Per Minute",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of the rate of flow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LA",
+        "content": "Pounds Per Cubic Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LB",
+        "content": "Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Linear Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "Lite",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LF",
+        "content": "Linear Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LG",
+        "content": "Long Ton",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "2240 pounds as used in the U.K.",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LH",
+        "content": "Labor Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Linear Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LJ",
+        "content": "Large Spray",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LK",
+        "content": "Link",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LL",
+        "content": "Lifetime",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A duration ending with the death of the individual",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LM",
+        "content": "Linear Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Length",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Lot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Liquid Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LQ",
+        "content": "Liters Per Day",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of liquid flow over a given time period",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LR",
+        "content": "Layer(s)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Lump Sum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Liter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LX",
+        "content": "Linear Yards Per Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LY",
+        "content": "Linear Yard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M0",
+        "content": "Magnetic Tapes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of Magnetic Tapes delivered with data",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "M1",
+        "content": "Milligrams per Liter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M2",
+        "content": "Millimeter-Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M3",
+        "content": "Mat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M4",
+        "content": "Monetary Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M5",
+        "content": "Microcurie",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M6",
+        "content": "Millibar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M7",
+        "content": "Micro Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M8",
+        "content": "Mega Pascals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M9",
+        "content": "Million British Thermal Units per One Thousand Cubic Feet",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents conversion from a volume of gas to the heat value of the gas",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MA",
+        "content": "Machine/Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Millimeter-Nominal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Microgram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Air Dry Metric Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Milligram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Milligram per Sq. Ft. per Side",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MG",
+        "content": "Metric Gross Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Microns (Micrometers)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "1/1,000,000 meter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MI",
+        "content": "Metric",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MJ",
+        "content": "Minutes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Milligrams Per Square Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Milliliter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Millimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Metric Net Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Months",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "Metric Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MQ",
+        "content": "1000 Meters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MR",
+        "content": "Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Square Millimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MT",
+        "content": "Metric Long Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MU",
+        "content": "Millicurie",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MV",
+        "content": "Number of Mults",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MW",
+        "content": "Metric Ton Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MX",
+        "content": "Mixed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MY",
+        "content": "Millimeter-Average",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MZ",
+        "content": "Millimeter-minimum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N1",
+        "content": "Pen Calories",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Daily calories prescribed to be taken for parenteral/enteral therapy",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N2",
+        "content": "Number of Lines",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N3",
+        "content": "Print Point",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A print point is approximately .0138\"",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N4",
+        "content": "Pen Grams (Protein)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Grams of amino acids prescribed to be taken for parenteral/enteral therapy",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N6",
+        "content": "Megahertz",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One million cycles per second",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N7",
+        "content": "Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N9",
+        "content": "Cartridge Needle",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Used with auto-injector units only, a disposable, filled cartridge that includes a needle",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NA",
+        "content": "Milligrams per Kilogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NB",
+        "content": "Barge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "Car",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "Net Barrels",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NE",
+        "content": "Net Liters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NF",
+        "content": "Messages",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of Messages transmitted, or delivered",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NG",
+        "content": "Net Gallons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NH",
+        "content": "Message Hours",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of hours used, calculated at some rate basis such as Minutes/message carried",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NI",
+        "content": "Net Imperial Gallons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NJ",
+        "content": "Number of Screens",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of data screens handled, or transmitted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NK",
+        "content": "Nights",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NL",
+        "content": "Load",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NM",
+        "content": "Nautical Mile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NN",
+        "content": "Train",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NQ",
+        "content": "Mho",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The basic unit of electrical conductivity, having a unity value when one ampere of current flows through a conductor to which a one volt difference in electrical potential is applied",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NR",
+        "content": "Micro Mho",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The typical unit of electrical conductivity measurement - one millionth of an Mho",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NS",
+        "content": "Short Ton",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Two thousand pounds",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NT",
+        "content": "Trailer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NU",
+        "content": "Newton-Meter",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of energy or torque",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NV",
+        "content": "Vehicle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NW",
+        "content": "Newton",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Represents force in the International Metric System (SI); equal to the force that produces an acceleration of 1 meter per second on a mass of 1 kilogram",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NX",
+        "content": "Parts Per Thousand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NY",
+        "content": "Pounds Per Air-Dry Metric Ton",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure of chemical addition rate during manufacture and product constituent analysis",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OA",
+        "content": "Panel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Billboard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ON",
+        "content": "Ounces per Square Yard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OP",
+        "content": "Two pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OT",
+        "content": "Overtime Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OZ",
+        "content": "Ounce - Av",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P0",
+        "content": "Pages - Electronic",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of electronic pages of data delivered",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "P1",
+        "content": "Percent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P2",
+        "content": "Pounds per Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P3",
+        "content": "Three pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P4",
+        "content": "Four-pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P5",
+        "content": "Five-pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P6",
+        "content": "Six pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P7",
+        "content": "Seven pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P8",
+        "content": "Eight-pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P9",
+        "content": "Nine pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Pail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Pair Inches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Piece",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Pad",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Pounds Equivalent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Pallet (Lift)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Pounds Gross",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Pack (PAK)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Pitch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PJ",
+        "content": "Pounds, Decimal - Pounds per Square Foot - Pound Gage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Package",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Pallet/Unit Load",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Pounds-Percentage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PN",
+        "content": "Pounds Net",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Pounds per Inch of Length",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Plate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PQ",
+        "content": "Pages per Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Pair",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Pounds per Sq. Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Pint",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Mass Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "Half Pint",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Pounds per Inch of Width",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PX",
+        "content": "Pint, Imperial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PY",
+        "content": "Peck, Dry U.S.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PZ",
+        "content": "Peck, Dry Imperial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q1",
+        "content": "Quarter (Time)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q2",
+        "content": "Pint U.S. Dry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volume equal to 33.6003125 cubic inches",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Q3",
+        "content": "Meal",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A group of food items packaged together for human consumption",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Q4",
+        "content": "Fifty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of issue in which a group of 50 items are consolidated and measured as a single entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Q5",
+        "content": "Twenty-Five",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of issue in which a group of 25 items are consolidated and measured as a single entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Q6",
+        "content": "Thirty-Six",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of issue in which a group of 36 items are consolidated and measured as a single entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Q7",
+        "content": "Twenty-Four",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of issue in which a group of 24 items are consolidated and measured as a single entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QA",
+        "content": "Pages - Facsimile",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of FAX pages transmitted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QB",
+        "content": "Pages - Hardcopy",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of printed pages delivered",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QC",
+        "content": "Channel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QD",
+        "content": "Quarter Dozen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QE",
+        "content": "Photographs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QH",
+        "content": "Quarter Hours",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of 15 minute increments of usage handled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QK",
+        "content": "Quarter Kilogram",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of metric weight equal to 250 grams",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QR",
+        "content": "Quire",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QS",
+        "content": "Quart, Dry U.S.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QT",
+        "content": "Quart",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QU",
+        "content": "Quart, Imperial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R1",
+        "content": "Pica",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Approximately .166 inches measured from the top of the ascender (the upward stroke in a lowercase letter, such as \"t\") to the bottom of the descender (the downward stroke in a lowercase letter, such as \"p\"); twelve points equal one pica; six picas equal approximately one inch (.996)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R2",
+        "content": "Becquerel",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of radiation equal to 3.7 * 10/10 of a curie",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R3",
+        "content": "Revolutions Per Minute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R4",
+        "content": "Calorie",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of heat it takes to raise the temperature of one gram of water one degree Centigrade at a pressure of one atmosphere",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R5",
+        "content": "Thousands of Dollars",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R6",
+        "content": "Millions of Dollars",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R7",
+        "content": "Billions of Dollars",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R8",
+        "content": "Roentgen Equivalent in Man (REM)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R9",
+        "content": "Thousand Cubic Meters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Rack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Radian",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Rod (area) - 16.25 Square Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Rod (length) - 5.5 Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Reel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Ring",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Running or Operating Hours",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure of accumulated time of machine or piece of equipment has been running",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RK",
+        "content": "Roll-Metric Measure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Roll",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Ream",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Ream-Metric Measure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RO",
+        "content": "Round",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Pounds per Ream",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Resets",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of times a transmission is reset due to line drop, interrupt, etc.",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RT",
+        "content": "Revenue Ton Miles",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One ton of revenue-generating freight moving one mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RU",
+        "content": "Run",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S1",
+        "content": "Semester",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S2",
+        "content": "Trimester",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S3",
+        "content": "Square Feet per Second",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S4",
+        "content": "Square Meters per Second",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S5",
+        "content": "Sixty-fourths of an Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S6",
+        "content": "Sessions",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of interactive sessions handled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "S7",
+        "content": "Storage Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of storage increments used",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "S8",
+        "content": "Standard Advertising Units (SAUs)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A predefined partition of advertising page consisting of column-inch multiples",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "S9",
+        "content": "Slip Sheet",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A cardboard platform used for holding product for storage or transportation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SA",
+        "content": "Sandwich",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Square Mile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Square Centimeter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Solid Pounds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Section",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "640 acres or one square mile",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SF",
+        "content": "Square Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Segment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Sheet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "Square Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Sack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SK",
+        "content": "Split Tanktruck",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Sleeve",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "Square Meter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Square Rod",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Spool",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Shelf Package",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SQ",
+        "content": "Square",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unit of measure for roofing materials equal to 100 square feet",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SR",
+        "content": "Strip",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Sheet-Metric Measure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Set",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Skid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Skein",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SX",
+        "content": "Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SY",
+        "content": "Square Yard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SZ",
+        "content": "Syringe",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Glass or plastic barrels used to administer fluid medication under the skin, into a vein artery, or into a muscle",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "T0",
+        "content": "Telecommunications Lines in Service",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Snapshot sample of lines in service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "T1",
+        "content": "Thousand pounds gross",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T2",
+        "content": "Thousandths of an Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T3",
+        "content": "Thousand Pieces",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T4",
+        "content": "Thousand Bags",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T5",
+        "content": "Thousand Casings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T6",
+        "content": "Thousand Gallons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T7",
+        "content": "Thousand Impressions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T8",
+        "content": "Thousand Linear Inches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T9",
+        "content": "Thousand Kilowatt Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Tenth Cubic Foot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TB",
+        "content": "Tube",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Truckload",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Therms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Tote",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TF",
+        "content": "Ten Square Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Gross Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TH",
+        "content": "Thousand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Thousand Square Inches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJ",
+        "content": "Thousand Sq. Centimeters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TK",
+        "content": "Tank",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Thousand Feet (Linear)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Thousand Feet (Board)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Net Ton (2,000 LB).",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TO",
+        "content": "Troy Ounce",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Ten-pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TQ",
+        "content": "Thousand Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Ten Square Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Thousand Square Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Thousand Linear Meters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Thousand Linear Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TV",
+        "content": "Thousand Kilograms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TW",
+        "content": "Thousand Sheets",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Troy Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TY",
+        "content": "Tray",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TZ",
+        "content": "Thousand Cubic Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U1",
+        "content": "Treatments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U2",
+        "content": "Tablet",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A compressed or molded block of solid material; a collection of sheet paper glued together at one edge",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "U3",
+        "content": "Ten",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "10 each of an item of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "U5",
+        "content": "Two Hundred Fifty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "250 each of an item of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UA",
+        "content": "Torr",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Pressure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UB",
+        "content": "Telecommunications Lines in Service - Average",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Average number of lines in service specific to equal access requirements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UC",
+        "content": "Telecommunications Ports",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of network access ports",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UD",
+        "content": "Tenth Minutes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of 6 second increments of usage",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UE",
+        "content": "Tenth Hours",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of 6 minute increments of usage",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UF",
+        "content": "Usage per Telecommunications Line - Average",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UH",
+        "content": "Ten Thousand Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UL",
+        "content": "Unitless",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unit of Measure for properties or test results without units of measure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UM",
+        "content": "Million Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Measure used to indicate large quantities in multiples of one million",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UN",
+        "content": "Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UP",
+        "content": "Troche",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A flat, round, tablet made of a medicinal substance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UQ",
+        "content": "Wafer",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A light, thin, crisp, cake",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UR",
+        "content": "Application",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An action of putting something into material contact",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "US",
+        "content": "Dosage Form",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Inhalation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UU",
+        "content": "Lozenge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UV",
+        "content": "Percent Topical Only",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure of medication intended only for external use",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UW",
+        "content": "Milliequivalent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UX",
+        "content": "Dram (Minim)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UY",
+        "content": "Fifty Square Feet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UZ",
+        "content": "Fifty Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V1",
+        "content": "Flat",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A shallow rectangular container frequently used for fruits and vegetables",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "V2",
+        "content": "Pouch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VA",
+        "content": "Volt-ampere per Kilogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VC",
+        "content": "Five Hundred",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "500 each of an item of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VI",
+        "content": "Vial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VP",
+        "content": "Percent Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VR",
+        "content": "Volt-ampere-reactive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VS",
+        "content": "Visit",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A quantitative measure of the number of visits to a provider by the patient",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "W2",
+        "content": "Wet Kilo",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Weight of product plus liquid solution",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WA",
+        "content": "Watts per Kilogram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WB",
+        "content": "Wet Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WD",
+        "content": "Work Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WE",
+        "content": "Wet Ton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WG",
+        "content": "Wine Gallon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WH",
+        "content": "Wheel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WI",
+        "content": "Weight per Square Inch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WK",
+        "content": "Week",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WM",
+        "content": "Working Months",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WP",
+        "content": "Pennyweight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WR",
+        "content": "Wrap",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WW",
+        "content": "Milliliters of Water",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X1",
+        "content": "Chains (Land Survey)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X2",
+        "content": "Bunch",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify a group of like items grown or fastened together",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X3",
+        "content": "Clove",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify a section of a separate bulb",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X4",
+        "content": "Drop",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The smallest quantity of liquid heavy enough to form a spherical mass",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X5",
+        "content": "Head",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used for a rounded, compact mass of leaves, buds or flowers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X6",
+        "content": "Heart",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify the central or innermost physical part",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X7",
+        "content": "Leaf",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify a usually green flattened structure of vascular plants processed for a particular purpose",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X8",
+        "content": "Loaf",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A shaped mass of food cooked or prepared in one piece",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "X9",
+        "content": "Portion",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify a section or quantity within a larger thing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "XP",
+        "content": "Base Box per Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y1",
+        "content": "Slice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify a thin broad piece cut from a larger object",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Y2",
+        "content": "Tablespoon",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure equal to three teaspoons or a half fluid ounce",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Y3",
+        "content": "Teaspoon",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure equal to five milliliters or one third tablespoon",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Y4",
+        "content": "Tub",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measure used to identify a storage container",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YD",
+        "content": "Yard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YL",
+        "content": "100 Lineal Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YR",
+        "content": "Years",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YT",
+        "content": "Ten Yards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z1",
+        "content": "Lift Van",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z2",
+        "content": "Chest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z3",
+        "content": "Cask",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z4",
+        "content": "Hogshead",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z5",
+        "content": "Lug",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z6",
+        "content": "Conference Points",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A participant on a conference call",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Z7",
+        "content": "13-pack Marketing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z8",
+        "content": "Newspaper Agate Line",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z9",
+        "content": "14-pack Marketing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZA",
+        "content": "Bimonthly",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZB",
+        "content": "Biweekly",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZC",
+        "content": "Semiannual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZD",
+        "content": "Kilojoule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZE",
+        "content": "Ping",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Asian Measurement; 1 Ping = 3.3 square meters",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZF",
+        "content": "16-pack Marketing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZG",
+        "content": "48-pack Component Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZH",
+        "content": "51-pack Component Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZI",
+        "content": "52-pack Component Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZJ",
+        "content": "60-pack Gift Packs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZK",
+        "content": "72-pack Gift Packs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZL",
+        "content": "83-pack Gift Packs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZM",
+        "content": "10-pack Marketing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZN",
+        "content": "120-pack Promotional",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZO",
+        "content": "150-pack Component Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZP",
+        "content": "Page",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZQ",
+        "content": "200-pack Component Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZR",
+        "content": "1000-pack Component Parts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZS",
+        "content": "15-Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZW",
+        "content": "Barrel, Dry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZX",
+        "content": "Barrel, Liquid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZY",
+        "content": "Apothecary Scruple",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 844
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACK",
+      "name": "Line Item Acknowledgment"
+    },
+    {
+      "id": "AIN",
+      "name": "Income"
+    },
+    {
+      "id": "AT5",
+      "name": "Bill of Lading Handling Requirements"
+    },
+    {
+      "id": "ATN",
+      "name": "Attendance"
+    },
+    {
+      "id": "B11",
+      "name": "Beginning Segment for Shipment Status Inquiry"
+    },
+    {
+      "id": "BCT",
+      "name": "Beginning Segment for Price/Sales Catalog"
+    },
+    {
+      "id": "BLI",
+      "name": "Basic Baseline Item Data"
+    },
+    {
+      "id": "CDD",
+      "name": "Credit/Debit Adjustment Detail"
+    },
+    {
+      "id": "CLD",
+      "name": "Load Detail"
+    },
+    {
+      "id": "CR1",
+      "name": "Ambulance Certification"
+    },
+    {
+      "id": "CR2",
+      "name": "Chiropractic Certification"
+    },
+    {
+      "id": "CR3",
+      "name": "Durable Medical Equipment Certification"
+    },
+    {
+      "id": "CR4",
+      "name": "Enteral or Parenteral Therapy Certification"
+    },
+    {
+      "id": "CS",
+      "name": "Contract Summary"
+    },
+    {
+      "id": "CTT",
+      "name": "Transaction Totals"
+    },
+    {
+      "id": "F09",
+      "name": "Detail - Supporting Evidence for Claim"
+    },
+    {
+      "id": "G05",
+      "name": "Total Shipment Information"
+    },
+    {
+      "id": "G12",
+      "name": "Coupon Physical Characteristics"
+    },
+    {
+      "id": "G13",
+      "name": "Store Size Attributes"
+    },
+    {
+      "id": "G17",
+      "name": "Item Detail - Invoice"
+    },
+    {
+      "id": "G18",
+      "name": "Store Category Size"
+    },
+    {
+      "id": "G19",
+      "name": "Line Item Detail - Quantity/Unit of Measure/Price Differences"
+    },
+    {
+      "id": "G20",
+      "name": "Item Packing Detail"
+    },
+    {
+      "id": "G26",
+      "name": "Pricing Conditions"
+    },
+    {
+      "id": "G29",
+      "name": "Store Display Information"
+    },
+    {
+      "id": "G31",
+      "name": "Total Invoice Quantity"
+    },
+    {
+      "id": "G39",
+      "name": "Item Characteristics - Vendor's Selling Unit"
+    },
+    {
+      "id": "G40",
+      "name": "Bracket Price"
+    },
+    {
+      "id": "G45",
+      "name": "Line Item Detail - Promotion"
+    },
+    {
+      "id": "G46",
+      "name": "Promotion Allowance/Charge"
+    },
+    {
+      "id": "G51",
+      "name": "Free Goods/Product Condition"
+    },
+    {
+      "id": "G54",
+      "name": "Module Description"
+    },
+    {
+      "id": "G55",
+      "name": "Item Characteristics - Consumer Unit"
+    },
+    {
+      "id": "G68",
+      "name": "Line Item Detail - Product"
+    },
+    {
+      "id": "G70",
+      "name": "Line Item Detail - Miscellaneous"
+    },
+    {
+      "id": "G72",
+      "name": "Allowance or Charge"
+    },
+    {
+      "id": "G76",
+      "name": "Total Purchase Order"
+    },
+    {
+      "id": "G83",
+      "name": "Line Item Detail/Direct Store Delivery"
+    },
+    {
+      "id": "G89",
+      "name": "Line Item Detail - Adjustment"
+    },
+    {
+      "id": "G93",
+      "name": "Price Bracket Identification"
+    },
+    {
+      "id": "G95",
+      "name": "Performance Requirements"
+    },
+    {
+      "id": "GR5",
+      "name": "Loading Details"
+    },
+    {
+      "id": "H1",
+      "name": "Hazardous Material"
+    },
+    {
+      "id": "HCP",
+      "name": "Health Care Pricing"
+    },
+    {
+      "id": "HSD",
+      "name": "Health Care Services Delivery"
+    },
+    {
+      "id": "ID1",
+      "name": "Item Detail Dimensions"
+    },
+    {
+      "id": "ID3",
+      "name": "Dimensions Detail"
+    },
+    {
+      "id": "ISS",
+      "name": "Invoice Shipment Summary"
+    },
+    {
+      "id": "IT1",
+      "name": "Baseline Item Data (Invoice)"
+    },
+    {
+      "id": "IT3",
+      "name": "Additional Item Data"
+    },
+    {
+      "id": "ITA",
+      "name": "Allowance, Charge or Service"
+    },
+    {
+      "id": "L13",
+      "name": "Commodity Details"
+    },
+    {
+      "id": "LC1",
+      "name": "Lane Commitments"
+    },
+    {
+      "id": "LFH",
+      "name": "Free-form Hazardous Material Information"
+    },
+    {
+      "id": "LH1",
+      "name": "Hazardous Identification Information"
+    },
+    {
+      "id": "LH2",
+      "name": "Hazardous Classification Information"
+    },
+    {
+      "id": "LH4",
+      "name": "Canadian Dangerous Requirements"
+    },
+    {
+      "id": "MS6",
+      "name": "Shipment Quantity and Weight"
+    },
+    {
+      "id": "PAI",
+      "name": "Print Advertisement Information"
+    },
+    {
+      "id": "PAL",
+      "name": "Pallet Type and Load Characteristics"
+    },
+    {
+      "id": "PAT",
+      "name": "Patient Information"
+    },
+    {
+      "id": "PKL",
+      "name": "Multi-Pack Configuration"
+    },
+    {
+      "id": "PO1",
+      "name": "Baseline Item Data"
+    },
+    {
+      "id": "PO3",
+      "name": "Additional Item Detail"
+    },
+    {
+      "id": "PO4",
+      "name": "Item Physical Details"
+    },
+    {
+      "id": "PS",
+      "name": "Protective Service Instructions"
+    },
+    {
+      "id": "R13",
+      "name": "Line Item Repair"
+    },
+    {
+      "id": "S5",
+      "name": "Stop-off Details"
+    },
+    {
+      "id": "SAC",
+      "name": "Service, Promotion, Allowance, or Charge Information"
+    },
+    {
+      "id": "SCH",
+      "name": "Line Item Schedule"
+    },
+    {
+      "id": "SDQ",
+      "name": "Destination Quantity"
+    },
+    {
+      "id": "SHD",
+      "name": "Shipment Detail"
+    },
+    {
+      "id": "SN1",
+      "name": "Item Detail (Shipment)"
+    },
+    {
+      "id": "SRA",
+      "name": "Traffic Evaluation Factors"
+    },
+    {
+      "id": "SV1",
+      "name": "Professional Service"
+    },
+    {
+      "id": "SV2",
+      "name": "Institutional Service"
+    },
+    {
+      "id": "SV5",
+      "name": "Durable Medical Equipment Service"
+    },
+    {
+      "id": "TD1",
+      "name": "Carrier Details (Quantity and Weight)"
+    },
+    {
+      "id": "TD3",
+      "name": "Carrier Details (Equipment)"
+    },
+    {
+      "id": "UDA",
+      "name": "Underwriting Condition"
+    },
+    {
+      "id": "V2",
+      "name": "Vessel Information"
+    },
+    {
+      "id": "VAT",
+      "name": "Vehicle Attribute"
+    },
+    {
+      "id": "W01",
+      "name": "Line Item Detail - Warehouse"
+    },
+    {
+      "id": "W03",
+      "name": "Total Shipment Information (Warehouse)"
+    },
+    {
+      "id": "W04",
+      "name": "Item Detail Total"
+    },
+    {
+      "id": "W07",
+      "name": "Item Detail For Stock Receipt"
+    },
+    {
+      "id": "W09",
+      "name": "Equipment and Temperature"
+    },
+    {
+      "id": "W10",
+      "name": "Warehouse Additional Carrier Information"
+    },
+    {
+      "id": "W12",
+      "name": "Warehouse Item Detail"
+    },
+    {
+      "id": "W13",
+      "name": "Item Detail Exception"
+    },
+    {
+      "id": "W18",
+      "name": "Probe Temperatures"
+    },
+    {
+      "id": "W19",
+      "name": "Warehouse Adjustment Item Detail"
+    },
+    {
+      "id": "W20",
+      "name": "Line Item Detail - Packing"
+    },
+    {
+      "id": "W76",
+      "name": "Total Shipping Order"
+    },
+    {
+      "id": "X1",
+      "name": "Export License"
+    },
+    {
+      "id": "ZA",
+      "name": "Product Activity Reporting"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "355",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=355&title=Unit+or+Basis+for+Measurement+Code&signature=25bcad99a29d568e7cdfaf8388b30b918e06cd559e08a5ea4dcf649a88066524",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

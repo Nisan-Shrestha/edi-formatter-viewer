@@ -1,0 +1,764 @@
+{
+  "elt": {
+    "data_element_number": "1073",
+    "data_element_name": "Yes/No Condition or Response Code",
+    "data_element_type": "ID",
+    "definition": "Code indicating a Yes or No condition or response",
+    "maximum_length": 1,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "N",
+        "content": "No",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Unknown",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W",
+        "content": "Not Applicable",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y",
+        "content": "Yes",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 4
+  },
+  "appearsInSegments": [
+    {
+      "id": "AAA",
+      "name": "Request Validation"
+    },
+    {
+      "id": "AEI",
+      "name": "Equipment Information Summary"
+    },
+    {
+      "id": "AIN",
+      "name": "Income"
+    },
+    {
+      "id": "AOI",
+      "name": "Animal Offspring/Fetus Identification"
+    },
+    {
+      "id": "AOL",
+      "name": "Animal Observation Location"
+    },
+    {
+      "id": "AOR",
+      "name": "Animal Observation Result"
+    },
+    {
+      "id": "APR",
+      "name": "Association of American Railroads Pool Code Restrictions"
+    },
+    {
+      "id": "AST",
+      "name": "Animal Reproductive Status"
+    },
+    {
+      "id": "AT2",
+      "name": "Bill of Lading Line Item Detail"
+    },
+    {
+      "id": "ATR",
+      "name": "Animal Test Result"
+    },
+    {
+      "id": "ATV",
+      "name": "Student Activities and Awards"
+    },
+    {
+      "id": "B1",
+      "name": "Beginning Segment for Booking or Pickup/Delivery"
+    },
+    {
+      "id": "B10",
+      "name": "Beginning Segment for Transportation Carrier Shipment Status Message"
+    },
+    {
+      "id": "BCU",
+      "name": "Legal Claim Updates"
+    },
+    {
+      "id": "BEN",
+      "name": "Beneficiary or Owner Information"
+    },
+    {
+      "id": "BFS",
+      "name": "Borrower Financial Summary"
+    },
+    {
+      "id": "BRR",
+      "name": "Beginning Segment for Railroad Mark Register Update Activity"
+    },
+    {
+      "id": "BTC",
+      "name": "Beginning Segment for Parameter Trace Registration"
+    },
+    {
+      "id": "BTS",
+      "name": "Beginning Segment for Train Sheets"
+    },
+    {
+      "id": "CDD",
+      "name": "Credit/Debit Adjustment Detail"
+    },
+    {
+      "id": "CID",
+      "name": "Characteristic/Class ID"
+    },
+    {
+      "id": "CLM",
+      "name": "Health Claim"
+    },
+    {
+      "id": "CLP",
+      "name": "Claim Level Data"
+    },
+    {
+      "id": "CPR",
+      "name": "Commodity Price Reference"
+    },
+    {
+      "id": "CQ",
+      "name": "Credentials and Qualifications"
+    },
+    {
+      "id": "CR2",
+      "name": "Chiropractic Certification"
+    },
+    {
+      "id": "CR4",
+      "name": "Enteral or Parenteral Therapy Certification"
+    },
+    {
+      "id": "CR6",
+      "name": "Home Health Care Certification"
+    },
+    {
+      "id": "CR8",
+      "name": "Pacemaker Certification"
+    },
+    {
+      "id": "CRC",
+      "name": "Conditions Indicator"
+    },
+    {
+      "id": "CRI",
+      "name": "Claim Report Information"
+    },
+    {
+      "id": "CRS",
+      "name": "Course Record"
+    },
+    {
+      "id": "CS",
+      "name": "Contract Summary"
+    },
+    {
+      "id": "CSE",
+      "name": "Educational Course Information"
+    },
+    {
+      "id": "CT",
+      "name": "Car Type"
+    },
+    {
+      "id": "DB",
+      "name": "Disbursement Information"
+    },
+    {
+      "id": "DD",
+      "name": "Demand Detail"
+    },
+    {
+      "id": "DED",
+      "name": "Deductions"
+    },
+    {
+      "id": "DEF",
+      "name": "Delayed Repayment"
+    },
+    {
+      "id": "DFI",
+      "name": "Default Information"
+    },
+    {
+      "id": "DL",
+      "name": "Auto Claim Detail - Labor"
+    },
+    {
+      "id": "DN1",
+      "name": "Orthodontic Information"
+    },
+    {
+      "id": "DP",
+      "name": "Auto Claim Detail - Parts"
+    },
+    {
+      "id": "DRT",
+      "name": "Deprescription Rate Detail"
+    },
+    {
+      "id": "DVI",
+      "name": "Dynamic Vehicle Information"
+    },
+    {
+      "id": "EB",
+      "name": "Eligibility or Benefit Information"
+    },
+    {
+      "id": "EIA",
+      "name": "Beginning Segment for Equipment Inquiry or Advice"
+    },
+    {
+      "id": "ELV",
+      "name": "Employee Leave Summary"
+    },
+    {
+      "id": "EMP",
+      "name": "Employer"
+    },
+    {
+      "id": "EMT",
+      "name": "Employment"
+    },
+    {
+      "id": "ENM",
+      "name": "School Enrollment Data"
+    },
+    {
+      "id": "ENR",
+      "name": "School Enrollment Information"
+    },
+    {
+      "id": "ESI",
+      "name": "Employment Status Information"
+    },
+    {
+      "id": "FAC",
+      "name": "Facing Direction"
+    },
+    {
+      "id": "FC",
+      "name": "Financial Contribution"
+    },
+    {
+      "id": "FCL",
+      "name": "Foreclosure"
+    },
+    {
+      "id": "FDA",
+      "name": "Facility Description"
+    },
+    {
+      "id": "FNA",
+      "name": "Financial Status Information"
+    },
+    {
+      "id": "FRM",
+      "name": "Supporting Documentation"
+    },
+    {
+      "id": "FTH",
+      "name": "First Time Home Buyer"
+    },
+    {
+      "id": "G11",
+      "name": "Coupon Reporting Specifications"
+    },
+    {
+      "id": "G32",
+      "name": "Survey Question Response"
+    },
+    {
+      "id": "G55",
+      "name": "Item Characteristics - Consumer Unit"
+    },
+    {
+      "id": "G93",
+      "name": "Price Bracket Identification"
+    },
+    {
+      "id": "GA",
+      "name": "Canadian Grain Information"
+    },
+    {
+      "id": "GR",
+      "name": "Guarantee Result Detail"
+    },
+    {
+      "id": "GY",
+      "name": "Geography"
+    },
+    {
+      "id": "HAD",
+      "name": "Hospital Affiliation Detail"
+    },
+    {
+      "id": "HC",
+      "name": "Health Condition"
+    },
+    {
+      "id": "HCR",
+      "name": "Health Care Services Review"
+    },
+    {
+      "id": "HD",
+      "name": "Health Coverage"
+    },
+    {
+      "id": "ID4",
+      "name": "Load Details"
+    },
+    {
+      "id": "INS",
+      "name": "Insured Benefit"
+    },
+    {
+      "id": "ISI",
+      "name": "Institutional Staff Information"
+    },
+    {
+      "id": "JCT",
+      "name": "Railroad Junction Information"
+    },
+    {
+      "id": "L0",
+      "name": "Line Item - Quantity and Weight"
+    },
+    {
+      "id": "L11",
+      "name": "Business Instructions and Reference Number"
+    },
+    {
+      "id": "LC",
+      "name": "Life Coverage"
+    },
+    {
+      "id": "LC1",
+      "name": "Lane Commitments"
+    },
+    {
+      "id": "LH3",
+      "name": "Hazardous Material Shipping Name Information"
+    },
+    {
+      "id": "LIC",
+      "name": "License Information"
+    },
+    {
+      "id": "LID",
+      "name": "Loss Information Description"
+    },
+    {
+      "id": "LN",
+      "name": "Loan Information"
+    },
+    {
+      "id": "LN1",
+      "name": "Loan Specific Data"
+    },
+    {
+      "id": "LN2",
+      "name": "Existing Real Estate Loan Specific Data"
+    },
+    {
+      "id": "LRQ",
+      "name": "Mortgage Characteristics Requested"
+    },
+    {
+      "id": "M10",
+      "name": "Manifest Identifying Information"
+    },
+    {
+      "id": "M15",
+      "name": "Customs Events Advisory Details"
+    },
+    {
+      "id": "MBL",
+      "name": "Bill of Lading"
+    },
+    {
+      "id": "MI1",
+      "name": "Mileage Source"
+    },
+    {
+      "id": "MIC",
+      "name": "Mortgage Insurance Coverage"
+    },
+    {
+      "id": "MII",
+      "name": "Mortgage Insurance Information"
+    },
+    {
+      "id": "MSI",
+      "name": "Multi-stop Shipment Information"
+    },
+    {
+      "id": "NA",
+      "name": "Cross-Reference Equipment"
+    },
+    {
+      "id": "OI",
+      "name": "Other Health Insurance Information"
+    },
+    {
+      "id": "OPS",
+      "name": "Program Subject Area and Eligibility"
+    },
+    {
+      "id": "OPX",
+      "name": "Placement Criteria"
+    },
+    {
+      "id": "PAM",
+      "name": "Period Amount"
+    },
+    {
+      "id": "PAS",
+      "name": "Property Appraisal Summary"
+    },
+    {
+      "id": "PAT",
+      "name": "Patient Information"
+    },
+    {
+      "id": "PAY",
+      "name": "Adjustable Payment Description"
+    },
+    {
+      "id": "PDI",
+      "name": "Practice Detail Information"
+    },
+    {
+      "id": "PEX",
+      "name": "Property or Housing Expense"
+    },
+    {
+      "id": "PID",
+      "name": "Product/Item Description"
+    },
+    {
+      "id": "PIN",
+      "name": "Previous Incident"
+    },
+    {
+      "id": "PKL",
+      "name": "Multi-Pack Configuration"
+    },
+    {
+      "id": "PM",
+      "name": "Electronic Funds Transfer Information"
+    },
+    {
+      "id": "PRC",
+      "name": "Payment Rate Change"
+    },
+    {
+      "id": "PRD",
+      "name": "Mortgage Loan Product Description"
+    },
+    {
+      "id": "PRT",
+      "name": "Part Disposition"
+    },
+    {
+      "id": "PS",
+      "name": "Protective Service Instructions"
+    },
+    {
+      "id": "PSC",
+      "name": "Product Service Contract"
+    },
+    {
+      "id": "R9",
+      "name": "Route Code Identification"
+    },
+    {
+      "id": "R13",
+      "name": "Line Item Repair"
+    },
+    {
+      "id": "RAP",
+      "name": "Requirement, Attribute, and Proficiency"
+    },
+    {
+      "id": "RAT",
+      "name": "Adjustable Rate Description"
+    },
+    {
+      "id": "RC",
+      "name": "Root Cause"
+    },
+    {
+      "id": "RDR",
+      "name": "Return Disposition Reason"
+    },
+    {
+      "id": "REC",
+      "name": "Real Estate Condition"
+    },
+    {
+      "id": "REN",
+      "name": "Rate Request Information"
+    },
+    {
+      "id": "RES",
+      "name": "Real Estate Sales Price Change"
+    },
+    {
+      "id": "RP",
+      "name": "Retirement Product"
+    },
+    {
+      "id": "RQS",
+      "name": "Request for Information"
+    },
+    {
+      "id": "SAL",
+      "name": "Salary Information"
+    },
+    {
+      "id": "SBR",
+      "name": "Subscriber Information"
+    },
+    {
+      "id": "SCR",
+      "name": "Shipper's Car Ordered Rail"
+    },
+    {
+      "id": "SCT",
+      "name": "School Type"
+    },
+    {
+      "id": "SHR",
+      "name": "Railroad Interline Service Special Handling Restrictions"
+    },
+    {
+      "id": "SID",
+      "name": "Standard Transportation Commodity Code Identification"
+    },
+    {
+      "id": "SLI",
+      "name": "Specific Loan Information"
+    },
+    {
+      "id": "SMB",
+      "name": "Beginning Segment for Railroad Station Master File"
+    },
+    {
+      "id": "SMO",
+      "name": "Operational Services"
+    },
+    {
+      "id": "SMS",
+      "name": "Station Codes Segment"
+    },
+    {
+      "id": "SOI",
+      "name": "Source of Income"
+    },
+    {
+      "id": "SOM",
+      "name": "Status of Mortgage"
+    },
+    {
+      "id": "SST",
+      "name": "Student Academic Status"
+    },
+    {
+      "id": "SUM",
+      "name": "Academic Summary"
+    },
+    {
+      "id": "SV1",
+      "name": "Professional Service"
+    },
+    {
+      "id": "SV2",
+      "name": "Institutional Service"
+    },
+    {
+      "id": "SV3",
+      "name": "Dental Service"
+    },
+    {
+      "id": "SV4",
+      "name": "Drug Service"
+    },
+    {
+      "id": "SV6",
+      "name": "Anesthesia Service"
+    },
+    {
+      "id": "SV7",
+      "name": "Drug Adjudication"
+    },
+    {
+      "id": "SWD",
+      "name": "Switching Details"
+    },
+    {
+      "id": "TD4",
+      "name": "Carrier Details (Special Handling, or Hazardous Materials, or Both)"
+    },
+    {
+      "id": "TII",
+      "name": "Tax Installment Information"
+    },
+    {
+      "id": "TLN",
+      "name": "Tradeline"
+    },
+    {
+      "id": "TRS",
+      "name": "Tax Rate"
+    },
+    {
+      "id": "TST",
+      "name": "Test Score Record"
+    },
+    {
+      "id": "UC",
+      "name": "Underwriting Category"
+    },
+    {
+      "id": "UQS",
+      "name": "Underwriting Question"
+    },
+    {
+      "id": "USI",
+      "name": "Unitized Shipment Information"
+    },
+    {
+      "id": "VEH",
+      "name": "Vehicle Information"
+    },
+    {
+      "id": "W2",
+      "name": "Equipment Identification"
+    },
+    {
+      "id": "YNQ",
+      "name": "Yes/No Question"
+    },
+    {
+      "id": "ZA",
+      "name": "Product Activity Reporting"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1073",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1073&title=Yes%2FNo+Condition+or+Response+Code&signature=d68c52aae19778ff97cf8fc98af417ab1661c492b89e08b5a181b19063af00f5",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

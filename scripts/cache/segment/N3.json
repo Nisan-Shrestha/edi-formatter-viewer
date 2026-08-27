@@ -1,0 +1,1072 @@
+{
+  "seg": {
+    "segment_id": "N3",
+    "segment_name": "Party Location",
+    "purpose": "To specify the location of the named party",
+    "elements": [
+      {
+        "data_element_number": "166",
+        "requirement": "M",
+        "sequence": "01",
+        "repetition_count": "1",
+        "data_element_name": "Address Information",
+        "data_element_type": "AN",
+        "definition": "Address information",
+        "maximum_length": 55,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "166",
+        "requirement": "O",
+        "sequence": "02",
+        "repetition_count": "1",
+        "data_element_name": "Address Information",
+        "data_element_type": "AN",
+        "definition": "Address information",
+        "maximum_length": 55,
+        "minimum_length": 1,
+        "codeCount": 0
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "100",
+      "name": "Insurance Plan Description"
+    },
+    {
+      "id": "103",
+      "name": "Abandoned Property Filings"
+    },
+    {
+      "id": "104",
+      "name": "Air Shipment Information"
+    },
+    {
+      "id": "105",
+      "name": "Business Entity Filings"
+    },
+    {
+      "id": "106",
+      "name": "Motor Carrier Rate Proposal"
+    },
+    {
+      "id": "107",
+      "name": "Request for Motor Carrier Rate Proposal"
+    },
+    {
+      "id": "108",
+      "name": "Response to a Motor Carrier Rate Proposal"
+    },
+    {
+      "id": "110",
+      "name": "Air Freight Details and Invoice"
+    },
+    {
+      "id": "111",
+      "name": "Individual Insurance Policy and Client Information"
+    },
+    {
+      "id": "112",
+      "name": "Property Damage Report"
+    },
+    {
+      "id": "113",
+      "name": "Election Campaign and Lobbyist Reporting"
+    },
+    {
+      "id": "120",
+      "name": "Vehicle Shipping Order"
+    },
+    {
+      "id": "124",
+      "name": "Vehicle Damage"
+    },
+    {
+      "id": "128",
+      "name": "Dealer Information"
+    },
+    {
+      "id": "130",
+      "name": "Student Educational Record (Transcript)"
+    },
+    {
+      "id": "132",
+      "name": "Human Resource Information"
+    },
+    {
+      "id": "133",
+      "name": "Educational Institution Record"
+    },
+    {
+      "id": "135",
+      "name": "Student Aid Origination Record"
+    },
+    {
+      "id": "138",
+      "name": "Educational Testing and Prospect Request and Report"
+    },
+    {
+      "id": "140",
+      "name": "Product Registration"
+    },
+    {
+      "id": "141",
+      "name": "Product Service Claim Response"
+    },
+    {
+      "id": "142",
+      "name": "Product Service Claim"
+    },
+    {
+      "id": "143",
+      "name": "Product Service Notification"
+    },
+    {
+      "id": "144",
+      "name": "Student Loan Transfer and Status Verification"
+    },
+    {
+      "id": "146",
+      "name": "Request for Student Educational Record (Transcript)"
+    },
+    {
+      "id": "147",
+      "name": "Response to Request for Student Educational Record (Transcript)"
+    },
+    {
+      "id": "148",
+      "name": "Report of Injury, Illness or Incident"
+    },
+    {
+      "id": "149",
+      "name": "Notice of Tax Adjustment or Assessment"
+    },
+    {
+      "id": "150",
+      "name": "Tax Rate Notification"
+    },
+    {
+      "id": "152",
+      "name": "Statistical Government Information"
+    },
+    {
+      "id": "153",
+      "name": "Unemployment Insurance Tax Claim or Charge Information"
+    },
+    {
+      "id": "154",
+      "name": "Secured Interest Filing"
+    },
+    {
+      "id": "155",
+      "name": "Business Credit Report"
+    },
+    {
+      "id": "157",
+      "name": "Notice of Power of Attorney"
+    },
+    {
+      "id": "163",
+      "name": "Transportation Appointment Schedule Information"
+    },
+    {
+      "id": "175",
+      "name": "Court and Law Enforcement Notice"
+    },
+    {
+      "id": "176",
+      "name": "Court Submission"
+    },
+    {
+      "id": "179",
+      "name": "Environmental Compliance Reporting"
+    },
+    {
+      "id": "180",
+      "name": "Return Merchandise Authorization and Notification"
+    },
+    {
+      "id": "185",
+      "name": "Royalty Regulatory Report"
+    },
+    {
+      "id": "186",
+      "name": "Insurance Underwriting Requirements Reporting"
+    },
+    {
+      "id": "187",
+      "name": "Premium Audit Request and Return"
+    },
+    {
+      "id": "188",
+      "name": "Educational Course Inventory"
+    },
+    {
+      "id": "189",
+      "name": "Application for Admission to Educational Institutions"
+    },
+    {
+      "id": "190",
+      "name": "Student Enrollment Verification"
+    },
+    {
+      "id": "191",
+      "name": "Student Loan Pre-Claims and Claims"
+    },
+    {
+      "id": "194",
+      "name": "Grant or Assistance Application"
+    },
+    {
+      "id": "195",
+      "name": "Federal Communications Commission (FCC) License Application"
+    },
+    {
+      "id": "196",
+      "name": "Contractor Cost Data Reporting"
+    },
+    {
+      "id": "197",
+      "name": "Real Estate Title Evidence"
+    },
+    {
+      "id": "198",
+      "name": "Loan Verification Information"
+    },
+    {
+      "id": "199",
+      "name": "Real Estate Settlement Information"
+    },
+    {
+      "id": "200",
+      "name": "Mortgage Credit Report"
+    },
+    {
+      "id": "201",
+      "name": "Residential Loan Application"
+    },
+    {
+      "id": "202",
+      "name": "Secondary Mortgage Market Loan Delivery"
+    },
+    {
+      "id": "203",
+      "name": "Secondary Mortgage Market Investor Report"
+    },
+    {
+      "id": "204",
+      "name": "Motor Carrier Load Tender"
+    },
+    {
+      "id": "205",
+      "name": "Mortgage Note"
+    },
+    {
+      "id": "206",
+      "name": "Real Estate Inspection"
+    },
+    {
+      "id": "210",
+      "name": "Motor Carrier Freight Details and Invoice"
+    },
+    {
+      "id": "211",
+      "name": "Motor Carrier Bill of Lading"
+    },
+    {
+      "id": "212",
+      "name": "Motor Carrier Delivery Trailer Manifest"
+    },
+    {
+      "id": "213",
+      "name": "Motor Carrier Shipment Status Inquiry"
+    },
+    {
+      "id": "214",
+      "name": "Transportation Carrier Shipment Status Message"
+    },
+    {
+      "id": "215",
+      "name": "Motor Carrier Pickup Manifest"
+    },
+    {
+      "id": "216",
+      "name": "Motor Carrier Shipment Pickup Notification"
+    },
+    {
+      "id": "217",
+      "name": "Motor Carrier Loading and Route Guide"
+    },
+    {
+      "id": "219",
+      "name": "Logistics Service Request"
+    },
+    {
+      "id": "220",
+      "name": "Logistics Service Response"
+    },
+    {
+      "id": "222",
+      "name": "Cartage Work Assignment"
+    },
+    {
+      "id": "223",
+      "name": "Consolidators Freight Bill and Invoice"
+    },
+    {
+      "id": "227",
+      "name": "Trailer Usage Report"
+    },
+    {
+      "id": "228",
+      "name": "Equipment Inspection Report"
+    },
+    {
+      "id": "240",
+      "name": "Motor Carrier Package Status"
+    },
+    {
+      "id": "245",
+      "name": "Real Estate Tax Service Response"
+    },
+    {
+      "id": "248",
+      "name": "Account Assignment/Inquiry and Service/Status"
+    },
+    {
+      "id": "249",
+      "name": "Animal Toxicological Data"
+    },
+    {
+      "id": "250",
+      "name": "Purchase Order Shipment Management Document"
+    },
+    {
+      "id": "251",
+      "name": "Pricing Support"
+    },
+    {
+      "id": "252",
+      "name": "Insurance Producer Administration"
+    },
+    {
+      "id": "255",
+      "name": "Underwriting Information Services"
+    },
+    {
+      "id": "256",
+      "name": "Periodic Compensation"
+    },
+    {
+      "id": "259",
+      "name": "Residential Mortgage Insurance Explanation of Benefits"
+    },
+    {
+      "id": "260",
+      "name": "Application for Mortgage Insurance Benefits"
+    },
+    {
+      "id": "261",
+      "name": "Real Estate Information Request"
+    },
+    {
+      "id": "262",
+      "name": "Real Estate Information Report"
+    },
+    {
+      "id": "264",
+      "name": "Mortgage Loan Default Status"
+    },
+    {
+      "id": "265",
+      "name": "Real Estate Title Insurance Services Order"
+    },
+    {
+      "id": "266",
+      "name": "Mortgage or Property Record Change Notification"
+    },
+    {
+      "id": "267",
+      "name": "Individual Life, Annuity and Disability Application"
+    },
+    {
+      "id": "268",
+      "name": "Annuity Activity"
+    },
+    {
+      "id": "269",
+      "name": "Health Care Benefit Coordination Verification"
+    },
+    {
+      "id": "270",
+      "name": "Eligibility, Coverage or Benefit Inquiry"
+    },
+    {
+      "id": "271",
+      "name": "Eligibility, Coverage or Benefit Information"
+    },
+    {
+      "id": "272",
+      "name": "Property and Casualty Loss Notification"
+    },
+    {
+      "id": "273",
+      "name": "Insurance/Annuity Application Status"
+    },
+    {
+      "id": "274",
+      "name": "Healthcare Provider Information"
+    },
+    {
+      "id": "275",
+      "name": "Patient Information"
+    },
+    {
+      "id": "276",
+      "name": "Health Care Claim Status Request"
+    },
+    {
+      "id": "277",
+      "name": "Health Care Information Status Notification"
+    },
+    {
+      "id": "278",
+      "name": "Health Care Services Review Information"
+    },
+    {
+      "id": "280",
+      "name": "Voter Registration Information"
+    },
+    {
+      "id": "283",
+      "name": "Tax or Fee Exemption Certification"
+    },
+    {
+      "id": "284",
+      "name": "Commercial Vehicle Safety Reports"
+    },
+    {
+      "id": "285",
+      "name": "Commercial Vehicle Safety and Credentials Information Exchange"
+    },
+    {
+      "id": "286",
+      "name": "Commercial Vehicle Credentials"
+    },
+    {
+      "id": "288",
+      "name": "Wage Determination"
+    },
+    {
+      "id": "290",
+      "name": "Cooperative Advertising Agreements"
+    },
+    {
+      "id": "300",
+      "name": "Reservation (Booking Request) (Ocean)"
+    },
+    {
+      "id": "301",
+      "name": "Confirmation (Ocean)"
+    },
+    {
+      "id": "304",
+      "name": "Shipping Instructions"
+    },
+    {
+      "id": "309",
+      "name": "Customs Manifest"
+    },
+    {
+      "id": "310",
+      "name": "Freight Receipt and Invoice (Ocean)"
+    },
+    {
+      "id": "311",
+      "name": "Canada Customs Information"
+    },
+    {
+      "id": "312",
+      "name": "Arrival Notice (Ocean)"
+    },
+    {
+      "id": "317",
+      "name": "Delivery/Pickup Order"
+    },
+    {
+      "id": "322",
+      "name": "Terminal Operations and Intermodal Ramp Activity"
+    },
+    {
+      "id": "325",
+      "name": "Consolidation of Goods In Container"
+    },
+    {
+      "id": "355",
+      "name": "U.S. Customs Acceptance/Rejection"
+    },
+    {
+      "id": "358",
+      "name": "Customs Consist Information"
+    },
+    {
+      "id": "404",
+      "name": "Rail Carrier Shipment Information"
+    },
+    {
+      "id": "410",
+      "name": "Rail Carrier Freight Details and Invoice"
+    },
+    {
+      "id": "412",
+      "name": "Trailer or Container Repair Billing"
+    },
+    {
+      "id": "417",
+      "name": "Rail Carrier Waybill Interchange"
+    },
+    {
+      "id": "418",
+      "name": "Rail Advance Interchange Consist"
+    },
+    {
+      "id": "421",
+      "name": "Estimated Time of Arrival and Car Scheduling"
+    },
+    {
+      "id": "422",
+      "name": "Equipment Order"
+    },
+    {
+      "id": "423",
+      "name": "Rail Industrial Switch List"
+    },
+    {
+      "id": "424",
+      "name": "Rail Carrier Services Settlement"
+    },
+    {
+      "id": "426",
+      "name": "Rail Revenue Waybill"
+    },
+    {
+      "id": "434",
+      "name": "Railroad Mark Register Update Activity"
+    },
+    {
+      "id": "460",
+      "name": "Railroad Price Distribution Request or Response"
+    },
+    {
+      "id": "470",
+      "name": "Railroad Clearance"
+    },
+    {
+      "id": "490",
+      "name": "Rate Group Definition"
+    },
+    {
+      "id": "500",
+      "name": "Medical Event Reporting"
+    },
+    {
+      "id": "501",
+      "name": "Vendor Performance Review"
+    },
+    {
+      "id": "503",
+      "name": "Pricing History"
+    },
+    {
+      "id": "504",
+      "name": "Clauses and Provisions"
+    },
+    {
+      "id": "511",
+      "name": "Requisition"
+    },
+    {
+      "id": "517",
+      "name": "Material Obligation Validation"
+    },
+    {
+      "id": "521",
+      "name": "Income or Asset Offset"
+    },
+    {
+      "id": "527",
+      "name": "Material Due-In and Receipt"
+    },
+    {
+      "id": "536",
+      "name": "Logistics Reassignment"
+    },
+    {
+      "id": "540",
+      "name": "Notice of Employment Status"
+    },
+    {
+      "id": "561",
+      "name": "Contract Abstract"
+    },
+    {
+      "id": "567",
+      "name": "Contract Completion Status"
+    },
+    {
+      "id": "568",
+      "name": "Contract Payment Management Report"
+    },
+    {
+      "id": "601",
+      "name": "U.S. Customs Export Shipment Information"
+    },
+    {
+      "id": "602",
+      "name": "Transportation Services Tender"
+    },
+    {
+      "id": "620",
+      "name": "Excavation Communication"
+    },
+    {
+      "id": "625",
+      "name": "Well Information"
+    },
+    {
+      "id": "650",
+      "name": "Maintenance Service Order"
+    },
+    {
+      "id": "753",
+      "name": "Request for Routing Instructions"
+    },
+    {
+      "id": "754",
+      "name": "Routing Instructions"
+    },
+    {
+      "id": "805",
+      "name": "Contract Pricing Proposal"
+    },
+    {
+      "id": "806",
+      "name": "Project Schedule Reporting"
+    },
+    {
+      "id": "810",
+      "name": "Invoice"
+    },
+    {
+      "id": "811",
+      "name": "Consolidated Service Invoice/Statement"
+    },
+    {
+      "id": "812",
+      "name": "Credit/Debit Adjustment"
+    },
+    {
+      "id": "813",
+      "name": "Electronic Filing of Tax Return Data"
+    },
+    {
+      "id": "814",
+      "name": "General Request, Response or Confirmation"
+    },
+    {
+      "id": "816",
+      "name": "Organizational Relationships"
+    },
+    {
+      "id": "818",
+      "name": "Commission Sales Report"
+    },
+    {
+      "id": "819",
+      "name": "Joint Interest Billing and Operating Expense Statement"
+    },
+    {
+      "id": "820",
+      "name": "Payment Order/Remittance Advice"
+    },
+    {
+      "id": "821",
+      "name": "Financial Information Reporting"
+    },
+    {
+      "id": "822",
+      "name": "Account Analysis"
+    },
+    {
+      "id": "823",
+      "name": "Lockbox"
+    },
+    {
+      "id": "824",
+      "name": "Application Advice"
+    },
+    {
+      "id": "826",
+      "name": "Tax Information Exchange"
+    },
+    {
+      "id": "827",
+      "name": "Financial Return Notice"
+    },
+    {
+      "id": "828",
+      "name": "Debit Authorization"
+    },
+    {
+      "id": "830",
+      "name": "Planning Schedule with Release Capability"
+    },
+    {
+      "id": "832",
+      "name": "Price/Sales Catalog"
+    },
+    {
+      "id": "833",
+      "name": "Mortgage Credit Report Order"
+    },
+    {
+      "id": "834",
+      "name": "Benefit Enrollment and Maintenance"
+    },
+    {
+      "id": "835",
+      "name": "Health Care Claim Payment/Advice"
+    },
+    {
+      "id": "836",
+      "name": "Procurement Notices"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    },
+    {
+      "id": "838",
+      "name": "Trading Partner Profile"
+    },
+    {
+      "id": "839",
+      "name": "Project Cost Reporting"
+    },
+    {
+      "id": "840",
+      "name": "Request for Quotation"
+    },
+    {
+      "id": "841",
+      "name": "Specifications/Technical Information"
+    },
+    {
+      "id": "842",
+      "name": "Nonconformance Report"
+    },
+    {
+      "id": "843",
+      "name": "Response to Request for Quotation"
+    },
+    {
+      "id": "844",
+      "name": "Product Transfer Account Adjustment"
+    },
+    {
+      "id": "845",
+      "name": "Price Authorization Acknowledgment/Status"
+    },
+    {
+      "id": "846",
+      "name": "Inventory Inquiry/Advice"
+    },
+    {
+      "id": "847",
+      "name": "Material Claim"
+    },
+    {
+      "id": "848",
+      "name": "Material Safety Data Sheet"
+    },
+    {
+      "id": "849",
+      "name": "Response to Product Transfer Account Adjustment"
+    },
+    {
+      "id": "850",
+      "name": "Purchase Order"
+    },
+    {
+      "id": "851",
+      "name": "Asset Schedule"
+    },
+    {
+      "id": "852",
+      "name": "Product Activity Data"
+    },
+    {
+      "id": "853",
+      "name": "Routing and Carrier Instruction"
+    },
+    {
+      "id": "854",
+      "name": "Shipment Delivery Discrepancy Information"
+    },
+    {
+      "id": "855",
+      "name": "Purchase Order Acknowledgment"
+    },
+    {
+      "id": "856",
+      "name": "Ship Notice/Manifest"
+    },
+    {
+      "id": "857",
+      "name": "Shipment and Billing Notice"
+    },
+    {
+      "id": "858",
+      "name": "Shipment Information"
+    },
+    {
+      "id": "859",
+      "name": "Freight Invoice"
+    },
+    {
+      "id": "860",
+      "name": "Purchase Order Change Request - Buyer Initiated"
+    },
+    {
+      "id": "861",
+      "name": "Receiving Advice/Acceptance Certificate"
+    },
+    {
+      "id": "862",
+      "name": "Shipping Schedule"
+    },
+    {
+      "id": "863",
+      "name": "Report of Test Results"
+    },
+    {
+      "id": "864",
+      "name": "Text Message"
+    },
+    {
+      "id": "865",
+      "name": "Purchase Order Change Acknowledgment/Request - Seller Initiated"
+    },
+    {
+      "id": "866",
+      "name": "Production Sequence"
+    },
+    {
+      "id": "867",
+      "name": "Product Transfer and Resale Report"
+    },
+    {
+      "id": "869",
+      "name": "Order Status Inquiry"
+    },
+    {
+      "id": "870",
+      "name": "Order Status Report"
+    },
+    {
+      "id": "871",
+      "name": "Component Parts Content"
+    },
+    {
+      "id": "873",
+      "name": "Commodity Movement Services"
+    },
+    {
+      "id": "874",
+      "name": "Commodity Movement Services Response"
+    },
+    {
+      "id": "875",
+      "name": "Grocery Products Purchase Order"
+    },
+    {
+      "id": "876",
+      "name": "Grocery Products Purchase Order Change"
+    },
+    {
+      "id": "878",
+      "name": "Product Authorization/De-authorization"
+    },
+    {
+      "id": "879",
+      "name": "Price Information"
+    },
+    {
+      "id": "880",
+      "name": "Grocery Products Invoice"
+    },
+    {
+      "id": "881",
+      "name": "Manufacturer Coupon Redemption Detail"
+    },
+    {
+      "id": "882",
+      "name": "Direct Store Delivery Summary Information"
+    },
+    {
+      "id": "885",
+      "name": "Retail Account Characteristics"
+    },
+    {
+      "id": "887",
+      "name": "Coupon Notification"
+    },
+    {
+      "id": "888",
+      "name": "Item Maintenance"
+    },
+    {
+      "id": "889",
+      "name": "Promotion Announcement"
+    },
+    {
+      "id": "893",
+      "name": "Item Information Request"
+    },
+    {
+      "id": "896",
+      "name": "Product Dimension Maintenance"
+    },
+    {
+      "id": "920",
+      "name": "Loss or Damage Claim - General Commodities"
+    },
+    {
+      "id": "940",
+      "name": "Warehouse Shipping Order"
+    },
+    {
+      "id": "943",
+      "name": "Warehouse Stock Transfer Shipment Advice"
+    },
+    {
+      "id": "944",
+      "name": "Warehouse Stock Transfer Receipt Advice"
+    },
+    {
+      "id": "945",
+      "name": "Warehouse Shipping Advice"
+    },
+    {
+      "id": "947",
+      "name": "Warehouse Inventory Adjustment Advice"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "N3",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=N3&title=Party+Location&signature=b8374dedb30af229fddc0bbdb50957c7675fef5f8e0980fa3dfcdaa84cf622c9",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

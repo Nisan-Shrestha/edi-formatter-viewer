@@ -1,0 +1,234 @@
+{
+  "elt": {
+    "data_element_number": "1338",
+    "data_element_name": "Level of Service Code",
+    "data_element_type": "ID",
+    "definition": "Code specifying the level of service rendered",
+    "maximum_length": 3,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "00",
+        "content": "Not specified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "01",
+        "content": "Patient Consultation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Meeting between provider and patient to discuss illness or treatment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "02",
+        "content": "Home delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Emergency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "24 Hour",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Patient Consultation Regarding Generic Product Selection",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Meeting between provider or pharmacist and patient to discuss use of generic drug rather than a name brand",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "06",
+        "content": "As Needed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Initial Office Visit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Follow-up Office Visit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Elective",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Full Treatment - Phase One",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F2",
+        "content": "Full Treatment - Phase Two",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Initial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L",
+        "content": "Limited Treatment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NBC",
+        "content": "Newborn Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R",
+        "content": "Routine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Urgent",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 18
+  },
+  "appearsInSegments": [
+    {
+      "id": "CLM",
+      "name": "Health Claim"
+    },
+    {
+      "id": "SV4",
+      "name": "Drug Service"
+    },
+    {
+      "id": "UM",
+      "name": "Health Care Services Review Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1338",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1338&title=Level+of+Service+Code&signature=c0bac3b622cc14a5f77de50d4d1e9b948f60e9daa8ec6f6f1915c0bea8eca0cb",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

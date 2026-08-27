@@ -1,0 +1,3420 @@
+{
+  "elt": {
+    "data_element_number": "640",
+    "data_element_name": "Transaction Type Code",
+    "data_element_type": "ID",
+    "definition": "Code specifying the type of transaction",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "01",
+        "content": "Location Address Message",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Unrelated addresses of business locations",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1A",
+        "content": "Unique Item Tracking Control Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1B",
+        "content": "Unique Item Tracking Report Reconciliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Location Relation Information",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Addresses for associated business locations",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "03",
+        "content": "Report Message",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A human-readable report intended to be put on paper",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "3M",
+        "content": "Supporting Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "Electronic Mail Message",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A free-form, human-readable message intended for an electronic mail system",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "05",
+        "content": "Request for Co-op",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Guidelines",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6A",
+        "content": "Accomplishment Based Renewal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6C",
+        "content": "Competitive Renewal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6N",
+        "content": "Non-competitive Renewal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6R",
+        "content": "Resubmission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6S",
+        "content": "Supplemental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Budget",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Commitment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Co-op Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Distribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "National Property Registry System Real Estate Property Transaction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Physician's Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Maintenance Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Maintenance Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Request with Immediate Response Required (No Follow-up)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Request with Immediate Response Required (Follow-up Required)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Request with Immediate Response to Mailbox",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Response - No Further Updates to Follow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Response - Further Updates to Follow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Air Export Waybill and Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Air Import Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Ocean Export Direct Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Ocean Export Indirect Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Ocean Export Brokerage Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Ocean Import Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Miscellaneous Services Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Warehouse Services Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Pre-registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Subrogation Demand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Normal",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Conforming to a standard practice",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "34",
+        "content": "Emergency Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Short Notice Request",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of time given to respond to a request is abbreviated from the normal time allotted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "36",
+        "content": "Damage Notification",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Notification of loss or harm resulting from injury to an entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "37",
+        "content": "Design Report",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The arrangement of elements and details in a product of work",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "38",
+        "content": "Test",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Notice of Occupational Disease",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Notice of Traumatic Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Statement of Financial Affairs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Customer Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "International Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "44",
+        "content": "Interplant Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Production to Carrier Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Advanced Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Delinquency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Payment Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Audit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Transfer Loan In",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Transfer Loan Out",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Mailing Address Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Information Only, No Response Required",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "New Service Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Denied Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Service Termination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Tax Billing or Remittance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Material In Transit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Preaward Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Postaward Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Small Business Award Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Award Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Notification to Late Bidders",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Notification of Protest Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Abstract of Offers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Bid Rejection Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Unsolicited Bid Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Filing and Search Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Termination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Filing Officer Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Amendment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "Full Assignment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Partial Assignment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Full Release of Collateral",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Partial Release of Collateral",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Continuation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Uniform Commercial Code Filing with Broad Collateral Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Uniform Commercial Code Filing with Specific Collateral Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Segregation by Purchase Order Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Segregation by Carrier PRO Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "Response - No Action Taken",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Disability Benefits Proof of Coverage Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "88",
+        "content": "Debtor Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Federal Occupational Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "91",
+        "content": "Secured Party Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Partial Release Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "Full (Total) Release",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "97",
+        "content": "Multiple Listing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "98",
+        "content": "Sale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "99",
+        "content": "Loan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A0",
+        "content": "Requisition",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A request for equipment or material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A1",
+        "content": "Storage Item Data Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A3",
+        "content": "Administrative Fees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A4",
+        "content": "Amended Return",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A5",
+        "content": "Notice of Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Protest or Response to Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A7",
+        "content": "Charge Decision",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Due to Analysis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Advance Shipment and Billing Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Requisition Cancellation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A termination of a request for equipment or material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AD",
+        "content": "Notice of Availability",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Notification by a U.S. shipping organization that a foreign military sales shipment is available for delivery",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AE",
+        "content": "Due to Reconciliation (Full)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Requisition Follow-Up",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An inquiry about a request for equipment or material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AG",
+        "content": "Due to Reconciliation (Partial)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Pre-Employment Screening",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Adjusted Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Student Loan Interest Statement (1098-E)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Tuition Payments Statement (1098-T)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Arbitration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Requisition Modification",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An amendment to a request for equipment or material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AN",
+        "content": "Material Obligation Inquiry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An inquiry as to the continued need for an open order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AP",
+        "content": "Material Obligation Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A confirmation of the continued need for quantity associated with a Material Obligation Inquiry",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AQ",
+        "content": "Quantity Verification Inquiry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An inquiry as to the validity of the quantity associated with an open order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AR",
+        "content": "Supply Assistance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An inquiry requesting extraordinary action to provide needed material based on operational conditions or requirements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AS",
+        "content": "Shipment Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Notification by an inventory management organization providing current shipping advice relating to the outstanding requisition or order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AT",
+        "content": "Administrative Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Quantity Verification Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A confirmation of the validity of the quantity associated with a Quantity Verification Inquiry",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AW",
+        "content": "Material Obligation Reinstatement",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A request to reinstate an erroneously closed material obligation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AZ",
+        "content": "Disposal Shipment Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Notification by a government organization providing current shipping advice relative to material being transferred for disposal",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BA",
+        "content": "Backbill Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "Billback",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Statement of Balance Due",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Best and Final Offer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "Non-escrow or Non-impound Tracking",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Bill and Hold Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "Bankruptcy Petition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Bankruptcy Schedules",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Blanket Lease Schedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Requisition Passing Order",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order passing an erroneously routed requisition to the appropriate source of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BN",
+        "content": "Requisition Referral Order",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order forwarding a requisition to another source of supply when the original source cannot provide the requested material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BO",
+        "content": "Procurement Cancellation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order from an inventory control point to a procurement activity requesting that all or a portion of a procurement action be cancelled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BP",
+        "content": "Procurement Modification",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order from an inventory control point to a procurement activity requesting that a procurement action be modified",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BR",
+        "content": "Business Taxpayer Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Bill of Sale Schedule",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Schedule establishing a list of assets on a bill of sale",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BT",
+        "content": "Balance and Transaction Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BU",
+        "content": "Workers' Compensation 1st Report of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BV",
+        "content": "Workers' Compensation Subsequent Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Workers' Compensation Combined 1st and Subsequent Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BX",
+        "content": "Not for Resale Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZ",
+        "content": "Freight Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C0",
+        "content": "Customs Entry Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Claim Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Case Opening",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C3",
+        "content": "Consignment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C4",
+        "content": "Escrow or Impound Service Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C5",
+        "content": "Tax Assessment Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C6",
+        "content": "Fixed Assets Tax Return",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C7",
+        "content": "Service Cancellation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C8",
+        "content": "Conformed Copy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C9",
+        "content": "Subject to Availability of Funds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Cash",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Contribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Credit Commission Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Consolidated Debit Invoice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that the debit invoice is a consolidation of several detailed credit/debit invoices; the detail, if provided, will be contained in credit/debit memos",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CE",
+        "content": "Consolidated Credit Invoice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that the credit invoice is a consolidation of several detailed credit/debit invoices; the detail, if provided, will be contained in credit/debit memos",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CF",
+        "content": "Consolidated Debit Memo",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that the invoice is a consolidated memo; all actual billing invoices are summarized by this consolidated memo",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CG",
+        "content": "Consolidated Credit Memo",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that the invoice is a consolidated memo; all actual billing invoices are summarized by this consolidated memo",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CH",
+        "content": "Chargeable",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Consolidated Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CJ",
+        "content": "Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Claim Submission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Customer Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Call Detail Memo",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that the invoice contains details of telecommunications usage that is for information and not payable",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CN",
+        "content": "Credit Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Corrected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Commission Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Credit Memo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Cash Surrender Distribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Cost Type Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Cargo Outturn Report",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A transportation discrepancy associated with ocean movements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CV",
+        "content": "Cost Voucher",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A regular of normal invoice in which the demand for payment is made incurred costs",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CW",
+        "content": "Cash Letter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CX",
+        "content": "Check List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CY",
+        "content": "Citation to Pay or Appear",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZ",
+        "content": "Conviction Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D1",
+        "content": "Dividend Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D4",
+        "content": "Receipt",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A receipt of material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DA",
+        "content": "Due-In",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification to an inventory control organization that a material receipt is anticipated",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DB",
+        "content": "Detour Billing",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Billing for usage of foreign road trackage during planned maintenance or a disaster that blocks owned trackage",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DC",
+        "content": "Debit Commission Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Interdistrict (Pre-Kindergarten - Grade 12) Student Record",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that a pre-kindergarten through grade 12 educational record, or transcript, is being sent to another pre-kindergarten through grade 12 school or school district",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DE",
+        "content": "Advance Receipt",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification to a storage organization that a material receipt is anticipated",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DF",
+        "content": "Diesel Fuel Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Billing for fuel used as part of a run-through agreement when the operating road uses the fueling facilities of the owning road",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DG",
+        "content": "Response",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A reply to an inquiry",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DH",
+        "content": "Discretionary Additional Company Contribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Debit Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Duty Drawback",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Deposit List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Prior Damage Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DN",
+        "content": "Direct Nonqualified Rollover",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "Drop Shipment Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "District to Postsecondary Student Record",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that a pre-kindergarten through grade 12 educational record, or transcript, is being sent to a postsecondary educational institution or other agency or other recipient",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DQ",
+        "content": "Direct Qualified Rollover",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Debit Memo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DU",
+        "content": "Duplicate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E1",
+        "content": "Administrative Records Submission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "Excess Interest Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Engineering Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Campaign Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Lobbyist Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EF",
+        "content": "Engineering Installation, Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EI",
+        "content": "Engineering Installation, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EM",
+        "content": "Estimate of Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Expense Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Engineering Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Excess Material Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Final Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F4",
+        "content": "Pre-determined Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F5",
+        "content": "Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F6",
+        "content": "Shipper Imbalance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F7",
+        "content": "Producer Imbalance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F8",
+        "content": "Storage Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Forfeiture Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Forfeiture Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FD",
+        "content": "Consolidated Invoice, Final Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The final (last) bill for a consolidated account",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FE",
+        "content": "Memorandum, Final Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The final (last) bill for a non-payable invoice (memo)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FF",
+        "content": "Full Assignment Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FG",
+        "content": "Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "First Cost Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Final Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FM",
+        "content": "Funding Modification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FN",
+        "content": "First Notice of Loss",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FP",
+        "content": "Flat Rate Per Unit Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A joint facility bill that charges all maintenance and/or operating costs based on a per unit rate set by contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FR",
+        "content": "Federal Royalty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies a transaction set which reports leaseholder payment data on Federal property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FS",
+        "content": "Financial Statement Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Material Returns",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Notification by a military organization providing shipping information related to the return of material not needed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G1",
+        "content": "Nomination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G2",
+        "content": "Request for Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G3",
+        "content": "Confirmation Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GA",
+        "content": "Government Furnished Material Inquiry Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A response from a Material Control Activity (MCA) to a supply source validating the authority to process a requisition as Government Furnished Material under the terms of a stipulated contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GI",
+        "content": "Government Furnished Material Inquiry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A request from a supply source to a Material Control Activity (MCA) to validate that a requisition can be processed as Government Furnished Material under the terms of a stipulated contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GR",
+        "content": "Garnishment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GS",
+        "content": "Credit Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GT",
+        "content": "Disability Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GU",
+        "content": "Black Lung Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GV",
+        "content": "Claim Experience Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GW",
+        "content": "Employer's Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GX",
+        "content": "Longshore Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GY",
+        "content": "Unit Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HA",
+        "content": "Hazardous Waste Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HB",
+        "content": "Discharge Monitoring Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Risk Management Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Self Monitoring Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HE",
+        "content": "Hazardous Air Pollutant Inventory Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HF",
+        "content": "Stationary Point Source Inventory Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HG",
+        "content": "Toxic Release Inventory Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HP",
+        "content": "Horsepower Equalization Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Billing for locomotive power purchased as part of a run-through agreement which allows train operation over trackage owned by another railroad, usually from and to facilities owned by the operating road",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HX",
+        "content": "Handling Carrier Agreement Update",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I1",
+        "content": "In-Ad Coupon Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IB",
+        "content": "Installation Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Insurance Coverage Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "Employers Report of Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IE",
+        "content": "Indian Royalty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies a transaction set which reports leaseholder payment data on Indian tribal or allottee property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IF",
+        "content": "Material, Engineering, Installation, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "II",
+        "content": "Interfund Transfer In",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Incident Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IO",
+        "content": "Interfund Transfer Out",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IR",
+        "content": "Installation, Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IU",
+        "content": "Material, Installation, Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IW",
+        "content": "Workers Compensation Report of Injury or Illness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IX",
+        "content": "Interchange Update",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IZ",
+        "content": "Investment Fees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JM",
+        "content": "Maintenance and Operations Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Maintenance and operations of a jointly owned facility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JO",
+        "content": "Joint Facility Miscellaneous Bill or Other",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Miscellaneous or other charges chargeable to a jointly owned facility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JR",
+        "content": "Rental Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Rental of equipment or a facility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JS",
+        "content": "Junction Settlement Update",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JU",
+        "content": "Judgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JX",
+        "content": "Junction Update",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KB",
+        "content": "Termination for Default",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KC",
+        "content": "Definitization of Contract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KD",
+        "content": "Definitization of Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Exercise of Option",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KF",
+        "content": "Intent to Exercise Option",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KG",
+        "content": "Administrative Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KH",
+        "content": "Change Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Supplemental Agreement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KJ",
+        "content": "Amended Shipping Instructions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KK",
+        "content": "Provisioned Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Withdrawal of Offer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Additions to General Provisions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KN",
+        "content": "Request for Price Quote",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KS",
+        "content": "Addition to Solicitation Mailing List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KT",
+        "content": "Termination for Convenience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Due-in Reconciliation Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LD",
+        "content": "Loan Distribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "Loan Repayment Expense",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LF",
+        "content": "Landed Costs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Loss Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Loan Repayment to Principal Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Loan Repayment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LR",
+        "content": "Logistics Reassignment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Information related to the transfer of material management responsibility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LV",
+        "content": "Levy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M1",
+        "content": "Manufacturer Coupon Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Mailing List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Maintenance to Business Taxpayer Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Material Credit Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Market Development Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Memorandum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Material, Engineering, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Material, Installation, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Membership List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Multiple Shippers, Multiple Consignees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "Mise En Place (In Place)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MR",
+        "content": "Material, Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Material Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MU",
+        "content": "Multifamily Program",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N1",
+        "content": "Bilateral",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N2",
+        "content": "Notice of Assessment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N3",
+        "content": "Notice of Warrant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N4",
+        "content": "Notice of Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N5",
+        "content": "Notice of Determination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N6",
+        "content": "Notice of Settlement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N7",
+        "content": "Notice of Recorded Lien",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N8",
+        "content": "Notice of Deficiency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "Material Release Order",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order issued by an accountable supply system manager directing an activity within the same supply distribution system to release and ship material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NB",
+        "content": "Material Release Inquiry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A query as to the status of action taken on a previously transmitted material release order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NC",
+        "content": "Material Release Order Forced Closure",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Notification that an open record held for a previously transmitted material release order will be administratively closed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ND",
+        "content": "Material Release Cancellation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A request from the initiator of a material release order to terminate processing on the transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NE",
+        "content": "Disposal Release Order",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order issued by an accountable supply system manager directing an activity within the same supply distribution system to release and issue material to disposal",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NF",
+        "content": "Disposal Release Inquiry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A query as to the status of action taken on a previously transmitted disposal release order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NG",
+        "content": "Disposal Release Cancellation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A request from the initiator of a disposal release order to terminate processing on the transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NH",
+        "content": "Disposal Shipment Confirmation Inquiry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A query to confirm the shipment of material under a disposal release order and obtain the appropriate shipment information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NI",
+        "content": "Redistribution Order",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An order issued by a responsible inventory manager to an accountable supply distribution complex directing release of material to another supply distribution activity within the same supply complex",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NJ",
+        "content": "Material Release Confirmation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of a material release order of the positive action taken on the order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NK",
+        "content": "Material Release Denial",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of a material release order of negative (warehouse refusal) action taken on the order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NL",
+        "content": "Material Release Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of a material release order of the nonpositive action taken on the order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NM",
+        "content": "Disposal Release Confirmation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of a disposal release order of the positive action taken on the order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NO",
+        "content": "Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "Disposal Release Denial",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of a disposal release order of negative (warehouse refusal) action taken on the order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NQ",
+        "content": "Disposal Release Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of a disposal release order of the nonpositive action taken on the order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NR",
+        "content": "Material Release Cancellation Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of action taken on a material release cancellation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NS",
+        "content": "In-Transit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NT",
+        "content": "Disposal Release Cancellation Advice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A notification from a storage site advising the originator of action taken on a disposal release cancellation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NU",
+        "content": "Inventory Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "On Approval",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OF",
+        "content": "Offer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OP",
+        "content": "Opinion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OR",
+        "content": "Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P1",
+        "content": "Preliminary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Progress Payment Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Partial Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Invention Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Product Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Pleading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Partial Assignment Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Premium Routing Guide",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Prospective Student Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Personal Injury Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A bill which shares the liability of payment for personal injuries suffered on jointly-owned trackage",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PL",
+        "content": "Plan Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Premium Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Plan Takeover",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Prepaid Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Product (or Service)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Postsecondary Student Academic Record",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that a postsecondary educational record, or transcript, is being sent",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PT",
+        "content": "Plan-to-plan Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Notice of Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "Protest or Response to Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Claim Decision",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PX",
+        "content": "Wage Verification Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PZ",
+        "content": "Purchase Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q1",
+        "content": "Scheduled Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q2",
+        "content": "Scheduled Quantity for Operator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QA",
+        "content": "Coupon Regular Clearinghouse Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QB",
+        "content": "Coupon Direct Retailer Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QC",
+        "content": "Coupon Clearinghouse Pay Direct Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QD",
+        "content": "Product Quality Deficiency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QE",
+        "content": "Coupon Scan Validate Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QF",
+        "content": "Scan Validate Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QG",
+        "content": "Quick Response Routing Guide",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QH",
+        "content": "Full Coupon Redemption (No Adjustments)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QJ",
+        "content": "Adjusted Coupon Redemption",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QK",
+        "content": "Coupon Redemption Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QL",
+        "content": "Adjustments to Previous Coupon Redemption",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QP",
+        "content": "Coupon Quick Pay Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QR",
+        "content": "Product Quality Deficiency Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R1",
+        "content": "Request for Enrollment Verification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R2",
+        "content": "Response to Request for Enrollment Verification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R3",
+        "content": "Response to Garnishment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R4",
+        "content": "Release of Garnishment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R5",
+        "content": "Response to Levy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R6",
+        "content": "Release of Levy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R7",
+        "content": "Response to Order to Withhold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R8",
+        "content": "Release of Order to Withhold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Request for Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Right to Use",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Request for Quote",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Returns Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Rebill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Material, Engineering, Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Revised Final Bill",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code to indicate that the last bill has been recalculated due to the receipt of delayed usage, or credits; to identify unpaid overdue final accounts, which are reissued each month",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RH",
+        "content": "Request for Additional Funds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Routing Instructions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJ",
+        "content": "Response to Request for Routing Instructions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RK",
+        "content": "Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Reminder to File",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Response - Additional Response(s) Available",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Spend Down",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Medical Services Reservation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RZ",
+        "content": "Removed from Solicitation Mailing List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S1",
+        "content": "Special Routing Guide",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S2",
+        "content": "Standard Routing Guide",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S3",
+        "content": "Supplemental Loan Repayment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S4",
+        "content": "Submission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Stand-alone Lease Schedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Second Notice of Balance Due",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Deprescription",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A structure in which a carton contains only one SKU",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SD",
+        "content": "Supply Process Deficiency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Special Bilateral",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SF",
+        "content": "Single Family Program",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Sample Goods Invoice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Covers a sample product billed to a customer for customer's review and decisions for future purchase",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SH",
+        "content": "Shipment Status Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Summary Lease Schedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "Single Shipper, Multiple Consignees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Spot Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Supplier Rating",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SQ",
+        "content": "Schedule Query",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Supply Process Deficiency Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Single Shipper, Single Consignee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "State Royalty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies a transaction set which reports leaseholder payment data on State property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SU",
+        "content": "Survey",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Supplemental Invoice",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An invoice related to a previous invoice; includes only charges that were not available for the initial invoice",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "T1",
+        "content": "Report sent by National Center for Education Statistics (NCES)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T2",
+        "content": "Report sent to National Center for Education Statistics (NCES)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T3",
+        "content": "Common Core of Data (CCD) Report from the National Center for Education Statistics (NCES)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T4",
+        "content": "Common Core of Data (CCD) Report to the National Center for Education Statistics (NCES)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T5",
+        "content": "Integrated Postsecondary Education Database System (IPEDS) Report from National Center for Education Statistics (NCES)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T6",
+        "content": "Integrated Postsecondary Education Database System (IPEDS) Report to National Center for Education Statistics (NCES)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T7",
+        "content": "Transportation Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T8",
+        "content": "Sales Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T9",
+        "content": "Service Requester Level Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Shipment or Movement Deficiency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TF",
+        "content": "Tax or Fee Exemption Certification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Receipt Acknowledgment Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TH",
+        "content": "Receipt Acknowledgment Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Delinquent Due-in Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJ",
+        "content": "Delinquent Due-in Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TK",
+        "content": "Due-in Reconciliation Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Total Loss Evaluation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Trading Partner Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Shipment or Movement Deficiency Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Transfer Statement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Testing Service Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Request for Testing Service Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U1",
+        "content": "Contract Abstract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U2",
+        "content": "Shipment Performance Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U4",
+        "content": "Acceptance Alert",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U5",
+        "content": "Update",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U9",
+        "content": "Contract Payment Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UA",
+        "content": "Amendment Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UC",
+        "content": "Uniform Commercial Code Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UD",
+        "content": "Unsalable Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UF",
+        "content": "Material, Engineering, Installation, Right to Use, Final Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UI",
+        "content": "Uniform Commercial Code Filing Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UM",
+        "content": "Termination Filing",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Terminates a filing before the original expiration date",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UO",
+        "content": "Original Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UP",
+        "content": "Unsalable Product Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UR",
+        "content": "Uniform Commercial Code Filing Response to Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Continuation Filing",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Continues an original filing beyond the original expiration date",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "V1",
+        "content": "Contract Completion Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V2",
+        "content": "Nomination Quick Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V3",
+        "content": "Confirmation Response Quick Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V4",
+        "content": "Pre-determined Allocation Quick Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VH",
+        "content": "Public Voucher",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VJ",
+        "content": "Commercial Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VL",
+        "content": "Violation Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VM",
+        "content": "Voluntary MEDWATCH Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VN",
+        "content": "Mandatory MEDWATCH Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VO",
+        "content": "Medical Device New Baseline Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VP",
+        "content": "Medical Device Annual Baseline Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VQ",
+        "content": "User Facility Annual Medical Device Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VR",
+        "content": "Annual Certification of Medical Device Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W1",
+        "content": "Weapons Data Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W4",
+        "content": "Weapons Control Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W5",
+        "content": "Weapons Control Report Reconciliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WA",
+        "content": "Work Assignment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WC",
+        "content": "Workers Compensation Proof of Coverage Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WD",
+        "content": "Withdrawal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WH",
+        "content": "Order to Withhold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WO",
+        "content": "Work Order",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A bill for planned capital improvements to a jointly owned facility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WS",
+        "content": "Waste",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WT",
+        "content": "Warrant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X1",
+        "content": "Consolidator's Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XA",
+        "content": "Cancel Pending New Offer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XB",
+        "content": "Bilateral Spot Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XC",
+        "content": "Automatic Concurrence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XD",
+        "content": "Special Deprescription",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XX",
+        "content": "Firm Order Confirmation with Facility Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XY",
+        "content": "Firm Order Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XZ",
+        "content": "Facility Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YI",
+        "content": "Funds Validation Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YR",
+        "content": "Funds Validation Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z1",
+        "content": "Military Interdepartmental Purchase Request (MIPR)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z2",
+        "content": "Project Directive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z3",
+        "content": "Request for Contractual Procurement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z4",
+        "content": "Reimbursable Work Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZA",
+        "content": "Request Initiation of Work Candidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZB",
+        "content": "Report of Work Candidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZC",
+        "content": "Report of Assignment or Deletion of Work Candidate to Maintenance Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZD",
+        "content": "Request Assignment of Work Candidate to Planning Maintenance Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZE",
+        "content": "Request for Full Work Candidate Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZF",
+        "content": "Report of Full Work Candidate Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZG",
+        "content": "Report of Approved Work Candidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZH",
+        "content": "Request Work Candidate Cost/Duration Estimate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZI",
+        "content": "Report of Work Candidate Cost/Duration Estimate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZJ",
+        "content": "Request Work Candidate Planning Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZK",
+        "content": "Report of Work Candidate Planning Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZL",
+        "content": "Report of Assignment or Deletion of Work Candidate to Planning/Maintenance Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZM",
+        "content": "Request of Assignment or Deletion of Work Candidate to Maintenance Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZN",
+        "content": "Stop Work Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZO",
+        "content": "Authorization to Continue Work",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZP",
+        "content": "Request for Departure From Specification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZQ",
+        "content": "Report of Authorized Departure From Specification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZR",
+        "content": "Request Work Progress Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZS",
+        "content": "Report of Work Progress Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZT",
+        "content": "Report of Rejection or Return of Work Candidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZU",
+        "content": "Request Work Candidate Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZV",
+        "content": "Lien Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZW",
+        "content": "Sort and Segregate Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZX",
+        "content": "Expungement of Prior Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZY",
+        "content": "Cancellation of Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 534
+  },
+  "appearsInSegments": [
+    {
+      "id": "B3A",
+      "name": "Invoice Type"
+    },
+    {
+      "id": "BAA",
+      "name": "Beginning Segment for Product Transfer Account Adjustment"
+    },
+    {
+      "id": "BAK",
+      "name": "Beginning Segment for Purchase Order Acknowledgment"
+    },
+    {
+      "id": "BC",
+      "name": "Beginning Segment for Contract Completion Status"
+    },
+    {
+      "id": "BCA",
+      "name": "Beginning Segment for Purchase Order Change Acknowledgment"
+    },
+    {
+      "id": "BCD",
+      "name": "Beginning Credit/Debit Adjustment"
+    },
+    {
+      "id": "BCH",
+      "name": "Beginning Segment for Purchase Order Change"
+    },
+    {
+      "id": "BCO",
+      "name": "Beginning Segment for Procurement Notices"
+    },
+    {
+      "id": "BCQ",
+      "name": "Beginning Segment for Shipper's Car Order"
+    },
+    {
+      "id": "BEG",
+      "name": "Beginning Segment for Purchase Order"
+    },
+    {
+      "id": "BGN",
+      "name": "Beginning Segment"
+    },
+    {
+      "id": "BHT",
+      "name": "Beginning of Hierarchical Transaction"
+    },
+    {
+      "id": "BIG",
+      "name": "Beginning Segment for Invoice"
+    },
+    {
+      "id": "BJF",
+      "name": "Beginning Segment Railroad Junctions and Interchanges Update Activity"
+    },
+    {
+      "id": "BLS",
+      "name": "Beginning Segment for Asset Schedule"
+    },
+    {
+      "id": "BMA",
+      "name": "Beginning Segment for Market Development Fund Allocation"
+    },
+    {
+      "id": "BMG",
+      "name": "Beginning Segment For Text Message"
+    },
+    {
+      "id": "BNR",
+      "name": "Beginning Segment For Nonconformance Report"
+    },
+    {
+      "id": "BOS",
+      "name": "Beginning Segment for Joint Interest Billing and Operating Expense Statement"
+    },
+    {
+      "id": "BR",
+      "name": "Beginning Segment for Material Management"
+    },
+    {
+      "id": "BSI",
+      "name": "Beginning Segment for Order Status Inquiry"
+    },
+    {
+      "id": "BSN",
+      "name": "Beginning Segment for Ship Notice"
+    },
+    {
+      "id": "BTI",
+      "name": "Beginning Tax Information"
+    },
+    {
+      "id": "BTP",
+      "name": "Beginning Segment For Trading Partner Profile"
+    },
+    {
+      "id": "CF2",
+      "name": "Summary Freight Bill Detail"
+    },
+    {
+      "id": "CMA",
+      "name": "Cooperative Market Agreement"
+    },
+    {
+      "id": "ERP",
+      "name": "Educational Record Purpose"
+    },
+    {
+      "id": "G01",
+      "name": "Invoice Identification"
+    },
+    {
+      "id": "G42",
+      "name": "Promotion Announcement Identification"
+    },
+    {
+      "id": "OTI",
+      "name": "Original Transaction Identification"
+    },
+    {
+      "id": "PEN",
+      "name": "Pension Information"
+    },
+    {
+      "id": "R11",
+      "name": "Beginning Segment for Trailer or Container Repair Billing"
+    },
+    {
+      "id": "RET",
+      "name": "Real Estate Transaction"
+    },
+    {
+      "id": "W05",
+      "name": "Shipping Order Identification"
+    },
+    {
+      "id": "W06",
+      "name": "Warehouse Shipment Identification"
+    },
+    {
+      "id": "W15",
+      "name": "Warehouse Adjustment Identification"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "640",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=640&title=Transaction+Type+Code&signature=dd2355edadd66ff57eacd1c1970232ce7c88cc5ae813aca5e5dc98f51975f087",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

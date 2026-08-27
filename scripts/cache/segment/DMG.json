@@ -1,0 +1,555 @@
+{
+  "seg": {
+    "segment_id": "DMG",
+    "segment_name": "Demographic Information",
+    "purpose": "To supply demographic information",
+    "relational_conditions": [
+      {
+        "elements": [
+          "01",
+          "02"
+        ],
+        "type": "P"
+      },
+      {
+        "elements": [
+          "10",
+          "11"
+        ],
+        "type": "P"
+      },
+      {
+        "elements": [
+          "11",
+          "05"
+        ],
+        "type": "C"
+      }
+    ],
+    "elements": [
+      {
+        "data_element_number": "1250",
+        "requirement": "C",
+        "sequence": "01",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "P0102",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date Time Period Format Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code indicating the date format, time format, or date and time format",
+        "maximum_length": 3,
+        "minimum_length": 2,
+        "codeCount": 42
+      },
+      {
+        "data_element_number": "1251",
+        "requirement": "C",
+        "sequence": "02",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "DMG02 is the date of birth.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Date Time Period",
+        "data_element_type": "AN",
+        "definition": "Expression of a date, a time, or range of dates, times or dates and times",
+        "maximum_length": 35,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1068",
+        "requirement": "O",
+        "sequence": "03",
+        "repetition_count": "1",
+        "data_element_name": "Gender Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating the sex of the individual",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 7
+      },
+      {
+        "data_element_number": "1067",
+        "requirement": "O",
+        "sequence": "04",
+        "repetition_count": "1",
+        "data_element_name": "Marital Status Code",
+        "data_element_type": "ID",
+        "definition": "Code defining the marital status of a person",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 12
+      },
+      {
+        "composite_data_element_number": "C056",
+        "requirement": "C",
+        "sequence": "05",
+        "repetition_count": "10",
+        "composite_name": "Composite Race or Ethnicity Information",
+        "purpose": "To send general and detailed information on race or ethnicity",
+        "relational_conditions": [
+          {
+            "elements": [
+              "02",
+              "03"
+            ],
+            "type": "P"
+          }
+        ],
+        "elements": [
+          {
+            "data_element_number": "1109",
+            "requirement": "O",
+            "sequence": "01",
+            "data_element_name": "Race or Ethnicity Code",
+            "data_element_type": "ID",
+            "definition": "Code indicating the racial or ethnic background of a person; it is normally self-reported; Under certain circumstances this information is collected for United States Government statistical purposes",
+            "maximum_length": 1,
+            "minimum_length": 1,
+            "codeCount": 23
+          },
+          {
+            "data_element_number": "1270",
+            "requirement": "C",
+            "sequence": "02",
+            "notes": [
+              {
+                "content": "P0203",
+                "paragraph_number": "1",
+                "note_type": "N"
+              },
+              {
+                "content": "C056-02 and C056-03 are used to specify detailed information about race or ethnicity.",
+                "paragraph_number": "1",
+                "note_type": "S"
+              }
+            ],
+            "data_element_name": "Code List Qualifier Code",
+            "data_element_type": "ID",
+            "definition": "Code identifying a specific industry code list",
+            "maximum_length": 3,
+            "minimum_length": 1,
+            "codeCount": 948
+          },
+          {
+            "data_element_number": "1271",
+            "requirement": "C",
+            "sequence": "03",
+            "data_element_name": "Industry Code",
+            "data_element_type": "AN",
+            "definition": "Code indicating a code from a specific industry code list",
+            "maximum_length": 30,
+            "minimum_length": 1,
+            "codeCount": 0
+          }
+        ],
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1066",
+        "requirement": "O",
+        "sequence": "06",
+        "repetition_count": "1",
+        "data_element_name": "Citizenship Status Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating citizenship status",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 18
+      },
+      {
+        "data_element_number": "26",
+        "requirement": "O",
+        "sequence": "07",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "DMG07 is the country of citizenship.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Country Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the country",
+        "maximum_length": 3,
+        "minimum_length": 2,
+        "codeCount": 498
+      },
+      {
+        "data_element_number": "659",
+        "requirement": "O",
+        "sequence": "08",
+        "repetition_count": "1",
+        "data_element_name": "Basis of Verification Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating the basis of verification",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 20
+      },
+      {
+        "data_element_number": "380",
+        "requirement": "O",
+        "sequence": "09",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "DMG09 is the age in years.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Quantity",
+        "data_element_type": "R",
+        "definition": "Numeric value of quantity",
+        "maximum_length": 15,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1270",
+        "requirement": "C",
+        "sequence": "10",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "P1011",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Code List Qualifier Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying a specific industry code list",
+        "maximum_length": 3,
+        "minimum_length": 1,
+        "codeCount": 948
+      },
+      {
+        "data_element_number": "1271",
+        "requirement": "C",
+        "sequence": "11",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1105",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "DMG11 is used to specify how the information in DMG05, including repeats of C056, was collected.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Industry Code",
+        "data_element_type": "AN",
+        "definition": "Code indicating a code from a specific industry code list",
+        "maximum_length": 30,
+        "minimum_length": 1,
+        "codeCount": 0
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "111",
+      "name": "Individual Insurance Policy and Client Information"
+    },
+    {
+      "id": "130",
+      "name": "Student Educational Record (Transcript)"
+    },
+    {
+      "id": "132",
+      "name": "Human Resource Information"
+    },
+    {
+      "id": "135",
+      "name": "Student Aid Origination Record"
+    },
+    {
+      "id": "138",
+      "name": "Educational Testing and Prospect Request and Report"
+    },
+    {
+      "id": "144",
+      "name": "Student Loan Transfer and Status Verification"
+    },
+    {
+      "id": "146",
+      "name": "Request for Student Educational Record (Transcript)"
+    },
+    {
+      "id": "148",
+      "name": "Report of Injury, Illness or Incident"
+    },
+    {
+      "id": "155",
+      "name": "Business Credit Report"
+    },
+    {
+      "id": "175",
+      "name": "Court and Law Enforcement Notice"
+    },
+    {
+      "id": "186",
+      "name": "Insurance Underwriting Requirements Reporting"
+    },
+    {
+      "id": "187",
+      "name": "Premium Audit Request and Return"
+    },
+    {
+      "id": "189",
+      "name": "Application for Admission to Educational Institutions"
+    },
+    {
+      "id": "190",
+      "name": "Student Enrollment Verification"
+    },
+    {
+      "id": "191",
+      "name": "Student Loan Pre-Claims and Claims"
+    },
+    {
+      "id": "194",
+      "name": "Grant or Assistance Application"
+    },
+    {
+      "id": "200",
+      "name": "Mortgage Credit Report"
+    },
+    {
+      "id": "201",
+      "name": "Residential Loan Application"
+    },
+    {
+      "id": "202",
+      "name": "Secondary Mortgage Market Loan Delivery"
+    },
+    {
+      "id": "248",
+      "name": "Account Assignment/Inquiry and Service/Status"
+    },
+    {
+      "id": "252",
+      "name": "Insurance Producer Administration"
+    },
+    {
+      "id": "255",
+      "name": "Underwriting Information Services"
+    },
+    {
+      "id": "256",
+      "name": "Periodic Compensation"
+    },
+    {
+      "id": "265",
+      "name": "Real Estate Title Insurance Services Order"
+    },
+    {
+      "id": "267",
+      "name": "Individual Life, Annuity and Disability Application"
+    },
+    {
+      "id": "268",
+      "name": "Annuity Activity"
+    },
+    {
+      "id": "270",
+      "name": "Eligibility, Coverage or Benefit Inquiry"
+    },
+    {
+      "id": "271",
+      "name": "Eligibility, Coverage or Benefit Information"
+    },
+    {
+      "id": "273",
+      "name": "Insurance/Annuity Application Status"
+    },
+    {
+      "id": "274",
+      "name": "Healthcare Provider Information"
+    },
+    {
+      "id": "275",
+      "name": "Patient Information"
+    },
+    {
+      "id": "276",
+      "name": "Health Care Claim Status Request"
+    },
+    {
+      "id": "277",
+      "name": "Health Care Information Status Notification"
+    },
+    {
+      "id": "278",
+      "name": "Health Care Services Review Information"
+    },
+    {
+      "id": "284",
+      "name": "Commercial Vehicle Safety Reports"
+    },
+    {
+      "id": "285",
+      "name": "Commercial Vehicle Safety and Credentials Information Exchange"
+    },
+    {
+      "id": "309",
+      "name": "Customs Manifest"
+    },
+    {
+      "id": "358",
+      "name": "Customs Consist Information"
+    },
+    {
+      "id": "500",
+      "name": "Medical Event Reporting"
+    },
+    {
+      "id": "810",
+      "name": "Invoice"
+    },
+    {
+      "id": "811",
+      "name": "Consolidated Service Invoice/Statement"
+    },
+    {
+      "id": "833",
+      "name": "Mortgage Credit Report Order"
+    },
+    {
+      "id": "834",
+      "name": "Benefit Enrollment and Maintenance"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    },
+    {
+      "id": "838",
+      "name": "Trading Partner Profile"
+    },
+    {
+      "id": "872",
+      "name": "Residential Mortgage Insurance Application"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "DMG",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=DMG&title=Demographic+Information&signature=e05b4611d384a829ac37eefebad94de3ce73b06556c674a52b33d12cbf9b8220",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "elt": {
+    "data_element_number": "1032",
+    "data_element_name": "Claim Filing Indicator Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying type of claim",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "01",
+        "content": "Property Conveyance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Mortgagee obtains property through foreclosure or by deed-in-lieu after default",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "02",
+        "content": "Mortgage Assignment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Mortgagee assigns mortgage in default to mortgage insurer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "03",
+        "content": "Automatic Mortgage Assignment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Certain insured mortgages not in default assigned to mortgage insurer after 20 years",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "04",
+        "content": "Mortgage Coinsurance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Mortgagee acquires property after default and sells; loss on sale is shared by mortgage insurer and mortgagee",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "05",
+        "content": "Supplemental Claim",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Amendment to application made when additional amounts are owed or due",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "06",
+        "content": "Property Nonconveyance (Claim without Conveyance of Title)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Property is not conveyed by the mortgagee, but may be sold to a third party at the foreclosure sale",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "07",
+        "content": "Property Preforeclosure Sale",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Property sold by mortgagor to avoid foreclosure; mortgagee can file a claim for the difference between net sale proceeds and indebtedness",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "08",
+        "content": "Initial Claim",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "First claim filed by the insured for mortgage insurance benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "09",
+        "content": "Self-pay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Central Certification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Other Non-Federal Programs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Preferred Provider Organization (PPO)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Point of Service (POS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Exclusive Provider Organization (EPO)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Indemnity Insurance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Health Maintenance Organization (HMO) Medicare Risk",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Dental Maintenance Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Deed-in-Lieu Property Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Deed-in-Lieu Property Not Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Foreclosure Complete Property Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Foreclosure Complete Property Not Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Liability Insurance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Special Forbearance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Loan Modifications",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Partial Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Automobile Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Blue Cross/Blue Shield",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CH",
+        "content": "Champus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Commercial Insurance Co.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Contractual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Federal Employees Program",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "Health Maintenance Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Liability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LM",
+        "content": "Liability Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Medicare Part A",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Medicare Part B",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Medicaid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Managed Care Non-HMO",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OF",
+        "content": "Other Federal Program",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Self-administered Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TV",
+        "content": "Title V",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VA",
+        "content": "Veterans Affairs Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WB",
+        "content": "Workers' Compensation First Report of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WC",
+        "content": "Workers' Compensation Health Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WD",
+        "content": "Workers' Compensation Subsequent Report of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WE",
+        "content": "Workers' Compensation Combined First and Subsequent Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 48
+  },
+  "appearsInSegments": [
+    {
+      "id": "CLM",
+      "name": "Health Claim"
+    },
+    {
+      "id": "CLP",
+      "name": "Claim Level Data"
+    },
+    {
+      "id": "CRI",
+      "name": "Claim Report Information"
+    },
+    {
+      "id": "DFI",
+      "name": "Default Information"
+    },
+    {
+      "id": "OI",
+      "name": "Other Health Insurance Information"
+    },
+    {
+      "id": "SBR",
+      "name": "Subscriber Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1032",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1032&title=Claim+Filing+Indicator+Code&signature=ee15d45a1b342cb4db08523674ebc679c47d1227494d72ce35ad8bc00e9ac7a1",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

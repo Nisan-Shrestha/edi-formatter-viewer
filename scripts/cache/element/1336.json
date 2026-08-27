@@ -1,0 +1,459 @@
+{
+  "elt": {
+    "data_element_number": "1336",
+    "data_element_name": "Insurance Type Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying the type of insurance policy within a specific insurance program",
+    "maximum_length": 3,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "12",
+        "content": "Medicare Secondary Working Aged Beneficiary or Spouse with Employer Group Health Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Medicare Secondary End-Stage Renal Disease Beneficiary in the Mandated Coordination Period with an Employer's Group Health Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Medicare Secondary, No-fault Insurance including Auto is Primary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Medicare Secondary Worker's Compensation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Medicare Secondary Public Health Service (PHS)or Other Federal Agency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Medicare Secondary Black Lung",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Medicare Secondary Veteran's Administration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Medicare Secondary Disabled Beneficiary Under Age 65 with Large Group Health Plan (LGHP)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Medicare Secondary, Other Liability Insurance is Primary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Auto Insurance Policy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Commercial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Consolidated Omnibus Budget Reconciliation Act (COBRA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Medicare Conditionally Primary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Disability",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Provides periodic payments to replace income when an insured person is unable to work as a result of illness, injury or disease",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DB",
+        "content": "Disability Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Medicare - Point of Service (POS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Exclusive Provider Organization",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Gives subscriber a choice of providers from an approved/contracted payer list; there are fixed dollar co-payments for most covered services in return for using plan providers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FF",
+        "content": "Family or Friends",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GP",
+        "content": "Group Policy",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Two or more people who are part of complete unit who enter into an insurance contract with an insurance company",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HM",
+        "content": "Health Maintenance Organization (HMO)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HN",
+        "content": "Health Maintenance Organization (HMO) - Medicare Risk",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HS",
+        "content": "Special Low Income Medicare Beneficiary",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An individual eligible for Medicare for whom Medicaid pays only Medicare premiums",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IN",
+        "content": "Indemnity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Gives a subscriber the choice to select any provider. Payment is fixed percentage of the cost for covered care after satisfying an annual deductible",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IP",
+        "content": "Individual Policy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Long Term Care",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Coverage designed to help pay for some or all long term care costs, reducing the risk that a policy-holder would need to deplete all of his or her assets to pay for long term care",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LD",
+        "content": "Long Term Policy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Life Insurance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Litigation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Medicare Part A",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Medicare Part B",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Medicaid",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Program of health care services made available to medically indigent and other needy persons, regardless of age, under terms of a 1965 amendment to the U.S.\nSocial Security Act",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MH",
+        "content": "Medigap Part A",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Health insurance policy intended to cover the non-covered portion of expenses eligible for Medicare Part A reimbursement which must be paid by a Medicare beneficiary for health care services and/or supplies received",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MI",
+        "content": "Medigap Part B",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Health insurance policy intended to cover the non-covered portion of expenses eligible for Medicare Part B reimbursement which must be paid by a Medicare beneficiary for health care services and/or supplies received",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MP",
+        "content": "Medicare Primary",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Medicare has the primary responsibility to pay for health care services and/or supplies received by a covered beneficiary (a person entitled to Medicare benefits)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OT",
+        "content": "Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Property Insurance - Personal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Personal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Personal Payment (Cash - No Insurance)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Preferred Provider Organization (PPO)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Point of Service (POS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QM",
+        "content": "Qualified Medicare Beneficiary",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Coverage for a Medicare eligible individual for whom Medicaid pays only for Medicare premiums, co-insurance, and deductibles",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RP",
+        "content": "Property Insurance - Real",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Supplemental Policy",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An insurance policy intended to cover non-covered charges of another insurance policy",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TF",
+        "content": "Tax Equity Fiscal Responsibility Act (TEFRA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Multiple Options Health Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WC",
+        "content": "Workers Compensation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Coverage provides medical treatment, rehabilitation, lost wages and related expenses arising from a job related injury or disease",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WU",
+        "content": "Wrap Up Policy",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A Workers Compensation Policy written for a specific job site, which will include or cover more than one insured",
+            "paragraph_number": "1"
+          }
+        ]
+      }
+    ],
+    "codeCount": 47
+  },
+  "appearsInSegments": [
+    {
+      "id": "API",
+      "name": "Activity or Process Information"
+    },
+    {
+      "id": "BCI",
+      "name": "Basic Claim Information"
+    },
+    {
+      "id": "EB",
+      "name": "Eligibility or Benefit Information"
+    },
+    {
+      "id": "EQ",
+      "name": "Eligibility or Benefit Inquiry"
+    },
+    {
+      "id": "SBR",
+      "name": "Subscriber Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1336",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1336&title=Insurance+Type+Code&signature=fc3b3f7ba47e2f5caf827b5ba8794bc9133fda0f97f5e1775cde49bf72e6021f",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

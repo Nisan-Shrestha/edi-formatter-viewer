@@ -1,0 +1,1043 @@
+{
+  "elt": {
+    "data_element_number": "373",
+    "data_element_name": "Date",
+    "data_element_type": "DT",
+    "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+    "maximum_length": 8,
+    "minimum_length": 8,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACK",
+      "name": "Line Item Acknowledgment"
+    },
+    {
+      "id": "ADI",
+      "name": "Animal Disposition"
+    },
+    {
+      "id": "ADJ",
+      "name": "Adjustments to Balances or Services"
+    },
+    {
+      "id": "ADT",
+      "name": "Animal Parturition Status"
+    },
+    {
+      "id": "ANI",
+      "name": "Animal Identification"
+    },
+    {
+      "id": "AOC",
+      "name": "Animal Offspring Counts"
+    },
+    {
+      "id": "AOI",
+      "name": "Animal Offspring/Fetus Identification"
+    },
+    {
+      "id": "AST",
+      "name": "Animal Reproductive Status"
+    },
+    {
+      "id": "AT7",
+      "name": "Shipment Status Details"
+    },
+    {
+      "id": "ATA",
+      "name": "Beginning Segment for Motor Carrier Delivery Trailer Manifest"
+    },
+    {
+      "id": "ATH",
+      "name": "Resource Authorization"
+    },
+    {
+      "id": "B1",
+      "name": "Beginning Segment for Booking or Pickup/Delivery"
+    },
+    {
+      "id": "B3",
+      "name": "Beginning Segment for Carrier's Invoice"
+    },
+    {
+      "id": "B4",
+      "name": "Beginning Segment for Inquiry or Reply"
+    },
+    {
+      "id": "B10",
+      "name": "Beginning Segment for Transportation Carrier Shipment Status Message"
+    },
+    {
+      "id": "B11",
+      "name": "Beginning Segment for Shipment Status Inquiry"
+    },
+    {
+      "id": "B3B",
+      "name": "Beginning Segment for Rail Carrier's Invoice"
+    },
+    {
+      "id": "BA2",
+      "name": "Beginning Segment for Cargo Terminal Information"
+    },
+    {
+      "id": "BAA",
+      "name": "Beginning Segment for Product Transfer Account Adjustment"
+    },
+    {
+      "id": "BAK",
+      "name": "Beginning Segment for Purchase Order Acknowledgment"
+    },
+    {
+      "id": "BAT",
+      "name": "Batch"
+    },
+    {
+      "id": "BAX",
+      "name": "Beginning Segment for Advance Consist and Transportation Automatic Equipment ID"
+    },
+    {
+      "id": "BC",
+      "name": "Beginning Segment for Contract Completion Status"
+    },
+    {
+      "id": "BCA",
+      "name": "Beginning Segment for Purchase Order Change Acknowledgment"
+    },
+    {
+      "id": "BCD",
+      "name": "Beginning Credit/Debit Adjustment"
+    },
+    {
+      "id": "BCH",
+      "name": "Beginning Segment for Purchase Order Change"
+    },
+    {
+      "id": "BCM",
+      "name": "Beginning Segment for Contractor Cost Data Reporting"
+    },
+    {
+      "id": "BCO",
+      "name": "Beginning Segment for Procurement Notices"
+    },
+    {
+      "id": "BCP",
+      "name": "Beginning Segment for Contract Pricing Proposal"
+    },
+    {
+      "id": "BCQ",
+      "name": "Beginning Segment for Shipper's Car Order"
+    },
+    {
+      "id": "BCS",
+      "name": "Beginning Segment for Project Cost Reporting"
+    },
+    {
+      "id": "BCU",
+      "name": "Legal Claim Updates"
+    },
+    {
+      "id": "BEG",
+      "name": "Beginning Segment for Purchase Order"
+    },
+    {
+      "id": "BFR",
+      "name": "Beginning Segment for Planning Schedule"
+    },
+    {
+      "id": "BFS",
+      "name": "Borrower Financial Summary"
+    },
+    {
+      "id": "BGN",
+      "name": "Beginning Segment"
+    },
+    {
+      "id": "BHT",
+      "name": "Beginning of Hierarchical Transaction"
+    },
+    {
+      "id": "BIA",
+      "name": "Beginning Segment for Inventory Inquiry/Advice"
+    },
+    {
+      "id": "BIG",
+      "name": "Beginning Segment for Invoice"
+    },
+    {
+      "id": "BIX",
+      "name": "Beginning Segment for Automotive Inspection"
+    },
+    {
+      "id": "BLN",
+      "name": "Balance Information"
+    },
+    {
+      "id": "BLR",
+      "name": "Transportation Carrier Identification"
+    },
+    {
+      "id": "BLS",
+      "name": "Beginning Segment for Asset Schedule"
+    },
+    {
+      "id": "BMA",
+      "name": "Beginning Segment for Market Development Fund Allocation"
+    },
+    {
+      "id": "BMS",
+      "name": "Beginning Segment For Material Safety Data Sheet"
+    },
+    {
+      "id": "BNR",
+      "name": "Beginning Segment For Nonconformance Report"
+    },
+    {
+      "id": "BOL",
+      "name": "Beginning Segment for the Motor Carrier Bill of Lading"
+    },
+    {
+      "id": "BOS",
+      "name": "Beginning Segment for Joint Interest Billing and Operating Expense Statement"
+    },
+    {
+      "id": "BPA",
+      "name": "Beginning Segment for Price Authorization Acknowledgment/Status"
+    },
+    {
+      "id": "BPP",
+      "name": "Beginning Segment for Project Schedule Reporting"
+    },
+    {
+      "id": "BPR",
+      "name": "Beginning Segment for Payment Order/Remittance Advice"
+    },
+    {
+      "id": "BPT",
+      "name": "Beginning Segment for Product Transfer and Resale"
+    },
+    {
+      "id": "BQR",
+      "name": "Beginning Segment for Response to Request for Quotation"
+    },
+    {
+      "id": "BQT",
+      "name": "Beginning Segment for Request for Quotation"
+    },
+    {
+      "id": "BR",
+      "name": "Beginning Segment for Material Management"
+    },
+    {
+      "id": "BRA",
+      "name": "Beginning Segment for Receiving Advice or Acceptance Certificate"
+    },
+    {
+      "id": "BRC",
+      "name": "Beginning Segment for Response to Product Transfer Account Adjustment"
+    },
+    {
+      "id": "BSC",
+      "name": "Beginning Segment for Commission Sales Report and Periodic Compensation"
+    },
+    {
+      "id": "BSI",
+      "name": "Beginning Segment for Order Status Inquiry"
+    },
+    {
+      "id": "BSN",
+      "name": "Beginning Segment for Ship Notice"
+    },
+    {
+      "id": "BSR",
+      "name": "Beginning Segment for Order Status Report"
+    },
+    {
+      "id": "BSS",
+      "name": "Beginning Segment for Shipping Schedule/Production Sequence"
+    },
+    {
+      "id": "BSW",
+      "name": "Beginning Segment for Carrier's Services Settlement"
+    },
+    {
+      "id": "BTA",
+      "name": "Beginning Tax Acknowledgment"
+    },
+    {
+      "id": "BTI",
+      "name": "Beginning Tax Information"
+    },
+    {
+      "id": "BTP",
+      "name": "Beginning Segment For Trading Partner Profile"
+    },
+    {
+      "id": "BTR",
+      "name": "Beginning Segment for Test Results"
+    },
+    {
+      "id": "BTS",
+      "name": "Beginning Segment for Train Sheets"
+    },
+    {
+      "id": "BVA",
+      "name": "Beginning Vehicle Advice"
+    },
+    {
+      "id": "BVP",
+      "name": "Beginning Segment for Vehicle Shipping Order"
+    },
+    {
+      "id": "C2",
+      "name": "Bank ID"
+    },
+    {
+      "id": "CAL",
+      "name": "Calendar"
+    },
+    {
+      "id": "CD1",
+      "name": "Cargo Detail"
+    },
+    {
+      "id": "CF1",
+      "name": "Beginning Segment for Summary Freight Bill Manifest"
+    },
+    {
+      "id": "CF2",
+      "name": "Summary Freight Bill Detail"
+    },
+    {
+      "id": "CFT",
+      "name": "Cost Reporting Format Type"
+    },
+    {
+      "id": "CGS",
+      "name": "Charge"
+    },
+    {
+      "id": "CI",
+      "name": "Carrier Interchange Agreement"
+    },
+    {
+      "id": "CM",
+      "name": "Cargo Manifest"
+    },
+    {
+      "id": "CMA",
+      "name": "Cooperative Market Agreement"
+    },
+    {
+      "id": "CPR",
+      "name": "Commodity Price Reference"
+    },
+    {
+      "id": "CR6",
+      "name": "Home Health Care Certification"
+    },
+    {
+      "id": "CR8",
+      "name": "Pacemaker Certification"
+    },
+    {
+      "id": "CRS",
+      "name": "Course Record"
+    },
+    {
+      "id": "CSD",
+      "name": "Consolidated Shipment Invoice Data"
+    },
+    {
+      "id": "CSH",
+      "name": "Sales Requirements"
+    },
+    {
+      "id": "CUR",
+      "name": "Currency"
+    },
+    {
+      "id": "DAD",
+      "name": "Debit Authorization Detail"
+    },
+    {
+      "id": "DED",
+      "name": "Deductions"
+    },
+    {
+      "id": "DEP",
+      "name": "Deposit"
+    },
+    {
+      "id": "DK",
+      "name": "Docket Header"
+    },
+    {
+      "id": "DN",
+      "name": "Dealer Effectivity"
+    },
+    {
+      "id": "DR",
+      "name": "Docket Range"
+    },
+    {
+      "id": "DTM",
+      "name": "Date/Time Reference"
+    },
+    {
+      "id": "ED",
+      "name": "Equipment Description"
+    },
+    {
+      "id": "EM",
+      "name": "Equipment Characteristics"
+    },
+    {
+      "id": "ER",
+      "name": "Rail Event Reporting"
+    },
+    {
+      "id": "F01",
+      "name": "Identification of Claim (Claimant Originated)"
+    },
+    {
+      "id": "F02",
+      "name": "Identification of Shipment"
+    },
+    {
+      "id": "F10",
+      "name": "Identification of Claim (Tracer)"
+    },
+    {
+      "id": "F11",
+      "name": "Status"
+    },
+    {
+      "id": "F12",
+      "name": "Basic Claim Information - Automotive"
+    },
+    {
+      "id": "F13",
+      "name": "Payment Information"
+    },
+    {
+      "id": "F6X",
+      "name": "Identification (Automotive)"
+    },
+    {
+      "id": "FAA",
+      "name": "Financial Asset Account"
+    },
+    {
+      "id": "FIR",
+      "name": "Financial Information"
+    },
+    {
+      "id": "FRM",
+      "name": "Supporting Documentation"
+    },
+    {
+      "id": "FST",
+      "name": "Forecast Schedule"
+    },
+    {
+      "id": "G4",
+      "name": "Scale Identification"
+    },
+    {
+      "id": "G5",
+      "name": "Scale Information"
+    },
+    {
+      "id": "G01",
+      "name": "Invoice Identification"
+    },
+    {
+      "id": "G21",
+      "name": "Product Information"
+    },
+    {
+      "id": "G22",
+      "name": "Pre-Pricing Information"
+    },
+    {
+      "id": "G26",
+      "name": "Pricing Conditions"
+    },
+    {
+      "id": "G32",
+      "name": "Survey Question Response"
+    },
+    {
+      "id": "G36",
+      "name": "Price List Reference"
+    },
+    {
+      "id": "G45",
+      "name": "Line Item Detail - Promotion"
+    },
+    {
+      "id": "G47",
+      "name": "Statement Identification"
+    },
+    {
+      "id": "G48",
+      "name": "Statement/Invoice Identification"
+    },
+    {
+      "id": "G50",
+      "name": "Purchase Order Identification"
+    },
+    {
+      "id": "G62",
+      "name": "Date/Time"
+    },
+    {
+      "id": "G92",
+      "name": "Purchase Order Change Type"
+    },
+    {
+      "id": "GA",
+      "name": "Canadian Grain Information"
+    },
+    {
+      "id": "GH",
+      "name": "Group Header"
+    },
+    {
+      "id": "GR2",
+      "name": "Train Data"
+    },
+    {
+      "id": "GRI",
+      "name": "Statistical Government Information"
+    },
+    {
+      "id": "GRP",
+      "name": "Group Dosage Parameters"
+    },
+    {
+      "id": "GS",
+      "name": "Functional Group Header"
+    },
+    {
+      "id": "ID1",
+      "name": "Item Detail Dimensions"
+    },
+    {
+      "id": "INI",
+      "name": "Incorporation Information"
+    },
+    {
+      "id": "IS2",
+      "name": "Scheduled Events"
+    },
+    {
+      "id": "ISR",
+      "name": "Item Status Report"
+    },
+    {
+      "id": "IT8",
+      "name": "Conditions of Sale"
+    },
+    {
+      "id": "JIL",
+      "name": "Line Item Detail for the Operating Expense Statement"
+    },
+    {
+      "id": "JL",
+      "name": "Journal Identification"
+    },
+    {
+      "id": "L7",
+      "name": "Tariff Reference"
+    },
+    {
+      "id": "L11",
+      "name": "Business Instructions and Reference Number"
+    },
+    {
+      "id": "LCD",
+      "name": "Place/Location Description"
+    },
+    {
+      "id": "LDT",
+      "name": "Lead Time"
+    },
+    {
+      "id": "LEQ",
+      "name": "Leased Equipment Information"
+    },
+    {
+      "id": "LFH",
+      "name": "Free-form Hazardous Material Information"
+    },
+    {
+      "id": "LFI",
+      "name": "Beginning Segment for Locomotive Information"
+    },
+    {
+      "id": "LHR",
+      "name": "Hazardous Material Identifying Reference Numbers"
+    },
+    {
+      "id": "M0",
+      "name": "Letter of Credit Reference"
+    },
+    {
+      "id": "M3",
+      "name": "Release"
+    },
+    {
+      "id": "M14",
+      "name": "General Order Status Information"
+    },
+    {
+      "id": "M15",
+      "name": "Customs Events Advisory Details"
+    },
+    {
+      "id": "M7A",
+      "name": "Seal Number Replacement"
+    },
+    {
+      "id": "MCD",
+      "name": "Mortgage Closing Data"
+    },
+    {
+      "id": "MIR",
+      "name": "Mortgage Insurance Response"
+    },
+    {
+      "id": "N8",
+      "name": "Waybill Reference"
+    },
+    {
+      "id": "N9",
+      "name": "Extended Reference Information"
+    },
+    {
+      "id": "N8A",
+      "name": "Additional Reference Information"
+    },
+    {
+      "id": "OTI",
+      "name": "Original Transaction Identification"
+    },
+    {
+      "id": "P4",
+      "name": "Port Information"
+    },
+    {
+      "id": "PAI",
+      "name": "Print Advertisement Information"
+    },
+    {
+      "id": "PAM",
+      "name": "Period Amount"
+    },
+    {
+      "id": "PAS",
+      "name": "Property Appraisal Summary"
+    },
+    {
+      "id": "PD",
+      "name": "Pricing Data"
+    },
+    {
+      "id": "PI",
+      "name": "Price Authority Identification"
+    },
+    {
+      "id": "PLA",
+      "name": "Place or Location"
+    },
+    {
+      "id": "PLB",
+      "name": "Provider Level Adjustment"
+    },
+    {
+      "id": "PO3",
+      "name": "Additional Item Detail"
+    },
+    {
+      "id": "POD",
+      "name": "Proof of Delivery"
+    },
+    {
+      "id": "PPL",
+      "name": "Price Support Data"
+    },
+    {
+      "id": "PR2",
+      "name": "Price Request Parameter List 2"
+    },
+    {
+      "id": "PRF",
+      "name": "Purchase Order Reference"
+    },
+    {
+      "id": "PRJ",
+      "name": "Multifamily Housing Project"
+    },
+    {
+      "id": "PSC",
+      "name": "Product Service Contract"
+    },
+    {
+      "id": "PUN",
+      "name": "Beginning Segment for Motor Carrier Pickup Notification"
+    },
+    {
+      "id": "Q2",
+      "name": "Status Details (Ocean)"
+    },
+    {
+      "id": "Q3",
+      "name": "Arrival Details"
+    },
+    {
+      "id": "Q5",
+      "name": "Status Details"
+    },
+    {
+      "id": "R2",
+      "name": "Route Information"
+    },
+    {
+      "id": "R3",
+      "name": "Route Information - Motor"
+    },
+    {
+      "id": "R12",
+      "name": "Work Order Information"
+    },
+    {
+      "id": "RA",
+      "name": "Rate Header"
+    },
+    {
+      "id": "RDT",
+      "name": "Revision Date/Time"
+    },
+    {
+      "id": "REA",
+      "name": "Real Estate Property Information"
+    },
+    {
+      "id": "RES",
+      "name": "Real Estate Sales Price Change"
+    },
+    {
+      "id": "RIC",
+      "name": "Financial Return"
+    },
+    {
+      "id": "RS",
+      "name": "Rate Subset"
+    },
+    {
+      "id": "RU1",
+      "name": "Retirement Board Detail"
+    },
+    {
+      "id": "RU2",
+      "name": "Employing Carrier Response"
+    },
+    {
+      "id": "RU3",
+      "name": "Employing Carrier Claim Profile"
+    },
+    {
+      "id": "SA",
+      "name": "Status Action"
+    },
+    {
+      "id": "SAL",
+      "name": "Salary Information"
+    },
+    {
+      "id": "SCD",
+      "name": "Sales Commission Employee Detail"
+    },
+    {
+      "id": "SCH",
+      "name": "Line Item Schedule"
+    },
+    {
+      "id": "SG",
+      "name": "Shipment Status"
+    },
+    {
+      "id": "SHP",
+      "name": "Shipped/Received Information"
+    },
+    {
+      "id": "SID",
+      "name": "Standard Transportation Commodity Code Identification"
+    },
+    {
+      "id": "SL1",
+      "name": "Tariff Details"
+    },
+    {
+      "id": "SOM",
+      "name": "Status of Mortgage"
+    },
+    {
+      "id": "SR",
+      "name": "Requested Service Schedule"
+    },
+    {
+      "id": "SS",
+      "name": "Docket Control Status"
+    },
+    {
+      "id": "SSE",
+      "name": "Entry and Exit Information"
+    },
+    {
+      "id": "STC",
+      "name": "Status Information"
+    },
+    {
+      "id": "STP",
+      "name": "Study Parameters"
+    },
+    {
+      "id": "T1",
+      "name": "Transit Inbound Origin"
+    },
+    {
+      "id": "TCD",
+      "name": "Itemized Call Detail"
+    },
+    {
+      "id": "TFS",
+      "name": "Tax Form"
+    },
+    {
+      "id": "TI",
+      "name": "Transport Information"
+    },
+    {
+      "id": "TIS",
+      "name": "Title Insurance Services"
+    },
+    {
+      "id": "TMD",
+      "name": "Test Method"
+    },
+    {
+      "id": "TRL",
+      "name": "Equipment Usage Information"
+    },
+    {
+      "id": "TS3",
+      "name": "Transaction Statistics"
+    },
+    {
+      "id": "TSU",
+      "name": "Transaction Summary"
+    },
+    {
+      "id": "TXN",
+      "name": "Transaction Capabilities"
+    },
+    {
+      "id": "TXP",
+      "name": "Tax Payment"
+    },
+    {
+      "id": "UD",
+      "name": "Underwriting Status"
+    },
+    {
+      "id": "V3",
+      "name": "Vessel Schedule"
+    },
+    {
+      "id": "V9",
+      "name": "Event Detail"
+    },
+    {
+      "id": "VAD",
+      "name": "Vehicle Advice Detail"
+    },
+    {
+      "id": "W2",
+      "name": "Equipment Identification"
+    },
+    {
+      "id": "W3",
+      "name": "Consignee Information"
+    },
+    {
+      "id": "W06",
+      "name": "Warehouse Shipment Identification"
+    },
+    {
+      "id": "W15",
+      "name": "Warehouse Adjustment Identification"
+    },
+    {
+      "id": "W17",
+      "name": "Warehouse Receipt Identification"
+    },
+    {
+      "id": "X1",
+      "name": "Export License"
+    },
+    {
+      "id": "X2",
+      "name": "Import License"
+    },
+    {
+      "id": "X4",
+      "name": "Customs Release Information"
+    },
+    {
+      "id": "X01",
+      "name": "Automated Manifest Archive Status Details"
+    },
+    {
+      "id": "XQ",
+      "name": "Reporting Date/Action"
+    },
+    {
+      "id": "Y1",
+      "name": "Space Reservation Request"
+    },
+    {
+      "id": "Y3",
+      "name": "Space Confirmation"
+    },
+    {
+      "id": "Y4",
+      "name": "Container Release"
+    },
+    {
+      "id": "Y7",
+      "name": "Cargo Booking Priority"
+    },
+    {
+      "id": "ZA",
+      "name": "Product Activity Reporting"
+    },
+    {
+      "id": "ZR",
+      "name": "Waybill Reference Identification"
+    },
+    {
+      "id": "ZT",
+      "name": "Waybill Request Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "373",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=373&title=Date&signature=5536d3ade1e112bd5653b775eaa1b88f99d6023998c3c3ddb8dd5efeead37eaf",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

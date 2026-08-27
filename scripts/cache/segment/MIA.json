@@ -1,0 +1,580 @@
+{
+  "seg": {
+    "segment_id": "MIA",
+    "segment_name": "Medicare Inpatient Adjudication",
+    "purpose": "To provide claim-level data related to the adjudication of Medicare inpatient claims",
+    "elements": [
+      {
+        "data_element_number": "380",
+        "requirement": "M",
+        "sequence": "01",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA01 is the covered days.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Quantity",
+        "data_element_type": "R",
+        "definition": "Numeric value of quantity",
+        "maximum_length": 15,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "02",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA02 is the Prospective Payment System (PPS) Operating Outlier amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "380",
+        "requirement": "O",
+        "sequence": "03",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA03 is the lifetime psychiatric days.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Quantity",
+        "data_element_type": "R",
+        "definition": "Numeric value of quantity",
+        "maximum_length": 15,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "04",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA04 is the Diagnosis Related Group (DRG) amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "05",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA05 is the Claim Payment Remark Code. See Code Source 411.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "06",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA06 is the disproportionate share amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "07",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA07 is the Medicare Secondary Payer (MSP) pass-through amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "08",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA08 is the total Prospective Payment System (PPS) capital amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "09",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA09 is the Prospective Payment System (PPS) capital, federal specific portion, Diagnosis Related Group (DRG) amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "10",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA10 is the Prospective Payment System (PPS) capital, hospital specific portion, Diagnosis Related Group (DRG), amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "11",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA11 is the Prospective Payment System (PPS) capital, disproportionate share, hospital Diagnosis Related Group (DRG) amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "12",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA12 is the old capital amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "13",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA13 is the Prospective Payment System (PPS) capital indirect medical education claim amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "14",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA14 is hospital specific Diagnosis Related Group (DRG) Amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "380",
+        "requirement": "O",
+        "sequence": "15",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA15 is the cost report days.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Quantity",
+        "data_element_type": "R",
+        "definition": "Numeric value of quantity",
+        "maximum_length": 15,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "16",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA16 is the federal specific Diagnosis Related Group (DRG) amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "17",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA17 is the Prospective Payment System (PPS) Capital Outlier amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "18",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA18 is the indirect teaching amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "19",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA19 is the professional component amount billed but not payable.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "20",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA20 is the Claim Payment Remark Code. See Code Source 411.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "21",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA21 is the Claim Payment Remark Code. See Code Source 411.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "22",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA22 is the Claim Payment Remark Code. See Code Source 411.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "23",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA23 is the Claim Payment Remark Code. See Code Source 411.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "O",
+        "sequence": "24",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "MIA24 is the capital exception amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "835",
+      "name": "Health Care Claim Payment/Advice"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "MIA",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=MIA&title=Medicare+Inpatient+Adjudication&signature=4eeb692f469d7ac1a4bc3d6ea9194c930eb76672c567bc6990d5b79827d87b3a",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

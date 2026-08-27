@@ -1,0 +1,1100 @@
+{
+  "elt": {
+    "data_element_number": "1365",
+    "data_element_name": "Service Type Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying the classification of service",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "1",
+        "content": "Medical Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2",
+        "content": "Surgical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3",
+        "content": "Consultation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4",
+        "content": "Diagnostic X-Ray",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5",
+        "content": "Diagnostic Lab",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6",
+        "content": "Radiation Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7",
+        "content": "Anesthesia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8",
+        "content": "Surgical Assistance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9",
+        "content": "Other Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Blood Charges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Used Durable Medical Equipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Durable Medical Equipment Purchase",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Ambulatory Service Center Facility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Renal Supplies in the Home",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Alternate Method Dialysis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Chronic Renal Disease (CRD) Equipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Pre-Admission Testing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Durable Medical Equipment Rental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Pneumonia Vaccine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Second Surgical Opinion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Third Surgical Opinion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Social Work",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Diagnostic Dental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Periodontics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Restorative",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Endodontics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Maxillofacial Prosthetics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Adjunctive Dental Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Health Benefit Plan Coverage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Benefit Disclaimer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Plan Waiting Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Chiropractic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Chiropractic Office Visits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Dental Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "Dental Crowns",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "37",
+        "content": "Dental Accident",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Orthodontics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Prosthodontics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Oral Surgery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Routine (Preventive) Dental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Home Health Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Home Health Prescriptions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "44",
+        "content": "Home Health Visits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Hospice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Respite Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Hospital",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Hospital - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Hospital - Room and Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Hospital - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Hospital - Emergency Accident",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Hospital - Emergency Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Hospital - Ambulatory Surgical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Long Term Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Major Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Medically Related Transportation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Air Transportation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Cabulance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Licensed Ambulance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "General Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "In-vitro Fertilization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "MRI/CAT Scan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Donor Procedures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Acupuncture",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Newborn Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Pathology",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Smoking Cessation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Well Baby Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Maternity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Transplants",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Audiology Exam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Inhalation Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Diagnostic Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Private Duty Nursing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "Prosthetic Device",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Dialysis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Otological Exam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Chemotherapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Allergy Testing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Immunizations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Routine Physical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Family Planning",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Infertility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "84",
+        "content": "Abortion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "AIDS",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "86",
+        "content": "Emergency Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Cancer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "88",
+        "content": "Pharmacy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Free Standing Prescription Drug",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "Mail Order Prescription Drug",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "91",
+        "content": "Brand Name Prescription Drug",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "92",
+        "content": "Generic Prescription Drug",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Podiatry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Podiatry - Office Visits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "Podiatry - Nursing Home Visits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "96",
+        "content": "Professional (Physician)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "97",
+        "content": "Anesthesiologist",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "98",
+        "content": "Professional (Physician) Visit - Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "99",
+        "content": "Professional (Physician) Visit - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A0",
+        "content": "Professional (Physician) Visit - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Professional (Physician) Visit - Nursing Home",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A2",
+        "content": "Professional (Physician) Visit - Skilled Nursing Facility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A3",
+        "content": "Professional (Physician) Visit - Home",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A4",
+        "content": "Psychiatric",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A5",
+        "content": "Psychiatric - Room and Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Psychotherapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A7",
+        "content": "Psychiatric - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A8",
+        "content": "Psychiatric - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A9",
+        "content": "Rehabilitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Rehabilitation - Room and Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Rehabilitation - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Rehabilitation - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Occupational Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Physical Medicine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Speech Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Skilled Nursing Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Skilled Nursing Care - Room and Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Substance Abuse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Alcoholism",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Drug Addiction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Vision (Optometry)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Frames",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Routine Exam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Lenses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Nonmedically Necessary Physical",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "These physicals are required by other entities e.g., insurance application, pilot license, employment or school",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AR",
+        "content": "Experimental Drug Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B",
+        "content": "Non-escrow or Non-impound Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B1",
+        "content": "Burn Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B2",
+        "content": "Brand Name Prescription Drug - Formulary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B3",
+        "content": "Brand Name Prescription Drug - Non-Formulary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Independent Medical Evaluation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "Partial Hospitalization (Psychiatric)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "Day Care (Psychiatric)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Cognitive Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Massage Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Pulmonary Rehabilitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "Cardiac Rehabilitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Pediatric",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Nursery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "Skin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Orthopedic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Cardiac",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Lymphatic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Gastrointestinal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Endocrine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BQ",
+        "content": "Neurology",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BR",
+        "content": "Eye",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Invasive Procedures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BT",
+        "content": "Gynecological",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BU",
+        "content": "Obstetrical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BV",
+        "content": "Obstetrical/Gynecological",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Mail Order Prescription Drug: Brand Name",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BX",
+        "content": "Mail Order Prescription Drug: Generic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BY",
+        "content": "Physician Visit - Office: Sick",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZ",
+        "content": "Physician Visit - Office: Well",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C",
+        "content": "Escrow or Impound Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Coronary Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Private Duty Nursing - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Private Duty Nursing - Home",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Surgical Benefits - Professional (Physician)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Surgical Benefits - Facility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Mental Health Provider - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Mental Health Provider - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Mental Health Facility - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CH",
+        "content": "Mental Health Facility - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Substance Abuse Facility - Inpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CJ",
+        "content": "Substance Abuse Facility - Outpatient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Screening X-ray",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Screening laboratory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Mammogram, High Risk Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Mammogram, Low Risk Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Flu Vaccination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Eyewear and Eyewear Accessories",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Case Management",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Dermatology",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Durable Medical Equipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Diabetic Supplies",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GF",
+        "content": "Generic Prescription Drug - Formulary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GN",
+        "content": "Generic Prescription Drug - Non-Formulary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GY",
+        "content": "Allergy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Intensive Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Mental Health",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NI",
+        "content": "Neonatal Intensive Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ON",
+        "content": "Oncology",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Physical Therapy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Pulmonary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Renal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Residential Psychiatric Treatment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Transitional Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Transitional Nursery Care",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UC",
+        "content": "Urgent Care",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 190
+  },
+  "appearsInSegments": [
+    {
+      "id": "COB",
+      "name": "Coordination of Benefits"
+    },
+    {
+      "id": "EB",
+      "name": "Eligibility or Benefit Information"
+    },
+    {
+      "id": "EQ",
+      "name": "Eligibility or Benefit Inquiry"
+    },
+    {
+      "id": "MLA",
+      "name": "Mortgage Loan Audit Information"
+    },
+    {
+      "id": "SV1",
+      "name": "Professional Service"
+    },
+    {
+      "id": "UM",
+      "name": "Health Care Services Review Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1365",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1365&title=Service+Type+Code&signature=a2441987c1da2b610ac1c3e220233ecfeb72e80e8f11a5bff7ee1a8008b39440",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

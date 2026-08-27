@@ -1,0 +1,2774 @@
+{
+  "elt": {
+    "data_element_number": "26",
+    "data_element_name": "Country Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying the country",
+    "maximum_length": 3,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "ABW",
+        "content": "Aruba",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Andorra",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "United Arab Emirates (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Afghanistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AFG",
+        "content": "Afghanistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Antigua and Barbuda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AGO",
+        "content": "Angola",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Anguilla",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AIA",
+        "content": "Anguilla",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Albania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ALA",
+        "content": "Åland Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ALB",
+        "content": "Albania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Armenia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AND",
+        "content": "Andorra",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Angola",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Antarctica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Argentina",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ARE",
+        "content": "United Arab Emirates (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ARG",
+        "content": "Argentina",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ARM",
+        "content": "Armenia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "American Samoa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ASM",
+        "content": "American Samoa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Austria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ATA",
+        "content": "Antarctica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ATF",
+        "content": "French Southern Territories (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ATG",
+        "content": "Antigua and Barbuda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "Australia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AUS",
+        "content": "Australia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AUT",
+        "content": "Austria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AW",
+        "content": "Aruba",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AX",
+        "content": "Åland Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZ",
+        "content": "Azerbaijan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZE",
+        "content": "Azerbaijan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Bosnia and Herzegovina",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "Barbados",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Bangladesh",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BDI",
+        "content": "Burundi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Belgium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BEL",
+        "content": "Belgium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BEN",
+        "content": "Benin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BES",
+        "content": "Bonaire, Sint Eustatius and Saba",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Burkina Faso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BFA",
+        "content": "Burkina Faso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "Bulgaria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BGD",
+        "content": "Bangladesh",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BGR",
+        "content": "Bulgaria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Bahrain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BHR",
+        "content": "Bahrain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BHS",
+        "content": "Bahamas (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Burundi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BIH",
+        "content": "Bosnia and Herzegovina",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "Benin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Saint Barthélemy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BLM",
+        "content": "Saint Barthélemy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BLR",
+        "content": "Belarus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BLZ",
+        "content": "Belize",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Bermuda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BMU",
+        "content": "Bermuda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Brunei Darussalam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "Bolivia (Plurinational State of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BOL",
+        "content": "Bolivia (Plurinational State of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BQ",
+        "content": "Bonaire, Sint Eustatius and Saba",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BR",
+        "content": "Brazil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BRA",
+        "content": "Brazil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BRB",
+        "content": "Barbados",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BRN",
+        "content": "Brunei Darussalam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Bahamas (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BT",
+        "content": "Bhutan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BTN",
+        "content": "Bhutan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BV",
+        "content": "Bouvet Island",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BVT",
+        "content": "Bouvet Island",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Botswana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BWA",
+        "content": "Botswana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BY",
+        "content": "Belarus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZ",
+        "content": "Belize",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Canada",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CAF",
+        "content": "Central African Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CAN",
+        "content": "Canada",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Cocos (Keeling) Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CCK",
+        "content": "Cocos (Keeling) Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Congo (the Democratic Republic of the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Central African Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Congo (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CH",
+        "content": "Switzerland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CHE",
+        "content": "Switzerland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CHL",
+        "content": "Chile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CHN",
+        "content": "China",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Côte d'Ivoire",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CIV",
+        "content": "Côte d'Ivoire",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Cook Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Chile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Cameroon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CMR",
+        "content": "Cameroon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "China",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Colombia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COD",
+        "content": "Congo (the Democratic Republic of the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COG",
+        "content": "Congo (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COK",
+        "content": "Cook Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COL",
+        "content": "Colombia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COM",
+        "content": "Comoros (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CPV",
+        "content": "Cabo Verde",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Costa Rica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CRI",
+        "content": "Costa Rica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Cuba",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CUB",
+        "content": "Cuba",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CUW",
+        "content": "Curaçao",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CV",
+        "content": "Cabo Verde",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CW",
+        "content": "Curaçao",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CX",
+        "content": "Christmas Island",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CXR",
+        "content": "Christmas Island",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CY",
+        "content": "Cyprus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CYM",
+        "content": "Cayman Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CYP",
+        "content": "Cyprus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZ",
+        "content": "Czechia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZE",
+        "content": "Czechia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Germany",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DEU",
+        "content": "Germany",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJ",
+        "content": "Djibouti",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJI",
+        "content": "Djibouti",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Denmark",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Dominica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DMA",
+        "content": "Dominica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DNK",
+        "content": "Denmark",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "Dominican Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DOM",
+        "content": "Dominican Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DZ",
+        "content": "Algeria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DZA",
+        "content": "Algeria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Ecuador",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECU",
+        "content": "Ecuador",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Estonia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EG",
+        "content": "Egypt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EGY",
+        "content": "Egypt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Western Sahara*",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Eritrea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ERI",
+        "content": "Eritrea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ES",
+        "content": "Spain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ESH",
+        "content": "Western Sahara*",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ESP",
+        "content": "Spain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EST",
+        "content": "Estonia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ET",
+        "content": "Ethiopia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ETH",
+        "content": "Ethiopia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Finland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FIN",
+        "content": "Finland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJ",
+        "content": "Fiji",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJI",
+        "content": "Fiji",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FK",
+        "content": "Falkland Islands (the) [Malvinas]",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FLK",
+        "content": "Falkland Islands (the) [Malvinas]",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FM",
+        "content": "Micronesia (Federated States of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FO",
+        "content": "Faroe Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "France",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FRA",
+        "content": "France",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FRO",
+        "content": "Faroe Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FSM",
+        "content": "Micronesia (Federated States of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GA",
+        "content": "Gabon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GAB",
+        "content": "Gabon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GB",
+        "content": "United Kingdom of Great Britain and Northern Ireland (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GBR",
+        "content": "United Kingdom of Great Britain and Northern Ireland (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GD",
+        "content": "Grenada",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GE",
+        "content": "Georgia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GEO",
+        "content": "Georgia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GF",
+        "content": "French Guiana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GG",
+        "content": "Guernsey",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GGY",
+        "content": "Guernsey",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GH",
+        "content": "Ghana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GHA",
+        "content": "Ghana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GI",
+        "content": "Gibraltar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GIB",
+        "content": "Gibraltar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GIN",
+        "content": "Guinea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GL",
+        "content": "Greenland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GLP",
+        "content": "Guadeloupe",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GM",
+        "content": "Gambia (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GMB",
+        "content": "Gambia (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GN",
+        "content": "Guinea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GNB",
+        "content": "Guinea-Bissau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GNQ",
+        "content": "Equatorial Guinea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GP",
+        "content": "Guadeloupe",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GQ",
+        "content": "Equatorial Guinea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Greece",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GRC",
+        "content": "Greece",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GRD",
+        "content": "Grenada",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GRL",
+        "content": "Greenland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GS",
+        "content": "South Georgia and the South Sandwich Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GT",
+        "content": "Guatemala",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GTM",
+        "content": "Guatemala",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GU",
+        "content": "Guam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GUF",
+        "content": "French Guiana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GUM",
+        "content": "Guam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GUY",
+        "content": "Guyana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GW",
+        "content": "Guinea-Bissau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GY",
+        "content": "Guyana",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HK",
+        "content": "Hong Kong",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HKG",
+        "content": "Hong Kong",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "Heard Island and McDonald Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HMD",
+        "content": "Heard Island and McDonald Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HN",
+        "content": "Honduras",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HND",
+        "content": "Honduras",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HR",
+        "content": "Croatia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HRV",
+        "content": "Croatia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HT",
+        "content": "Haiti",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HTI",
+        "content": "Haiti",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HU",
+        "content": "Hungary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HUN",
+        "content": "Hungary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "Indonesia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IDN",
+        "content": "Indonesia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IE",
+        "content": "Ireland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IL",
+        "content": "Israel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Isle of Man",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IMN",
+        "content": "Isle of Man",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "India",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IND",
+        "content": "India",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IO",
+        "content": "British Indian Ocean Territory (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IOT",
+        "content": "British Indian Ocean Territory (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IQ",
+        "content": "Iraq",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IR",
+        "content": "Iran (Islamic Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IRL",
+        "content": "Ireland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IRN",
+        "content": "Iran (Islamic Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IRQ",
+        "content": "Iraq",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "Iceland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ISL",
+        "content": "Iceland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ISR",
+        "content": "Israel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Italy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ITA",
+        "content": "Italy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JAM",
+        "content": "Jamaica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JE",
+        "content": "Jersey",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JEY",
+        "content": "Jersey",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JM",
+        "content": "Jamaica",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JO",
+        "content": "Jordan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JOR",
+        "content": "Jordan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JP",
+        "content": "Japan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JPN",
+        "content": "Japan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KAZ",
+        "content": "Kazakhstan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Kenya",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KEN",
+        "content": "Kenya",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KG",
+        "content": "Kyrgyzstan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KGZ",
+        "content": "Kyrgyzstan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KH",
+        "content": "Cambodia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KHM",
+        "content": "Cambodia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Kiribati",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KIR",
+        "content": "Kiribati",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Comoros (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KN",
+        "content": "Saint Kitts and Nevis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KNA",
+        "content": "Saint Kitts and Nevis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KOR",
+        "content": "Korea (the Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KP",
+        "content": "Korea (the Democratic People's Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KR",
+        "content": "Korea (the Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KW",
+        "content": "Kuwait",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KWT",
+        "content": "Kuwait",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KY",
+        "content": "Cayman Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KZ",
+        "content": "Kazakhstan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Lao People's Democratic Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LAO",
+        "content": "Lao People's Democratic Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LB",
+        "content": "Lebanon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LBN",
+        "content": "Lebanon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LBR",
+        "content": "Liberia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LBY",
+        "content": "Libya",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Saint Lucia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LCA",
+        "content": "Saint Lucia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Liechtenstein",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LIE",
+        "content": "Liechtenstein",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LK",
+        "content": "Sri Lanka",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LKA",
+        "content": "Sri Lanka",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LR",
+        "content": "Liberia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Lesotho",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LSO",
+        "content": "Lesotho",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Lithuania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LTU",
+        "content": "Lithuania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LU",
+        "content": "Luxembourg",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LUX",
+        "content": "Luxembourg",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LV",
+        "content": "Latvia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LVA",
+        "content": "Latvia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LY",
+        "content": "Libya",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Morocco",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MAC",
+        "content": "Macao",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MAF",
+        "content": "Saint Martin (French part)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MAR",
+        "content": "Morocco",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Monaco",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MCO",
+        "content": "Monaco",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Moldova (the Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MDA",
+        "content": "Moldova (the Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MDG",
+        "content": "Madagascar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MDV",
+        "content": "Maldives",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Montenegro",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MEX",
+        "content": "Mexico",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Saint Martin (French part)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MG",
+        "content": "Madagascar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Marshall Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MHL",
+        "content": "Marshall Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "North Macedonia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MKD",
+        "content": "North Macedonia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Mali",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MLI",
+        "content": "Mali",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MLT",
+        "content": "Malta",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Myanmar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MMR",
+        "content": "Myanmar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Mongolia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MNE",
+        "content": "Montenegro",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MNG",
+        "content": "Mongolia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MNP",
+        "content": "Northern Mariana Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Macao",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MOZ",
+        "content": "Mozambique",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "Northern Mariana Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MQ",
+        "content": "Martinique",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MR",
+        "content": "Mauritania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MRT",
+        "content": "Mauritania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Montserrat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MSR",
+        "content": "Montserrat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MT",
+        "content": "Malta",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MTQ",
+        "content": "Martinique",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MU",
+        "content": "Mauritius",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MUS",
+        "content": "Mauritius",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MV",
+        "content": "Maldives",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MW",
+        "content": "Malawi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MWI",
+        "content": "Malawi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MX",
+        "content": "Mexico",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MY",
+        "content": "Malaysia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MYS",
+        "content": "Malaysia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MYT",
+        "content": "Mayotte",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MZ",
+        "content": "Mozambique",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "Namibia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NAM",
+        "content": "Namibia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "New Caledonia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NCL",
+        "content": "New Caledonia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NE",
+        "content": "Niger (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NER",
+        "content": "Niger (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NF",
+        "content": "Norfolk Island",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NFK",
+        "content": "Norfolk Island",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NG",
+        "content": "Nigeria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NGA",
+        "content": "Nigeria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NI",
+        "content": "Nicaragua",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NIC",
+        "content": "Nicaragua",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NIU",
+        "content": "Niue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NL",
+        "content": "Netherlands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NLD",
+        "content": "Netherlands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NO",
+        "content": "Norway",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NOR",
+        "content": "Norway",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "Nepal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NPL",
+        "content": "Nepal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NR",
+        "content": "Nauru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NRU",
+        "content": "Nauru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NU",
+        "content": "Niue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NZ",
+        "content": "New Zealand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NZL",
+        "content": "New Zealand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OM",
+        "content": "Oman",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OMN",
+        "content": "Oman",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Panama",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PAK",
+        "content": "Pakistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PAN",
+        "content": "Panama",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PCN",
+        "content": "Pitcairn",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Peru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PER",
+        "content": "Peru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "French Polynesia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Papua New Guinea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Philippines (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PHL",
+        "content": "Philippines (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Pakistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Poland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PLW",
+        "content": "Palau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Saint Pierre and Miquelon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PN",
+        "content": "Pitcairn",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PNG",
+        "content": "Papua New Guinea",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "POL",
+        "content": "Poland",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Puerto Rico",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRI",
+        "content": "Puerto Rico",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRK",
+        "content": "Korea (the Democratic People's Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRT",
+        "content": "Portugal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRY",
+        "content": "Paraguay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Palestine, State of",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PSE",
+        "content": "Palestine, State of",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Portugal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Palau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PY",
+        "content": "Paraguay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PYF",
+        "content": "French Polynesia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QA",
+        "content": "Qatar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QAT",
+        "content": "Qatar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Réunion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "REU",
+        "content": "Réunion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RO",
+        "content": "Romania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ROU",
+        "content": "Romania",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Serbia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Russian Federation (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RUS",
+        "content": "Russian Federation (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Rwanda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RWA",
+        "content": "Rwanda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Saudi Arabia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SAU",
+        "content": "Saudi Arabia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Solomon Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Seychelles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Sudan (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SDN",
+        "content": "Sudan (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Sweden",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SEN",
+        "content": "Senegal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Singapore",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SGP",
+        "content": "Singapore",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SGS",
+        "content": "South Georgia and the South Sandwich Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Saint Helena, Ascension and Tristan da Cunha",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHN",
+        "content": "Saint Helena, Ascension and Tristan da Cunha",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "Slovenia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Svalbard and Jan Mayen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJM",
+        "content": "Svalbard and Jan Mayen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SK",
+        "content": "Slovakia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Sierra Leone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLB",
+        "content": "Solomon Islands",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLE",
+        "content": "Sierra Leone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLV",
+        "content": "El Salvador",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "San Marino",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SMR",
+        "content": "San Marino",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Senegal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Somalia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SOM",
+        "content": "Somalia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SPM",
+        "content": "Saint Pierre and Miquelon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Suriname",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SRB",
+        "content": "Serbia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "South Sudan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SSD",
+        "content": "South Sudan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Sao Tome and Principe",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "STP",
+        "content": "Sao Tome and Principe",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SUR",
+        "content": "Suriname",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "El Salvador",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SVK",
+        "content": "Slovakia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SVN",
+        "content": "Slovenia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SWE",
+        "content": "Sweden",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SWZ",
+        "content": "Eswatini",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SX",
+        "content": "Sint Maarten (Dutch part)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SXM",
+        "content": "Sint Maarten (Dutch part)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SY",
+        "content": "Syrian Arab Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SYC",
+        "content": "Seychelles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SYR",
+        "content": "Syrian Arab Republic (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SZ",
+        "content": "Eswatini",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Turks and Caicos Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TCA",
+        "content": "Turks and Caicos Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TCD",
+        "content": "Chad",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Chad",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TF",
+        "content": "French Southern Territories (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Togo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TGO",
+        "content": "Togo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TH",
+        "content": "Thailand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "THA",
+        "content": "Thailand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJ",
+        "content": "Tajikistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJK",
+        "content": "Tajikistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TK",
+        "content": "Tokelau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TKL",
+        "content": "Tokelau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TKM",
+        "content": "Turkmenistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Timor-Leste",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TLS",
+        "content": "Timor-Leste",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Turkmenistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Tunisia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TO",
+        "content": "Tonga",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TON",
+        "content": "Tonga",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Türkiye",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Trinidad and Tobago",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TTO",
+        "content": "Trinidad and Tobago",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TUN",
+        "content": "Tunisia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TUR",
+        "content": "Türkiye",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TUV",
+        "content": "Tuvalu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TV",
+        "content": "Tuvalu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TW",
+        "content": "Taiwan (Province of China)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TWN",
+        "content": "Taiwan (Province of China)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TZ",
+        "content": "Tanzania, the United Republic of",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TZA",
+        "content": "Tanzania, the United Republic of",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UA",
+        "content": "Ukraine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UG",
+        "content": "Uganda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UGA",
+        "content": "Uganda",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UKR",
+        "content": "Ukraine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UM",
+        "content": "United States Minor Outlying Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UMI",
+        "content": "United States Minor Outlying Islands (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "URY",
+        "content": "Uruguay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "US",
+        "content": "United States of America (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "USA",
+        "content": "United States of America (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UY",
+        "content": "Uruguay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UZ",
+        "content": "Uzbekistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UZB",
+        "content": "Uzbekistan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VA",
+        "content": "Holy See (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VAT",
+        "content": "Holy See (the)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VC",
+        "content": "Saint Vincent and the Grenadines",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VCT",
+        "content": "Saint Vincent and the Grenadines",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VE",
+        "content": "Venezuela (Bolivarian Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VEN",
+        "content": "Venezuela (Bolivarian Republic of)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VG",
+        "content": "Virgin Islands (British)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VGB",
+        "content": "Virgin Islands (British)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VI",
+        "content": "Virgin Islands (U.S.)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VIR",
+        "content": "Virgin Islands (U.S.)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VN",
+        "content": "Viet Nam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VNM",
+        "content": "Viet Nam",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VU",
+        "content": "Vanuatu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VUT",
+        "content": "Vanuatu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WF",
+        "content": "Wallis and Futuna",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WLF",
+        "content": "Wallis and Futuna",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WS",
+        "content": "Samoa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WSM",
+        "content": "Samoa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YE",
+        "content": "Yemen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YEM",
+        "content": "Yemen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YT",
+        "content": "Mayotte",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZA",
+        "content": "South Africa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZAF",
+        "content": "South Africa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZM",
+        "content": "Zambia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZMB",
+        "content": "Zambia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZW",
+        "content": "Zimbabwe",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZWE",
+        "content": "Zimbabwe",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 498
+  },
+  "appearsInSegments": [
+    {
+      "id": "BA1",
+      "name": "Export Shipment Identifying Information"
+    },
+    {
+      "id": "BJF",
+      "name": "Beginning Segment Railroad Junctions and Interchanges Update Activity"
+    },
+    {
+      "id": "BL",
+      "name": "Billing Information"
+    },
+    {
+      "id": "BMS",
+      "name": "Beginning Segment For Material Safety Data Sheet"
+    },
+    {
+      "id": "CD3",
+      "name": "Carton (Package) Detail"
+    },
+    {
+      "id": "CM",
+      "name": "Cargo Manifest"
+    },
+    {
+      "id": "CRD",
+      "name": "Content Reporting Detail"
+    },
+    {
+      "id": "CRV",
+      "name": "Product Origin Reference"
+    },
+    {
+      "id": "D9",
+      "name": "Destination Station"
+    },
+    {
+      "id": "DMA",
+      "name": "Additional Demographic Information"
+    },
+    {
+      "id": "DMG",
+      "name": "Demographic Information"
+    },
+    {
+      "id": "DMI",
+      "name": "Data Maintenance Information"
+    },
+    {
+      "id": "DVI",
+      "name": "Dynamic Vehicle Information"
+    },
+    {
+      "id": "E4",
+      "name": "Empty Car Disposition - Pended Destination City"
+    },
+    {
+      "id": "EM",
+      "name": "Equipment Characteristics"
+    },
+    {
+      "id": "F9",
+      "name": "Origin Station"
+    },
+    {
+      "id": "FBB",
+      "name": "Foreign and Industry Business"
+    },
+    {
+      "id": "GR2",
+      "name": "Train Data"
+    },
+    {
+      "id": "GR4",
+      "name": "Loading Cluster"
+    },
+    {
+      "id": "IND",
+      "name": "Additional Individual Demographic Information"
+    },
+    {
+      "id": "INS",
+      "name": "Insured Benefit"
+    },
+    {
+      "id": "M1",
+      "name": "Insurance"
+    },
+    {
+      "id": "M10",
+      "name": "Manifest Identifying Information"
+    },
+    {
+      "id": "MS1",
+      "name": "Equipment, Shipment, or Real Property Location"
+    },
+    {
+      "id": "MSS",
+      "name": "Material Safety Data Sheet Section Information"
+    },
+    {
+      "id": "N4",
+      "name": "Geographic Location"
+    },
+    {
+      "id": "N10",
+      "name": "Quantity and Description"
+    },
+    {
+      "id": "Q2",
+      "name": "Status Details (Ocean)"
+    },
+    {
+      "id": "Q5",
+      "name": "Status Details"
+    },
+    {
+      "id": "R4",
+      "name": "Port or Terminal"
+    },
+    {
+      "id": "RDI",
+      "name": "Retail Account Demographic Information"
+    },
+    {
+      "id": "S9",
+      "name": "Stop-off Station"
+    },
+    {
+      "id": "SD1",
+      "name": "Safety Data"
+    },
+    {
+      "id": "TD5",
+      "name": "Carrier Details (Routing Sequence/Transit Time)"
+    },
+    {
+      "id": "TER",
+      "name": "Territory"
+    },
+    {
+      "id": "UD",
+      "name": "Underwriting Status"
+    },
+    {
+      "id": "V1",
+      "name": "Vessel Identification"
+    },
+    {
+      "id": "V5",
+      "name": "Vessel Identification"
+    },
+    {
+      "id": "V9",
+      "name": "Event Detail"
+    },
+    {
+      "id": "VEH",
+      "name": "Vehicle Information"
+    },
+    {
+      "id": "X1",
+      "name": "Export License"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "26",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=26&title=Country+Code&signature=16394b06c2bd99edb897c5bf41e10e6c7a1cbe15f5903429dcb210be8f4d69c4",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

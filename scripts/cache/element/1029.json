@@ -1,0 +1,351 @@
+{
+  "elt": {
+    "data_element_number": "1029",
+    "data_element_name": "Claim Status Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying the status of an entire claim as assigned by the payor, claim review organization or repricing organization",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "1",
+        "content": "Processed as Primary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2",
+        "content": "Processed as Secondary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3",
+        "content": "Processed as Tertiary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4",
+        "content": "Denied",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5",
+        "content": "Pended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6",
+        "content": "Approved as amended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7",
+        "content": "Approved as submitted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8",
+        "content": "Cancelled due to inactivity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9",
+        "content": "Pending - under investigation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Received, but not in process",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Rejected, duplicate claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Rejected, please resubmit with corrections",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Suspended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Suspended - incomplete claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Suspended - investigation with field",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Suspended - return with material",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Suspended - review pending",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Suspended Product Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Processed as Primary, Forwarded to Additional Payer(s)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Processed as Secondary, Forwarded to Additional Payer(s)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Processed as Tertiary, Forwarded to Additional Payer(s)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Reversal of Previous Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Not Our Claim, Forwarded to Additional Payer(s)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Transferred to Proper Carrier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The claim has been transferred to the proper carrier for processing; claim is not covered by this carrier",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "25",
+        "content": "Predetermination Pricing Only - No Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Documentation Claim - No Payment Associated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Reviewed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Repriced",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Audited",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Processed as Conditional",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Additional",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Appealed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Weekly Certification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Closed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Open",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Initial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Reaudited",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Reissue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Reopened and Closed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Redetermination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RO",
+        "content": "Reopened",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 41
+  },
+  "appearsInSegments": [
+    {
+      "id": "CHB",
+      "name": "Chargeback Information"
+    },
+    {
+      "id": "CLM",
+      "name": "Health Claim"
+    },
+    {
+      "id": "CLP",
+      "name": "Claim Level Data"
+    },
+    {
+      "id": "CRI",
+      "name": "Claim Report Information"
+    },
+    {
+      "id": "PCS",
+      "name": "Product Claim Status"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1029",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1029&title=Claim+Status+Code&signature=df57f217aabd952698e6fdf298a521306f8612465f9a67a876f5d52a2d9a39c9",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

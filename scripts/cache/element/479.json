@@ -1,0 +1,1450 @@
+{
+  "elt": {
+    "data_element_number": "479",
+    "data_element_name": "Functional Identifier Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying a group of application related transaction sets",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "AA",
+        "content": "Account Analysis (822)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Logistics Service Request (219)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Associated Data (102)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Individual Life, Annuity and Disability Application (267)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Premium Audit Request and Return (187)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Application for Admission to Educational Institutions (189)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Application Advice (824)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Logistics Service Response (220)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Automotive Inspection Detail (928)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Student Educational Record (Transcript) Acknowledgment (131)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Set Cancellation (998)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Item Information Request (893)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Return Merchandise Authorization and Notification (180)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Income or Asset Offset (521)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Abandoned Property Filings (103)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "U.S. Customs Manifest (309)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Warehouse Stock Transfer Shipment Advice (943)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Transportation Appointment Schedule Information (163)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Animal Toxicological Data (249)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "U.S. Customs Status Information (350)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "U.S. Customs Carrier General Order Status (352)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AW",
+        "content": "Warehouse Inventory Adjustment Advice (947)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AX",
+        "content": "U.S. Customs Events Advisory Details (353)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AY",
+        "content": "U.S. Customs Automated Manifest Archive Status (354)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZ",
+        "content": "U.S. Customs Acceptance/Rejection (355)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "U.S. Customs Permit to Transfer Request (356)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "U.S. Customs In-Bond Information (357)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "Business Credit Report (155)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "U.S. Customs Consist Information (358)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Benefit Enrollment and Maintenance (834)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Business Entity Filings (105)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Motor Carrier Bill of Lading (211)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Shipment and Billing Notice (857)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Purchase Order Change Acknowledgment/Request - Seller Initiated (865)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Unemployment Insurance Tax Claim or Charge Information (153)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Clauses and Provisions (504)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Credit/Debit Adjustment (812)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Cartage Work Assignment (222)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Corporate Financial Adjustment Information (844 and 849)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CH",
+        "content": "Car Handling Information (420)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Consolidated Service Invoice/Statement (811)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CJ",
+        "content": "Manufacturer Coupon Family Code Structure (877)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Manufacturer Coupon Redemption Detail (881)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Election Campaign and Lobbyist Reporting (113)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Component Parts Content (871)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Coupon Notification (887)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Cooperative Advertising Agreements (290)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Electronic Proposal Information (251, 805)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Commodity Movement Services Response (874)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Rail Carhire Settlements (414)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Cryptographic Service Message (815)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Application Control Totals (831)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Commodity Movement Services (873)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CV",
+        "content": "Commercial Vehicle Safety and Credentials Information Exchange (285)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CW",
+        "content": "Educational Institution Record (133)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D3",
+        "content": "Contract Completion Status (567)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for reporting the administrative closure status of physically completed contracts",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "D4",
+        "content": "Contract Abstract (561)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D5",
+        "content": "Contract Payment Management Report (568)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Debit Authorization (828)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Shipment Delivery Discrepancy Information (854)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Market Development Fund Allocation (883)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Dealer Information (128)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Equipment Order (422)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Data Status Tracking (242)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "Direct Exchange Delivery and Return Information (894, 895)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Educational Course Inventory (188)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Student Educational Record (Transcript) (130)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EI",
+        "content": "Railroad Equipment Inquiry or Advice (456)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EN",
+        "content": "Equipment Inspection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Environmental Compliance Reporting (179)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Revenue Receipts Statement (170)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ES",
+        "content": "Notice of Employment Status (540)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EV",
+        "content": "Railroad Event Report (451)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Excavation Communication (620)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Functional or Implementation Acknowledgment Transaction Sets (997, 999)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Freight Invoice (859)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Court and Law Enforcement Information (175, 176)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FG",
+        "content": "Motor Carrier Loading and Route Guide (217)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Financial Reporting (821, 827)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "File Transfer (996)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GC",
+        "content": "Damage Claim Transaction Sets (920, 924, 925, 926)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GE",
+        "content": "General Request, Response or Confirmation (814)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GF",
+        "content": "Response to a Load Tender (990)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GL",
+        "content": "Intermodal Group Loading Plan (715)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GP",
+        "content": "Grocery Products Invoice (880)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Statistical Government Information (152)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GT",
+        "content": "Grant or Assistance Application (194)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HB",
+        "content": "Eligibility, Coverage or Benefit Information (271)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Health Care Claim (837)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HI",
+        "content": "Health Care Services Review Information (278)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HN",
+        "content": "Health Care Information Status Notification (277)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HP",
+        "content": "Health Care Claim Payment/Advice (835)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HR",
+        "content": "Health Care Claim Status Request (276)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HS",
+        "content": "Eligibility, Coverage or Benefit Inquiry (270)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HU",
+        "content": "Human Resource Information (132)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HV",
+        "content": "Health Care Benefit Coordination Verification (269)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Air Freight Details and Invoice (110, 980)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IB",
+        "content": "Inventory Inquiry/Advice (846)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Rail Advance Interchange Consist (418)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "Insurance/Annuity Application Status (273)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IE",
+        "content": "Insurance Producer Administration (252)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IF",
+        "content": "Individual Insurance Policy and Client Information (111)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IG",
+        "content": "Direct Store Delivery Summary Information (882)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IH",
+        "content": "Commercial Vehicle Safety Reports (284)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IJ",
+        "content": "Report of Injury, Illness or Incident (148)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Motor Carrier Freight Details and Invoice (210, 980)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Invoice Information (810)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IO",
+        "content": "Ocean Shipment Billing Details (310, 312, 980)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IR",
+        "content": "Rail Carrier Freight Details and Invoice (410, 980)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "Estimated Time of Arrival and Car Scheduling (421)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JB",
+        "content": "Joint Interest Billing and Operating Expense Statement (819)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Commercial Vehicle Credentials (286)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Federal Communications Commission (FCC) License Application (195)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LB",
+        "content": "Lockbox (823)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Locomotive Information (436)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Property and Casualty Loss Notification (272)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LR",
+        "content": "Logistics Reassignment (536)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Asset Schedule (851)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Student Loan Transfer and Status Verification (144)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Motor Carrier Summary Freight Bill Manifest (224)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Request for Motor Carrier Rate Proposal (107)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Department of Defense Inventory Management (527)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transactions related to the interchange of information involving material in the supply, control, and distribution systems and financial management of the Department of Defense or other participating agencies",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ME",
+        "content": "Mortgage Origination (198, 200, 201, 245, 261, 262, 263, 833, 872)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Market Development Fund Settlement (884)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MG",
+        "content": "Mortgage Servicing Transaction Sets (203, 206, 259, 260, 264, 266)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Motor Carrier Rate Proposal (106)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Motor Carrier Shipment Status Inquiry (213)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MJ",
+        "content": "Secondary Mortgage Market Loan Delivery (202)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Response to a Motor Carrier Rate Proposal (108)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Medical Event Reporting (500)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Mortgage Note (205)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Maintenance Service Order (650)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "Motion Picture Booking Confirmation (159)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MQ",
+        "content": "Consolidators Freight Bill and Invoice (223)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MR",
+        "content": "Multilevel Railcar Load Details (125)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Material Safety Data Sheet (848)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MT",
+        "content": "Electronic Form Structure (868)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MV",
+        "content": "Material Obligation Validation (517)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MW",
+        "content": "Rail Waybill Response (427)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MX",
+        "content": "Material Claim (847)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MY",
+        "content": "Response to a Cartage Work Assignment (225)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MZ",
+        "content": "Motor Carrier Package Status (240)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "Nonconformance Report (842)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NL",
+        "content": "Name and Address Lists (101)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "Notice of Power of Attorney (157)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NR",
+        "content": "Secured Receipt or Acknowledgment (993)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NT",
+        "content": "Notice of Tax Adjustment or Assessment (149)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Cargo Insurance Advice of Shipment (362)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OG",
+        "content": "Order Group - Grocery (875, 876)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OR",
+        "content": "Organizational Relationships (816)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OW",
+        "content": "Warehouse Shipping Order (940)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Price Authorization Acknowledgment/Status (845)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Railroad Parameter Trace Registration (455)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Purchase Order Change Request - Buyer Initiated (860)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Product Activity Data (852)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Periodic Compensation (256)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Annuity Activity (268)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Insurance Plan Description (100)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Pricing History (503)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Patient Information (275)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PJ",
+        "content": "Project Schedule Reporting (806)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Project Cost Reporting (839) and Contractor Cost Data Reporting (196)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Railroad Problem Log Inquiry or Advice (452)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PN",
+        "content": "Product Source Information (244)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Purchase Order (850)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PQ",
+        "content": "Property Damage Report (112)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Purchase Order Acknowledgment (855)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Planning Schedule with Release Capability (830)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Product Transfer and Resale Report (867)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Motor Carrier Shipment Pickup Notification (216)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "Purchase Order Shipment Management Document (250)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Healthcare Provider Information (274)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PY",
+        "content": "Payment Cancellation Request (829)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QG",
+        "content": "Product Information (878, 879, 888, 889, 896)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QM",
+        "content": "Transportation Carrier Shipment Status Message (214)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QO",
+        "content": "Ocean Shipment Status Information (313, 315)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Payment Order/Remittance Advice (820)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Railroad Clearance (470)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Receiving Advice/Acceptance Certificate (861)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Royalty Regulatory Report (185)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Warehouse Stock Receipt Advice (944)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Request for Routing Instructions (753)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Routing Instructions (754)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Railroad Reciprocal Switch File (433)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Routing and Carrier Instruction (853)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJ",
+        "content": "Railroad Mark Register Update Activity (434)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RK",
+        "content": "Standard Transportation Commodity Code Master (435)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Rail Industrial Switch List (423)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Railroad Station Master File (431)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Requisition Transaction (511)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for ordering equipment and material. Can also be used to inquire about, amend, or terminate the original order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RO",
+        "content": "Ocean Booking Information (300, 301, 303)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Commission Sales Report (818)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Request for Quotation (840) and Procurement Notices (836)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RR",
+        "content": "Response to Request For Quotation (843)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Order Status Information (869, 870)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Report of Test Results (863)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Railroad Retirement Activity (429)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RV",
+        "content": "Railroad Junctions and Interchanges Activity (437)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Rail Revenue Waybill (426)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RX",
+        "content": "Rail Deprescription (432)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RY",
+        "content": "Request for Student Educational Record (Transcript) (146)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RZ",
+        "content": "Response to Request for Student Educational Record (Transcript) (147)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Air Shipment Information (104)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Rail Carrier Services Settlement (424)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Price/Sales Catalog (832)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Student Loan Pre-Claims and Claims (191)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Shipper's Export Declaration (601)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Ship Notice/Manifest (856)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "Shipment Information (858)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Transportation Automatic Equipment Identification (160)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Student Aid Origination Record (135, 139)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "Motor Carrier Load Tender (204)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Rail Route File Maintenance (475)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Ocean Shipment Information (304, 309, 311, 317, 319, 322, 323, 324, 325, 326, 350, 352, 353, 354, 355, 356, 357, 358, 361)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Specifications/Technical Information (841)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SQ",
+        "content": "Production Sequence (866)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Rail Carrier Shipment Information (404, 419)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Shipping Schedule (862)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Railroad Service Commitment Advice (453)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SU",
+        "content": "Account Assignment/Inquiry and Service/Status (248)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Student Enrollment Verification (190)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Warehouse Shipping Advice (945)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Electronic Filing of Tax Return Data Acknowledgment (151)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TB",
+        "content": "Trailer or Container Repair Billing (412)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Trading Partner Profile (838)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Tax or Fee Exemption Certification (283)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TF",
+        "content": "Electronic Filing of Tax Return Data (813)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Tax Information Exchange (826)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJ",
+        "content": "Tax Jurisdiction Sourcing (158)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Motor Carrier Delivery Trailer Manifest (212)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Tax Rate Notification (150)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TO",
+        "content": "Real Estate Title Services (197, 199, 265, 485, 486)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Rail Rate Transactions (460, 463, 466, 468, 485, 486, 490, 492, 494)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Train Sheet (161)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Transportation Services Tender (602)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Educational Testing and Prospect Request and Report (138)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Trailer Usage Report (227)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Text Message (864)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UA",
+        "content": "Retail Account Characteristics (885)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UB",
+        "content": "Customer Call Reporting (886)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UC",
+        "content": "Secured Interest Filing (154)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UD",
+        "content": "Deduction Research Report (891)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UI",
+        "content": "Underwriting Information Services (255)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UP",
+        "content": "Motor Carrier Pickup Manifest (215)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UW",
+        "content": "Insurance Underwriting Requirements Reporting (186)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VA",
+        "content": "Vehicle Application Advice (126)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VB",
+        "content": "Vehicle Baying Order (127)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VC",
+        "content": "Vehicle Shipping Order (120)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VD",
+        "content": "Vehicle Damage (124)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VE",
+        "content": "Vessel Content Details (109)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VH",
+        "content": "Vehicle Carrier Rate Update (129)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VI",
+        "content": "Voter Registration Information (280)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VS",
+        "content": "Vehicle Service (121)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WA",
+        "content": "Product Service Transaction Sets (140, 141, 142, 143)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WB",
+        "content": "Rail Carrier Waybill Interchange (417)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WG",
+        "content": "Vendor Performance Review (501)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WI",
+        "content": "Wage Determination (288)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WL",
+        "content": "Well Information (625)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WR",
+        "content": "Shipment Weights (440)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WT",
+        "content": "Rail Waybill Request (425)",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 260
+  },
+  "appearsInSegments": [
+    {
+      "id": "AK1",
+      "name": "Functional Group Response Header"
+    },
+    {
+      "id": "E10",
+      "name": "Transaction Set Grouping"
+    },
+    {
+      "id": "GS",
+      "name": "Functional Group Header"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "479",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=479&title=Functional+Identifier+Code&signature=aad58125cdf6819bd3edab4b7f42330fadd28d3d8f179b68b2079bfb5a8d061d",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

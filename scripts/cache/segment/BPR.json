@@ -1,0 +1,555 @@
+{
+  "seg": {
+    "segment_id": "BPR",
+    "segment_name": "Beginning Segment for Payment Order/Remittance Advice",
+    "purpose": "To indicate the beginning of a Payment Order/Remittance Advice Transaction Set and total payment amount, or to enable related transfer of funds and/or information from payer to payee to occur",
+    "relational_conditions": [
+      {
+        "elements": [
+          "06",
+          "07"
+        ],
+        "type": "P"
+      },
+      {
+        "elements": [
+          "08",
+          "09"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "12",
+          "13"
+        ],
+        "type": "P"
+      },
+      {
+        "elements": [
+          "14",
+          "15"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "18",
+          "19"
+        ],
+        "type": "P"
+      },
+      {
+        "elements": [
+          "20",
+          "21"
+        ],
+        "type": "C"
+      }
+    ],
+    "elements": [
+      {
+        "data_element_number": "305",
+        "requirement": "M",
+        "sequence": "01",
+        "repetition_count": "1",
+        "data_element_name": "Transaction Handling Code",
+        "data_element_type": "ID",
+        "definition": "Code designating the action to be taken by all parties",
+        "maximum_length": 2,
+        "minimum_length": 1,
+        "codeCount": 23
+      },
+      {
+        "data_element_number": "782",
+        "requirement": "M",
+        "sequence": "02",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BPR02 specifies the payment amount.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Monetary Amount",
+        "data_element_type": "R",
+        "definition": "Monetary amount",
+        "maximum_length": 18,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "478",
+        "requirement": "M",
+        "sequence": "03",
+        "repetition_count": "1",
+        "data_element_name": "Credit/Debit Flag Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating whether amount is a credit or debit",
+        "maximum_length": 1,
+        "minimum_length": 1,
+        "codeCount": 2
+      },
+      {
+        "data_element_number": "591",
+        "requirement": "M",
+        "sequence": "04",
+        "repetition_count": "1",
+        "data_element_name": "Payment Method Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the method for the movement of payment instructions",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 54
+      },
+      {
+        "data_element_number": "812",
+        "requirement": "O",
+        "sequence": "05",
+        "repetition_count": "1",
+        "data_element_name": "Payment Format Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the payment format to be used",
+        "maximum_length": 10,
+        "minimum_length": 1,
+        "codeCount": 18
+      },
+      {
+        "data_element_number": "506",
+        "requirement": "C",
+        "sequence": "06",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "P0607",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "When using this transaction set to initiate a payment, all or some of BPR06 through BPR16 may be required, depending on the conventions of the specific financial channel being used.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          },
+          {
+            "content": "BPR06 and BPR07 relate to the originating depository financial institution (ODFI).",
+            "paragraph_number": "2",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "(DFI) ID Number Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code identifying the type of identification number of Depository Financial Institution (DFI)",
+        "maximum_length": 2,
+        "minimum_length": 2,
+        "codeCount": 5
+      },
+      {
+        "data_element_number": "507",
+        "requirement": "C",
+        "sequence": "07",
+        "repetition_count": "1",
+        "data_element_name": "(DFI) Identification Number",
+        "data_element_type": "AN",
+        "definition": "Depository Financial Institution (DFI) identification number",
+        "maximum_length": 12,
+        "minimum_length": 3,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "569",
+        "requirement": "O",
+        "sequence": "08",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C0809",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "BPR08 is a code identifying the type of bank account or other financial asset. ",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Account Number Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code indicating the type of account",
+        "maximum_length": 3,
+        "minimum_length": 1,
+        "codeCount": 48
+      },
+      {
+        "data_element_number": "508",
+        "requirement": "C",
+        "sequence": "09",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BPR09 is the account of the company originating the payment. This account may be debited or credited depending on the type of payment order.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Account Number",
+        "data_element_type": "AN",
+        "definition": "Account number assigned",
+        "maximum_length": 35,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "509",
+        "requirement": "O",
+        "sequence": "10",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BPR10 shall be mutually established between the originating depository financial institution (ODFI) and the company originating the payment.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Originating Company Identifier",
+        "data_element_type": "AN",
+        "definition": "A unique identifier designating the company initiating the funds transfer instructions, business transaction or assigning tracking reference identification.",
+        "maximum_length": 10,
+        "minimum_length": 10,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "510",
+        "requirement": "O",
+        "sequence": "11",
+        "repetition_count": "1",
+        "data_element_name": "Originating Company Supplemental Code",
+        "data_element_type": "AN",
+        "definition": "A code defined between the originating company and the originating depository financial institution (ODFI) that uniquely identifies the company initiating the transfer instructions",
+        "maximum_length": 9,
+        "minimum_length": 9,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "506",
+        "requirement": "C",
+        "sequence": "12",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "P1213",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "BPR12 and BPR13 relate to the receiving depository financial institution (RDFI).",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "(DFI) ID Number Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code identifying the type of identification number of Depository Financial Institution (DFI)",
+        "maximum_length": 2,
+        "minimum_length": 2,
+        "codeCount": 5
+      },
+      {
+        "data_element_number": "507",
+        "requirement": "C",
+        "sequence": "13",
+        "repetition_count": "1",
+        "data_element_name": "(DFI) Identification Number",
+        "data_element_type": "AN",
+        "definition": "Depository Financial Institution (DFI) identification number",
+        "maximum_length": 12,
+        "minimum_length": 3,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "569",
+        "requirement": "O",
+        "sequence": "14",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1415",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "BPR14 is a code identifying the type of bank account or other financial asset.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Account Number Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code indicating the type of account",
+        "maximum_length": 3,
+        "minimum_length": 1,
+        "codeCount": 48
+      },
+      {
+        "data_element_number": "508",
+        "requirement": "C",
+        "sequence": "15",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BPR15 is the account number of the receiving company to be debited or credited with the payment order. ",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Account Number",
+        "data_element_type": "AN",
+        "definition": "Account number assigned",
+        "maximum_length": 35,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "O",
+        "sequence": "16",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BPR16 is the date the originating company intends for the transaction to be settled (i.e., Payment Effective Date).",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "1048",
+        "requirement": "O",
+        "sequence": "17",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BPR17 is a code identifying the business reason for this payment.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Business Function Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the business reason for this payment",
+        "maximum_length": 3,
+        "minimum_length": 1,
+        "codeCount": 9
+      },
+      {
+        "data_element_number": "506",
+        "requirement": "C",
+        "sequence": "18",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "P1819",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "BPR18, BPR19, BPR20 and BPR21, if used, identify a third bank identification number and account to be used for return items only.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "(DFI) ID Number Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code identifying the type of identification number of Depository Financial Institution (DFI)",
+        "maximum_length": 2,
+        "minimum_length": 2,
+        "codeCount": 5
+      },
+      {
+        "data_element_number": "507",
+        "requirement": "C",
+        "sequence": "19",
+        "repetition_count": "1",
+        "data_element_name": "(DFI) Identification Number",
+        "data_element_type": "AN",
+        "definition": "Depository Financial Institution (DFI) identification number",
+        "maximum_length": 12,
+        "minimum_length": 3,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "569",
+        "requirement": "O",
+        "sequence": "20",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C2021",
+            "paragraph_number": "1",
+            "note_type": "N"
+          },
+          {
+            "content": "BPR20 is a code identifying the type of bank account or other financial asset.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Account Number Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code indicating the type of account",
+        "maximum_length": 3,
+        "minimum_length": 1,
+        "codeCount": 48
+      },
+      {
+        "data_element_number": "508",
+        "requirement": "C",
+        "sequence": "21",
+        "repetition_count": "1",
+        "data_element_name": "Account Number",
+        "data_element_type": "AN",
+        "definition": "Account number assigned",
+        "maximum_length": 35,
+        "minimum_length": 1,
+        "codeCount": 0
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "103",
+      "name": "Abandoned Property Filings"
+    },
+    {
+      "id": "521",
+      "name": "Income or Asset Offset"
+    },
+    {
+      "id": "813",
+      "name": "Electronic Filing of Tax Return Data"
+    },
+    {
+      "id": "820",
+      "name": "Payment Order/Remittance Advice"
+    },
+    {
+      "id": "823",
+      "name": "Lockbox"
+    },
+    {
+      "id": "835",
+      "name": "Health Care Claim Payment/Advice"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "BPR",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=BPR&title=Beginning+Segment+for+Payment+Order%2FRemittance+Advice&signature=b72b0e6b963087e03122cd56ace97eaa0b73261fde9ca3ac3fb3b319dde4552a",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

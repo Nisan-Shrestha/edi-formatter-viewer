@@ -1,0 +1,2040 @@
+{
+  "elt": {
+    "data_element_number": "306",
+    "data_element_name": "Action Code",
+    "data_element_type": "ID",
+    "definition": "Code indicating type of action",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "0",
+        "content": "Authorize",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "00",
+        "content": "Authorize and Settle Combination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1",
+        "content": "Add",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2",
+        "content": "Change (Update)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3",
+        "content": "Delete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4",
+        "content": "Verify",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5",
+        "content": "Send",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6",
+        "content": "Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7",
+        "content": "Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8",
+        "content": "In Production Send",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9",
+        "content": "Not Capable of Taking Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Adjourn",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Approve",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Auction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Cleared",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Compose",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Correct and Resubmit Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Consider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Create",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Decide",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Declare",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Decree Recall",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Disapprove",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Dissolve",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Escalation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "On-Hold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Dropped",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Bankruptcy Filed - Review Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Moved - Follow Up",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Change Phone Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Payment Received - Follow Up",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Account Active - Pursue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Return per Client Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Pursue Legal Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Active",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Pursue Garnishment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "New Assignment - Proceed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "Repossess Merchandise",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "37",
+        "content": "Adjust Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Change Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Skiptrace Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Close Account - Deceased",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Update to Inactive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Account Paid in Full - Close Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Refused to Pay - Review Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "44",
+        "content": "Account Disputed - Review",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Do Not Contact - Fair Debt Collection Practices Act (FDCPA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Forward Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Enforce",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Extinguish",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Judgment for Defendant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Judgment for Plaintiff",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Justified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Legal Moratorium on Debts Incurred to Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Meeting Held",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Meeting Held and Opened",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Moratorium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Not Filed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Not Justified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Partial Release",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Provisional Moratorium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "Readjudicate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Resolve",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Resulted in a Suit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Resulted in No Liquidation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Set Aside",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Settled out of Court",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Stayed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Subordination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Surrender",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Term Expired",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Unsatisfied",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Void",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Suspended, 24 Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "Dispute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Assign",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Agent Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Agent Hierarchy Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Reactivate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Reconcile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Renew",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Follow Up",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Future",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "84",
+        "content": "Letter of Authority Sent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "New Premium Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "86",
+        "content": "Pended for Follow Up",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Countersue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "88",
+        "content": "Contact via Telephone Call",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Contact via Fax",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "Mark",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "91",
+        "content": "In Progress",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "92",
+        "content": "Reconfirm",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Send Record at End of the Fall Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Send Record at End of the Winter Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "Send Record at End of the Spring Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "96",
+        "content": "Send Record at End of the Summer Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "97",
+        "content": "Send Record at End of the Intersession Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A",
+        "content": "Add A Bill of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Certified in total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A2",
+        "content": "Certified - partial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A3",
+        "content": "Not Certified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A4",
+        "content": "Pended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A5",
+        "content": "Upheld",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Modified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Award",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Abandon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Acknowledge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Decrease in Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Activate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Affirm",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Added Commodity Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Added Equipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Increase in Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Added Points Served",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Allow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Appeal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Acquitted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Advanced Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Discovered",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Appoint",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Cancellation Not Effected",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Failure to respond to an inquiry did not result in automatic cancellation action",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AW",
+        "content": "Mass Cancellation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Universal cancellation of all requisitions initiated by an organization or in support of a special project in response to base closure, unit deactivation, or termination of a special project",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AX",
+        "content": "Partial Cancellation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Cancellation of a portion of the quantity identified in a procurement action",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "B",
+        "content": "Cancel Balance of Order/Item that Exceeds Value Specified in Data Element 610",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Board",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Producer Reporting Structure Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Background Investigation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "License Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Book of Business Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Bifurcate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A multi-party case is split into more than one case",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BJ",
+        "content": "Print Loan Application Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Guarantee Application Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Guarantee Before Sending Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Return Loan Application with Certification Data",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Guarantee After Receiving Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "Use Both Date and Meter Criteria",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C",
+        "content": "Cancelled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Community Service Required",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Convicted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Change Name",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Cut",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Concur",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Completed Docket (Proposer Only and on Current Docket)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Confirm",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Conditionally Grant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Closed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Commence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Consolidated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Correct",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Counter Proposal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Process Immediate, Critical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Transfer of Claim for Security",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Contact Payer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Continue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CV",
+        "content": "Convert",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CX",
+        "content": "Claim Transferred",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Delete a Bill of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D1",
+        "content": "Deported",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D2",
+        "content": "Dismissed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Division Adjustment Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DB",
+        "content": "Shorten Expiration Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Delivered to Another Carrier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Delete and Docket (Proposer Only on Unconcurred Docket)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Deny",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Defer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Decrease",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DH",
+        "content": "Extended Expiration Date",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Holder of a contract/agreement is to extend the period in which the contract/agreement is to be fulfilled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DI",
+        "content": "Dismissed with Prejudice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJ",
+        "content": "Dismissed without Prejudice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Dispose",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Divert",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Delivered to Public Warehouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Direct",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Discarded",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Discontinue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "Discharged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Eliminate/Expire",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "Establish Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Establish Additional Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Establish Electronic Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Suppress Correspondence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Suppress Forms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EN",
+        "content": "Enter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Entire Patient Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Extension Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EV",
+        "content": "Evaluate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Extend",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EZ",
+        "content": "Exception Occurred",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F",
+        "content": "Final",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Fined",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Fail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Factor Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "File",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FO",
+        "content": "Forfeit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Patient Follow-Up Required",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Cancel Entire Order/Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Grant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H",
+        "content": "Master-In-Bond (MIB) Arrival",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "Process Manually",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HR",
+        "content": "Hold Until Released",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Reissue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I1",
+        "content": "Found Not Guilty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Deactivate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Increase",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Interim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "Issue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Initiate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J",
+        "content": "Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JA",
+        "content": "Jailed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JO",
+        "content": "Join",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JU",
+        "content": "Judgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "In Production Send and Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KA",
+        "content": "Registration Confirmed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The application requesting registration was favorably acted upon and registration is confirmed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L",
+        "content": "In Development/Send",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Left at Consignee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LQ",
+        "content": "Liquidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M",
+        "content": "In Development/Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Merge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Mooting",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "To make the object of the action irrelevant",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N",
+        "content": "In Development/Send and Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "No Action Required",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "Process Routinely, Not Critical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "No Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "Not Present",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NS",
+        "content": "Do Not Send",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O",
+        "content": "In Test/Send",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OD",
+        "content": "Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OP",
+        "content": "Open",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OR",
+        "content": "Use Date or Meter Criteria (whichever occurs first)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OT",
+        "content": "Other Unlisted Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P",
+        "content": "In Test/Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P1",
+        "content": "Sentenced to Probation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Tariff Publisher Add",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Partial Transfer of Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Previously Converted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Tariff Publisher Delete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Preliminary Final",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Provide Additional Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PJ",
+        "content": "Progress Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Proposed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Partial Patient Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Present",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Proposal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Proposal Trace",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Publish Changes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "Provisional Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q",
+        "content": "In Test/Send and Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R",
+        "content": "In Production Receive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R1",
+        "content": "Reopened",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R2",
+        "content": "Send Record Now",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Please send requested record as soon as possible",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R3",
+        "content": "Send Record at End of the Term",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Please hold the record and send it at the end of the term after final grades are posted to the record",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R4",
+        "content": "Send Record After Degree is Posted",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Please hold the record and send it as soon as the degree has been awarded and posted to the record",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R5",
+        "content": "Send Vocational Record Only",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Please send only the vocational portion of the student's educational record",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R6",
+        "content": "Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R7",
+        "content": "Assumption",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R8",
+        "content": "Terminate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R9",
+        "content": "Reinstate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Remove",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Resecure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Returned to Carrier Facility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Rate and Division Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Released",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Returned to Shipper's Facility (Other Than Original Shipping Location)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Refer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Recall",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Restricted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJ",
+        "content": "Rate Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RK",
+        "content": "Rate Adjustment with a Sequence Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Reschedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Remand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Reject Proposal with Counter Proposal to Follow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RO",
+        "content": "Returned to Original Shipping Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Request To Publish",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Tariff Publisher Reissue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RR",
+        "content": "Reverse and Remand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Report Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Restrain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Return",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RV",
+        "content": "Revoke",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Rescind",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RX",
+        "content": "Replace",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RZ",
+        "content": "Reject - Header Level Errors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S",
+        "content": "Re-record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S1",
+        "content": "Secure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S2",
+        "content": "Suspended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Satisfy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Subrogate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "To substitute one person in place of another with reference to a lawful claim, demand or right",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SC",
+        "content": "Screen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Seal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Settle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Schedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Serve",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Sustain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SU",
+        "content": "Suspend",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Sever",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SZ",
+        "content": "Seize",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T",
+        "content": "Status Query",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Temporarily Deny",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Oppose",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Temporarily Grant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Annul",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Temporarily Grant, in Part",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Part of the relief requested is approved, temporarily",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TR",
+        "content": "Trim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Disallow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Take Under Advisement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Reject",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Inability to accept for processing due to the lack of required information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "V",
+        "content": "Respond",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A reply or answer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VA",
+        "content": "Vacate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W",
+        "content": "Reverse",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The return to a previous condition or value",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "W1",
+        "content": "Reconcile Historical Records",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WD",
+        "content": "Withdrawn",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WI",
+        "content": "Winterize",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WQ",
+        "content": "Accept",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WV",
+        "content": "Waive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X",
+        "content": "Recommend",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y",
+        "content": "Not Recommend",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 320
+  },
+  "appearsInSegments": [
+    {
+      "id": "API",
+      "name": "Activity or Process Information"
+    },
+    {
+      "id": "ASI",
+      "name": "Action or Status Indicator"
+    },
+    {
+      "id": "BA1",
+      "name": "Export Shipment Identifying Information"
+    },
+    {
+      "id": "BC",
+      "name": "Beginning Segment for Contract Completion Status"
+    },
+    {
+      "id": "BCD",
+      "name": "Beginning Credit/Debit Adjustment"
+    },
+    {
+      "id": "BCO",
+      "name": "Beginning Segment for Procurement Notices"
+    },
+    {
+      "id": "BCU",
+      "name": "Legal Claim Updates"
+    },
+    {
+      "id": "BFR",
+      "name": "Beginning Segment for Planning Schedule"
+    },
+    {
+      "id": "BGN",
+      "name": "Beginning Segment"
+    },
+    {
+      "id": "BIA",
+      "name": "Beginning Segment for Inventory Inquiry/Advice"
+    },
+    {
+      "id": "BIG",
+      "name": "Beginning Segment for Invoice"
+    },
+    {
+      "id": "BOR",
+      "name": "Beginning of Report"
+    },
+    {
+      "id": "BPT",
+      "name": "Beginning Segment for Product Transfer and Resale"
+    },
+    {
+      "id": "BR",
+      "name": "Beginning Segment for Material Management"
+    },
+    {
+      "id": "BRA",
+      "name": "Beginning Segment for Receiving Advice or Acceptance Certificate"
+    },
+    {
+      "id": "BSI",
+      "name": "Beginning Segment for Order Status Inquiry"
+    },
+    {
+      "id": "BSR",
+      "name": "Beginning Segment for Order Status Report"
+    },
+    {
+      "id": "CED",
+      "name": "Administration of Justice Event Description"
+    },
+    {
+      "id": "CRO",
+      "name": "Credit Report Order Details"
+    },
+    {
+      "id": "CRT",
+      "name": "Contractor Report Type"
+    },
+    {
+      "id": "CSH",
+      "name": "Sales Requirements"
+    },
+    {
+      "id": "DAD",
+      "name": "Debit Authorization Detail"
+    },
+    {
+      "id": "DL",
+      "name": "Auto Claim Detail - Labor"
+    },
+    {
+      "id": "DP",
+      "name": "Auto Claim Detail - Parts"
+    },
+    {
+      "id": "ER",
+      "name": "Rail Event Reporting"
+    },
+    {
+      "id": "ERP",
+      "name": "Educational Record Purpose"
+    },
+    {
+      "id": "EXI",
+      "name": "Excavation Ticket Information"
+    },
+    {
+      "id": "G93",
+      "name": "Price Bracket Identification"
+    },
+    {
+      "id": "HCR",
+      "name": "Health Care Services Review"
+    },
+    {
+      "id": "IDC",
+      "name": "Identification Card"
+    },
+    {
+      "id": "IT8",
+      "name": "Conditions of Sale"
+    },
+    {
+      "id": "ITC",
+      "name": "Information Type and Comment Results"
+    },
+    {
+      "id": "L13",
+      "name": "Commodity Details"
+    },
+    {
+      "id": "LCD",
+      "name": "Place/Location Description"
+    },
+    {
+      "id": "M13",
+      "name": "Manifest Amendment Details"
+    },
+    {
+      "id": "MBL",
+      "name": "Bill of Lading"
+    },
+    {
+      "id": "MLS",
+      "name": "Milestone"
+    },
+    {
+      "id": "OTI",
+      "name": "Original Transaction Identification"
+    },
+    {
+      "id": "PBI",
+      "name": "Problem Identification"
+    },
+    {
+      "id": "PLA",
+      "name": "Place or Location"
+    },
+    {
+      "id": "PSC",
+      "name": "Product Service Contract"
+    },
+    {
+      "id": "Q8",
+      "name": "Detail Delivery Exception Information"
+    },
+    {
+      "id": "R9",
+      "name": "Route Code Identification"
+    },
+    {
+      "id": "REC",
+      "name": "Real Estate Condition"
+    },
+    {
+      "id": "RSC",
+      "name": "Resource"
+    },
+    {
+      "id": "SA",
+      "name": "Status Action"
+    },
+    {
+      "id": "SPY",
+      "name": "Scope of Power of Attorney"
+    },
+    {
+      "id": "STC",
+      "name": "Status Information"
+    },
+    {
+      "id": "TDT",
+      "name": "Tax Delinquency Status"
+    },
+    {
+      "id": "TID",
+      "name": "Task Identification"
+    },
+    {
+      "id": "TRS",
+      "name": "Tax Rate"
+    },
+    {
+      "id": "TXN",
+      "name": "Transaction Capabilities"
+    },
+    {
+      "id": "VEH",
+      "name": "Vehicle Information"
+    },
+    {
+      "id": "W05",
+      "name": "Shipping Order Identification"
+    },
+    {
+      "id": "W06",
+      "name": "Warehouse Shipment Identification"
+    },
+    {
+      "id": "W15",
+      "name": "Warehouse Adjustment Identification"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "306",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=306&title=Action+Code&signature=56d98ff4fb039aa45dda7aa89cb87c931c4b465d63ae323da394cab8b3ec91b5",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

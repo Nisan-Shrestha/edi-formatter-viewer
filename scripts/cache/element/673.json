@@ -1,0 +1,6729 @@
+{
+  "elt": {
+    "data_element_number": "673",
+    "data_element_name": "Quantity Qualifier",
+    "data_element_type": "ID",
+    "definition": "Code specifying the type of quantity",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "00",
+        "content": "Hospital/Homebound Individuals",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A Type of Disability Defined by the Federal Individuals with Disabilities Education Act (IDEA)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "0A",
+        "content": "Number of Hours Per Day",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0B",
+        "content": "Number of Hours Per Week",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0C",
+        "content": "Number of Months Per Year",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0D",
+        "content": "Number of Periods Per Week",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0F",
+        "content": "Number of Hours Per Year",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0G",
+        "content": "Pre-Kindergarten Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0H",
+        "content": "First Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0I",
+        "content": "Second Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0J",
+        "content": "Third Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0K",
+        "content": "Fourth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0L",
+        "content": "Fifth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0M",
+        "content": "Sixth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0N",
+        "content": "Seventh Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0O",
+        "content": "Eighth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0P",
+        "content": "Ninth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0Q",
+        "content": "Carnegie Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "One year's study time (at least 120 hours) of any one subject in secondary school as defined by the Carnegie Foundation for the Advancement of Teaching to help clarify college entrance requirements; a standard of measurement that represents one credit for the completion of a one-year course; 16 to 30 Carnegie units completed in a four-year period is the typical requirement for a standard high school diploma in the U.S.",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "0R",
+        "content": "Number of Disability Types",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0S",
+        "content": "Number of Males",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0T",
+        "content": "Number of Females",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0U",
+        "content": "Individuals with Multiple Disabilities",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0V",
+        "content": "Individuals with Serious Emotional Disturbance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0W",
+        "content": "Individuals with Speech or Language Impairment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0X",
+        "content": "Individuals with Traumatic Brain Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0Y",
+        "content": "Blind Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "0Z",
+        "content": "Deaf Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "01",
+        "content": "Discrete Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1A",
+        "content": "Original Duration (in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The initial planned amount of time needed to complete a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1B",
+        "content": "Current Duration (in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The current amount of time needed to complete a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1C",
+        "content": "Remaining Duration (in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The remaining amount of time needed to complete a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1D",
+        "content": "Total Float (in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of time a task or activity can be delayed or expanded before it impacts the project end date",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1E",
+        "content": "Free Float (in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of time a task or activity can be delayed or expanded without impacting on a subsequent task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1F",
+        "content": "Lag (as in Lag Time - in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of time delay",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1G",
+        "content": "Lead Time (in calendar units)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of initial lead time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1H",
+        "content": "Started",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount started",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1I",
+        "content": "Completed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount finished",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1J",
+        "content": "Due",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount due to the customer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1K",
+        "content": "Time Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of time units such as 8 (hours)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1L",
+        "content": "Shifts",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of shifts for a calendar such as 3 per day",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1M",
+        "content": "Time units per shift",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of time units per shift - such as 8 (hours)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1N",
+        "content": "Scrap allowed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Amount of scrap allowed during production",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1O",
+        "content": "Calendar Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of calendar units such as 1 per day or 1 per week",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1P",
+        "content": "Resource (Quantity) available",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Resource amount such as labor hours or material dollars available for a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1Q",
+        "content": "Total Resource (Quantity)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total amount of the resources available for the total duration of the task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1R",
+        "content": "Level Resource (Quantity)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of resources available for each time unit for the duration of the task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1S",
+        "content": "Late",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount that is late",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1T",
+        "content": "Number of Delinquent Installments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1U",
+        "content": "Number of Loans",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1V",
+        "content": "Total Number of Mortgagees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1W",
+        "content": "Total Number of Loan Detail Records",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1X",
+        "content": "Prescription Effective Period",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Length of time that the prescription is effective.",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1Y",
+        "content": "Rate Per Day (RPD)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1Z",
+        "content": "End Of Month Inventory Prior To Ship",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Cumulative Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2A",
+        "content": "Commitment Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2B",
+        "content": "Number of Borrowers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2C",
+        "content": "Number of Adjustment Periods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2D",
+        "content": "Age Nearest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2E",
+        "content": "Total Other Properties Owned and Financed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2F",
+        "content": "Age Next",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2G",
+        "content": "Reconsideration Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2H",
+        "content": "Flat Extra Premium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2I",
+        "content": "CO2 Injection Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2J",
+        "content": "Accounts Placed for Collection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2K",
+        "content": "Changes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2L",
+        "content": "Companies in Same Activity for a Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2M",
+        "content": "Comparison Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2N",
+        "content": "Departments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2O",
+        "content": "Employees Shared",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2P",
+        "content": "Estimated Accounts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2Q",
+        "content": "Installed Capacity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2R",
+        "content": "Levels Occupied",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2S",
+        "content": "Registered Brands Distributed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2T",
+        "content": "Electronic Signatures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2U",
+        "content": "Bytes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2V",
+        "content": "Employed at this Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2W",
+        "content": "Segments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2X",
+        "content": "Registered Brands Manufactured",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2Y",
+        "content": "Functional Groups",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2Z",
+        "content": "Transaction Sets",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Discreet Quantity - Rejected Material",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3A",
+        "content": "Total Credits Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3B",
+        "content": "Total Credits Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3C",
+        "content": "Total Debits Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3D",
+        "content": "Total Debits Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3E",
+        "content": "Total Payments Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3F",
+        "content": "Total Pre-advices Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3G",
+        "content": "Total Pre-advices Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3H",
+        "content": "Total Prenotes Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3I",
+        "content": "Total Prenotes Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3J",
+        "content": "Total Post-advices Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3K",
+        "content": "Total Post-advices Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3L",
+        "content": "Total Unidentified Transactions Rejected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3M",
+        "content": "Total Credits Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3N",
+        "content": "Total Debits Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3O",
+        "content": "Individuals with Noncategorical Preschool Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3P",
+        "content": "Total Pre-advices Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3Q",
+        "content": "Total Prenotes Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3R",
+        "content": "Total Post-advices Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3S",
+        "content": "Total Debits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3T",
+        "content": "Total Credits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3V",
+        "content": "Minimum Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3W",
+        "content": "Maximum Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3X",
+        "content": "Speed Capacity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3Y",
+        "content": "Subcontractors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3Z",
+        "content": "Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "Discrete Quantity - Rejected Material: Disposition Replacement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4A",
+        "content": "Accounts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4B",
+        "content": "Agents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4C",
+        "content": "Authorized Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4D",
+        "content": "Clerks",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4E",
+        "content": "Design Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4F",
+        "content": "Foreign Related Entities",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4G",
+        "content": "Group Employees",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Individuals employed by the group of companies to which the business belongs",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4H",
+        "content": "Issued Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4I",
+        "content": "Laborers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4J",
+        "content": "Other Employee Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4K",
+        "content": "Part Time Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4L",
+        "content": "Related Entities",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4M",
+        "content": "Relatives Employed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4N",
+        "content": "Salespersons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4O",
+        "content": "Space Occupied",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4P",
+        "content": "Special Partners",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4Q",
+        "content": "Suppliers' Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4R",
+        "content": "Technicians",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4S",
+        "content": "Trainees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4T",
+        "content": "Warehouse Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4U",
+        "content": "Shareholders",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4V",
+        "content": "Available Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4W",
+        "content": "Total Unduplicated Headcount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4X",
+        "content": "Meals Per Week",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4Y",
+        "content": "Programs Offered",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4Z",
+        "content": "Typical Credit Hours Taken per Graduate Student (Full Time)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Discrete Quantity - Rejected Material: Disposition Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5A",
+        "content": "Aggregate Benefit Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5B",
+        "content": "Anticipated Length of Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5C",
+        "content": "Approval/Offer Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5D",
+        "content": "Benefit Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5E",
+        "content": "Benefit Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5F",
+        "content": "Brothers Deceased",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5G",
+        "content": "Brothers Living",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5H",
+        "content": "Children",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5I",
+        "content": "Citations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5J",
+        "content": "Claim Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5K",
+        "content": "Coverage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5L",
+        "content": "Elimination Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5M",
+        "content": "Elimination Period - Accident",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5N",
+        "content": "Elimination Period - Sickness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5O",
+        "content": "Employees - Nonowner",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5P",
+        "content": "Employees - Owner",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5Q",
+        "content": "Employees - Part Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5R",
+        "content": "Employees - Same Duties",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5S",
+        "content": "Employees - Same Occupation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5T",
+        "content": "Expense",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5U",
+        "content": "Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5V",
+        "content": "General Elimination Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5W",
+        "content": "Guarantee Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5X",
+        "content": "Height",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5Y",
+        "content": "Hours Flown - Aircraft Type/Life",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5Z",
+        "content": "Hours Flown - Aircraft Type/Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Discrete Quantity - Rejected Material: Disposition Pending",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6A",
+        "content": "Hours Flown - Aircraft/Type Flying",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6B",
+        "content": "Hours Flown - Lifetime",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6C",
+        "content": "Hours Flown - Type Flying",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6D",
+        "content": "Impairment Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6E",
+        "content": "Impairment Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6F",
+        "content": "Installment Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6G",
+        "content": "Installments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6H",
+        "content": "Intended Change Time Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6I",
+        "content": "Interim Term Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6J",
+        "content": "Involvement Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6K",
+        "content": "Loan Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6L",
+        "content": "Maximum Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6M",
+        "content": "Maximum Benefit Period - Accident",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6N",
+        "content": "Maximum Benefit Period - Sickness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6O",
+        "content": "Maximum Benefit Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6P",
+        "content": "Medication Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6Q",
+        "content": "Minimum Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6R",
+        "content": "Own Occupation Qualification Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6S",
+        "content": "Owner's Equity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6T",
+        "content": "Ownership Change Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6U",
+        "content": "Ownership Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6V",
+        "content": "Ownership Percentage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6W",
+        "content": "Payment Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6X",
+        "content": "Payments Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6Y",
+        "content": "Arrests",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6Z",
+        "content": "Placement Period Expiration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Cumulative Quantity - Rejected Material",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7A",
+        "content": "Previous Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7B",
+        "content": "Qualification Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7C",
+        "content": "Range Average",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7D",
+        "content": "Range Maximum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7E",
+        "content": "Range Minimum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7F",
+        "content": "Relationship Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7G",
+        "content": "Replaced Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7H",
+        "content": "Residence Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7I",
+        "content": "Sisters Deceased",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7J",
+        "content": "Sisters Living",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7K",
+        "content": "Time Frame",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7L",
+        "content": "Time in Country",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7M",
+        "content": "Time Since Hospitalization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7N",
+        "content": "Time Since Last Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7O",
+        "content": "Time Since Last Civilian Flight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7P",
+        "content": "Time Since Last Insurance Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7Q",
+        "content": "Time Since Last Military Flight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7R",
+        "content": "Time Since Medical Consult",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7S",
+        "content": "Time Since Medication End",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7T",
+        "content": "Time Since Medication Start",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7U",
+        "content": "Time Since Onset",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7V",
+        "content": "Time Since Surgery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7W",
+        "content": "Time Since Trip",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7X",
+        "content": "Travel Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7Y",
+        "content": "Travel Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7Z",
+        "content": "Trip Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Cumulative Quantity - Rejected Material: Disposition Replacement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8A",
+        "content": "Visitation Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8B",
+        "content": "Weight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8C",
+        "content": "Weight Change Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8D",
+        "content": "Work Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8E",
+        "content": "Existence Limit Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8F",
+        "content": "Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8G",
+        "content": "Directors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8H",
+        "content": "Minimum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8I",
+        "content": "Voting Shares Held",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8J",
+        "content": "Outstanding Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8K",
+        "content": "Shares Held as Treasury Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8L",
+        "content": "Shares Subscribed but Not Issued",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8M",
+        "content": "Total Shares of Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8N",
+        "content": "Shares Owned by In-State Residents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8O",
+        "content": "Shares Owned by Out-of-State Residents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8P",
+        "content": "Partners",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8Q",
+        "content": "Land Holding",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8R",
+        "content": "Non-Domestic Stockholders",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8S",
+        "content": "Shares Subscribed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8T",
+        "content": "Maximum Number Free Miles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8U",
+        "content": "Typical Credit Hours Taken per Undergraduate Student (Full Time)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8V",
+        "content": "Typical Credit Hours Taken per First-Professional Student (Full Time)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8W",
+        "content": "Full-time Equivalents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8X",
+        "content": "Total Credit Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8Y",
+        "content": "Total Non-Credit Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8Z",
+        "content": "Total Contact Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Cumulative Quantity - Rejected Material: Disposition Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9A",
+        "content": "Time Expended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9C",
+        "content": "Primary Meter Reading Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9D",
+        "content": "Engineered Standard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9E",
+        "content": "Active Maintenance Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9F",
+        "content": "Actual Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9H",
+        "content": "Estimated Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9J",
+        "content": "Gross Estimate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9K",
+        "content": "Finish Offset",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9L",
+        "content": "Start Offset",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9M",
+        "content": "Picture Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9N",
+        "content": "Component Meter Reading Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9P",
+        "content": "Total Clock Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9R",
+        "content": "Enrollees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9S",
+        "content": "Total Days Submitted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9V",
+        "content": "Total Days Approved",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Cumulative Quantity - Rejected Material: Disposition Pending",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Split Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Ship Notice Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Collateral Requirements",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Quantity in Float",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Quantity in Hold Out",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Line Thread Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Quantity on Hand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Previous Week Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Unverified Receipts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Unusable Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Cumulative Quantity Shipped Short - Disposition Pending",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Cumulative Quantity Shipped Short - Disposition Challenged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Cumulative Quantity Shipped Long - Disposition Pending",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Cumulative Quantity Shipped Long - Disposition Challenged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "OEM Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Total Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Committed Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Quantity Available for Return",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Projected Available Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Quote Quantity on Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Additional Demand Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Quantity Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Quantity Available for Sale (stock quantity)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Noncommitted Inventory on Shelf",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Inventory on Shelf + Work in Progress",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "Distributor Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "37",
+        "content": "Work In Process",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Original Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Shipped Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Remaining Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Number of Batches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Number of Checks",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Talk Paths",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The total number of talk paths associated with the ordered port(s)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "44",
+        "content": "Number of Patient Admissions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Cumulative quantity on order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Total transactions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Primary Net Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Secondary Net Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Number of Signed Bills of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Number of Copies of Bill of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Number of Unsigned Bills of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Number of Originals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Original payment item count.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Bank reject item count.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Net to pay item count.",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Minimum Contract Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Minimum Order Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Payment Cancellation Item Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Individuals with Developmental Delay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Total Authorized Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "Remaining Authorized Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Number of Days Covered by Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "On Order Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Past Due Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Previous Month's Usage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Minimum Fabrication Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Minimum Ship Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Maximum Number of Shipments Allowed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Incremental Order Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Maximum Order Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Educable Mentally Retarded Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Minimum Stock Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Maximum Stock Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Damaged Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "Receipts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Returns",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Stock Transfers In",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Stock Transfers Out",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Billing Unit(s) Per Pricing Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Pricing Unit(s) Per Billing Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Prepaid Quantity Shipped",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Prepaid Quantity Not Shipped",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Submitted Quantity Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "84",
+        "content": "Submitted Quantity Returned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "Lot Size",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "86",
+        "content": "Nonconformance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Quantity Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "88",
+        "content": "Beds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Operating Beds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "Acknowledged Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Network Recognition for message receipt",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "91",
+        "content": "Additional Usage Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of usage incurred above the allotted or allowable use for a service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "92",
+        "content": "Allotted Usage Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of allowable usage related to a service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "93",
+        "content": "Attendant-Handled Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Manual Recognition for message receipt",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "94",
+        "content": "Billable Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of billable units used",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "95",
+        "content": "Data Storage Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of storage units used",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "96",
+        "content": "Non-Billable Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of non-billable units",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "97",
+        "content": "Non-Urgent Delivery Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of units delivered in non-urgent status",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "98",
+        "content": "Overflow Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of overflow messages, (Busy condition count for 800 service)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "99",
+        "content": "Quantity Used",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Quantity of units used",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A0",
+        "content": "Severely Mentally Retarded Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Acceptable Unserviceable Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates what portion of the total requested quantity may be accepted in an unserviceable condition",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A2",
+        "content": "Optimistic Duration",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Best case amount of the time needed to complete a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A3",
+        "content": "Most Likely Duration",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Most likely amount of time needed to complete a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A4",
+        "content": "Pessimistic Duration",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Worst case amount of time needed to complete a task or activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A5",
+        "content": "Adjusted Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Accidents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A7",
+        "content": "Years in School",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A8",
+        "content": "Number of Dependents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A9",
+        "content": "Years on Job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Unacknowledged Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Message received without network, or attendant recognition",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AB",
+        "content": "Urgent Delivery Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of units delivered in urgent status",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AC",
+        "content": "Voice Storage Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of voice storage units used",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AD",
+        "content": "Maintenance Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of units of maintenance provided",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AE",
+        "content": "Minimum Average Time Requirement (MATR) Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of units calculated at a minimum usage rating basis, such as X minutes per message",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AF",
+        "content": "Wide Area Telephone Service (WATS)/800 Service Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of units of usage, for WATS or 800 service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AG",
+        "content": "Number of End Users",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of participating users",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AH",
+        "content": "Number of Message Recipients",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of recipients",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AI",
+        "content": "Number of Operator Credits",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of operator credits given",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AJ",
+        "content": "Daily Adjustments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Years in this Line of Work/Profession",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Area per Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Trainable Mentally Retarded Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Age at Death",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Verified Receipts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Order Quantity Multiple",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Product must be ordered in multiples of a number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AQ",
+        "content": "Contribution Total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Loan Repayment Total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Participant Total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "Cumulative Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Budget",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AW",
+        "content": "Cumulative Budget",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AX",
+        "content": "Number of Insured Lives",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AY",
+        "content": "Forecast",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZ",
+        "content": "Forecast at Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B1",
+        "content": "Number of Mortgagors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B2",
+        "content": "Mortgage Pool Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B3",
+        "content": "Requested Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B4",
+        "content": "Approved Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B5",
+        "content": "Additional Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B6",
+        "content": "Pre-op Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B7",
+        "content": "Post-op Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B8",
+        "content": "Average",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B9",
+        "content": "Period Beginning Imbalance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Due-In",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An anticipated receipt quantity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BB",
+        "content": "Contractor Cumulative to Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "Budget At Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Contractor at Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Subcontractor Cumulative to Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Age Modifying Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for anesthesia complicated by extreme age of patient, under one year or over seventy years",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BG",
+        "content": "Subcontractor at Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Book Order Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Book Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "Bedroom Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Bathroom Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Betterment Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Depreciation Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "System Adjusted Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "User Adjusted Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Period Ending Imbalance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BQ",
+        "content": "Backorder Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BR",
+        "content": "Blood Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Cumulative Beginning Imbalance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BT",
+        "content": "Cumulative Current Period Imbalance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BU",
+        "content": "Cumulative Prior Period Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BV",
+        "content": "Cumulative Ending Imbalance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Birth Weight",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BX",
+        "content": "Current Period Imbalance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BY",
+        "content": "Production Delivery Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The production quantity delivered to a location",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BZ",
+        "content": "Entitlement Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The quantity to which each party is entitled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "C0",
+        "content": "Creditors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Payment Experiences in Last 12 Months",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Payment Experiences in Last 3 Months",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C3",
+        "content": "Area Damaged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C4",
+        "content": "Other Unlisted Stockholders",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C5",
+        "content": "Other Unlisted Participants",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Covered - Actual",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Days covered on this service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CB",
+        "content": "Closing Statement Balance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Current Days on Market",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Co-insured - Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Covered - Estimated",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Estimated days covered on this service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CF",
+        "content": "Co-insured - Estimated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Cumulative Gas Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Oil and gas production volume from well completion to current reporting period",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CH",
+        "content": "Cumulative Effect of Prior Period Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Cumulative Gas Injection Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Amount of gas injected into an oil well since well completion to displace liquid volumes in the reservoir and stimulate production",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CL",
+        "content": "Cumulative Liquid Injection Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Amount of liquid injected into a gas well since well completion to displace gas volumes in the reservoir and stimulate production",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CN",
+        "content": "Continuance Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Cumulative Oil/Condensate Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volume of crude oil and natural gas condensate produced from a well or property since well completion",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CP",
+        "content": "Current Period Imbalance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Certified Registered Nurse Anesthetist (CRNA) Number of Concurrent Procedures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Current Service Life",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CW",
+        "content": "Cumulative Water Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volumes of water and brine produced from a well or property since well completion",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CY",
+        "content": "Convictions Sent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZ",
+        "content": "Total Number of Convictions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D0",
+        "content": "Engineers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D1",
+        "content": "Billed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D2",
+        "content": "Executives",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D3",
+        "content": "Number of Co-insurance Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D4",
+        "content": "Field Workers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D5",
+        "content": "Installers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D6",
+        "content": "Members in Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D7",
+        "content": "Non-Consolidated Total-Domestic Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D8",
+        "content": "Non-Consolidated Total-Foreign Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D9",
+        "content": "Non-Union Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Dependent's Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DB",
+        "content": "Deductible Blood Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Amount of blood units not reimbursed due to plan deductible limits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DC",
+        "content": "Dependent Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Distributed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Debited",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Deleted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Gas Used for Drilling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DH",
+        "content": "Maximum Benefit Period Accident to Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Disposed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJ",
+        "content": "Maximum Benefit Period Sickness to Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Airline Attendants",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Companies Included in Consolidation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Total Consolidated Domestic Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DN",
+        "content": "Default Notification Response Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "Days Operated",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of days a well or well equipment is in use",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DP",
+        "content": "Days Produced",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of days a well actively produced oil or gas since well completion or during a specific month",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DQ",
+        "content": "Total Consolidated Foreign Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Direct Workers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Dose",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Dependent Total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DU",
+        "content": "Counter Clerks",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DW",
+        "content": "Domestic Affiliated Companies",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "Drivers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DY",
+        "content": "Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DZ",
+        "content": "Employed at Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E1",
+        "content": "Course Segments",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of CRS segments in the original transaction set being referenced",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "E2",
+        "content": "Degree Segments",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of DEG segments in the original transaction set being referenced",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "E3",
+        "content": "Employed on this job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E4",
+        "content": "Employed in this Profession",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E5",
+        "content": "Employed by this Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E8",
+        "content": "Number of Entitled Exemptions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E9",
+        "content": "Number of Withholding Exemptions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "Exclusive Uses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Nonexclusive Uses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Use of Extracorporeal Circulation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying unit requested for anesthesia complicated by extra-corporeal circulation heart pump oxygenator bypass or pump assist which is not a usual part of the surgical procedure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ED",
+        "content": "Domestic Uses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Small Business Uses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EF",
+        "content": "Nurses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EG",
+        "content": "Office Workers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Paid in Common Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EI",
+        "content": "Paid in Preferred Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EJ",
+        "content": "Pilots",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EK",
+        "content": "Plant Workers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EL",
+        "content": "Principals Included as Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EM",
+        "content": "Emergency Modifying Units",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for anesthesia complicated by emergency conditions; an emergency is defined as existing when delay in treatment of the patient would lead to a significant threat to life or body part",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EN",
+        "content": "Suppliers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EO",
+        "content": "Teachers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Product Exchange Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EQ",
+        "content": "Equity Security Holder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Estimated Remaining Economic Life",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ES",
+        "content": "Ending Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ET",
+        "content": "Employee Total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EU",
+        "content": "Total Consolidated Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EV",
+        "content": "Total Non-Consolidated Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EW",
+        "content": "Evaporated Water",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Union Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EY",
+        "content": "Ported Telephone Lines",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The quantity of telephone lines for which local telephone service is provided by a different local service provider",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EZ",
+        "content": "Service Resale",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The quantity of lines, circuits, trunks, etc. involved in this order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F0",
+        "content": "Total claims with skin diseases or disorders",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Off Lease Fuel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F3",
+        "content": "Total deaths as a Result of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F4",
+        "content": "Total deaths as a Result of Illness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F5",
+        "content": "Total injury Claims with Days Away from Work or Restricted Work Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F6",
+        "content": "Total injury Claims with Days Away from Work",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F7",
+        "content": "Total injury Claims without Lost Work Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F8",
+        "content": "Total Days Away from Work Due to Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F9",
+        "content": "Total Days with Restricted Work Activity Due to Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Full Baths",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Furnished Blood Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Fuel Consumed or Burned Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FD",
+        "content": "Vehicular Radios",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FE",
+        "content": "Portable Radios",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FF",
+        "content": "Flare or Flash",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FG",
+        "content": "Marine Radios",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FH",
+        "content": "Pagers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Conventional Mobiles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJ",
+        "content": "Trunked Channels",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FK",
+        "content": "Mobile Loading Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FM",
+        "content": "Aircraft Radios",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FN",
+        "content": "Total Claims with Dust Diseases of the Lungs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FO",
+        "content": "Total Claims with Respiratory Conditions Due to Toxic Agents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FP",
+        "content": "Total Claims with Poisoning Illnesses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FQ",
+        "content": "Total Claims with Disorders Due to Physical Agents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FS",
+        "content": "Gas Used for Fuel System",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Forecast to Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FU",
+        "content": "Total Claims Associated with Repeated Trauma",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FV",
+        "content": "Total illness Claims with occupational illnesses not otherwise classified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FW",
+        "content": "Total Days Away from Work Due to Illness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FX",
+        "content": "Total Days of Restricted Work Activity Due to Illness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FY",
+        "content": "Total illness with Lost Work Days or Restricted Work Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FZ",
+        "content": "Total illness Claims with Days Away from Work",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G0",
+        "content": "Discharge Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G1",
+        "content": "Estimated Discharge Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G2",
+        "content": "Estimated Transfer Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G3",
+        "content": "Excursions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G4",
+        "content": "Non-production Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G5",
+        "content": "Number of Deaths",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G6",
+        "content": "Number of Hospitalizations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G7",
+        "content": "Number of Injuries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G8",
+        "content": "Number of Injuries Requiring Medical Treatment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G9",
+        "content": "Number of People Evacuated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GA",
+        "content": "Gross Building Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GB",
+        "content": "Gross Annual Income Multiplier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GC",
+        "content": "Gross Living Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GD",
+        "content": "Total illness Claims without Lost Work Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GE",
+        "content": "Original Term In Years",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GF",
+        "content": "Years Remaining",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GG",
+        "content": "Average Number of Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GH",
+        "content": "Total Worked by All Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GI",
+        "content": "Gas Injection Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volume of gas injected into an oil well to displace liquid volumes in the reservoir and stimulate production on a monthly basis",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GL",
+        "content": "Gas Lift Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volume of excess gas produced from the well and reinjected to lift liquids such as oil and condensate from the well bore",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GP",
+        "content": "Gross Production",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GQ",
+        "content": "Government Reporting Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Gas Receipt Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GS",
+        "content": "Gas Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GT",
+        "content": "Grade Transfer Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GU",
+        "content": "Employee Total First Month of Quarter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GV",
+        "content": "Gas Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Reported volume of natural gas",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GW",
+        "content": "Employee Total Second Month of Quarter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GX",
+        "content": "Employee Total Third Month of Quarter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GZ",
+        "content": "Active Listings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H0",
+        "content": "Number of People Sheltered-in-Place",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H1",
+        "content": "Quantity Recovered",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H2",
+        "content": "Quantity Recycled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H3",
+        "content": "Quantity Released",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H4",
+        "content": "Quantity Treated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H5",
+        "content": "Total Hazardous Waste Generated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H6",
+        "content": "Operational Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H7",
+        "content": "Penalty Variance Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H8",
+        "content": "Allocated Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H9",
+        "content": "Scheduled Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HA",
+        "content": "Market Price Change",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Expressed in time (i.e., months or years)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HB",
+        "content": "Unpaid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Branches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Subsidiaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HE",
+        "content": "Age of Financial Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HF",
+        "content": "Invoices",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HG",
+        "content": "Financial Coverage Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HH",
+        "content": "Maximum Number of Employees at Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HI",
+        "content": "Previous Number of Accounts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HJ",
+        "content": "Collection Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HK",
+        "content": "Disbursement Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HL",
+        "content": "Seats",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "Use of Hypothermia",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for anesthesia complicated by total body hypothermia",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HN",
+        "content": "Previous Number of Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HO",
+        "content": "Use of Hypotension",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for anesthesia complicated by utilization of controlled hypotension",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HP",
+        "content": "Use of Hyperbaric Pressurization",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for anesthesia complicated by use of hyperbaric pressure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HQ",
+        "content": "Kindergarten Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HR",
+        "content": "Use of Hypertension",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HS",
+        "content": "Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HT",
+        "content": "Employee's Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HU",
+        "content": "Employee's Number of Days Away from Work Due to Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HV",
+        "content": "Employee's Number of Days of Restricted Work Activity Due to Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HW",
+        "content": "Employee's Total Number of Days Away from Work Due to Illness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HY",
+        "content": "Total Death Claims",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HZ",
+        "content": "Total Claims with Days Away from Work",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I0",
+        "content": "Tenth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I1",
+        "content": "Eleventh Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I2",
+        "content": "Twelfth Grade Students",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I3",
+        "content": "Prior Teaching Experience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I4",
+        "content": "Prior Full-time Teaching Experience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I5",
+        "content": "Prior Part-time Teaching Experience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I6",
+        "content": "Prior Experience in Education",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I7",
+        "content": "Prior Full-time Experience in Education",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I8",
+        "content": "Prior Part-time Experience in Education",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I9",
+        "content": "Prior Experience Related to Job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Local Country Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IB",
+        "content": "Foreign Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Prior Full-time Experience Related to Job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "Prior Part-time Experience Related to Job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IE",
+        "content": "Total Prior Experience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IF",
+        "content": "Total Full-time Prior Experience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IG",
+        "content": "Total Part-time Prior Experience",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IH",
+        "content": "Total Years of Educational Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "II",
+        "content": "Number of Irregular Interest Payments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IJ",
+        "content": "Total Years of Educational Service in this District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IK",
+        "content": "Years of Experience as School Principal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IL",
+        "content": "Years of Experience as Classroom Teacher",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Years Worked for this System",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Indirect Workers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IP",
+        "content": "Number of Interest Payments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IQ",
+        "content": "In-Transit Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "Information Provider Standardized Motor Vehicle Penalty Points",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Intertank Transfer Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J0",
+        "content": "Ending Storage Balance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The gas quantity in storage for the contract as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J1",
+        "content": "Location Ending Storage Balance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The gas quantity in storage for the contract and location as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J2",
+        "content": "Location Ending Storage Balance - Firm",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The firm gas quantity in storage for the contract and location as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J3",
+        "content": "Location Ending Storage Balance - Interruptible",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The interruptible gas quantity in storage for the contract and location as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J4",
+        "content": "Maximum Available Daily Injection Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The maximum daily quantity of gas available for injection as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J5",
+        "content": "Maximum Available Daily Withdrawal Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The maximum daily quantity of gas available for withdrawal as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J6",
+        "content": "Minimum Required Daily Injection Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The minimum daily quantity of gas required to be injected as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J7",
+        "content": "Minimum Required Daily Withdrawal Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The minimum daily quantity of gas required to be withdrawn as of the ending flow date and time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JA",
+        "content": "Activity Codes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of activity codes assigned to company's activities",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JB",
+        "content": "Associates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JC",
+        "content": "Average Employees",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Average Number of Employees over a period of time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JD",
+        "content": "Cooperative Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JE",
+        "content": "Estimated Employees at Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JF",
+        "content": "Estimated Total Employees",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Approximate number of total employees of a company at current time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JG",
+        "content": "Financial Institutions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JH",
+        "content": "Judgments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JI",
+        "content": "Land Size",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JJ",
+        "content": "Liens",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JK",
+        "content": "Minimum Employees at Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JL",
+        "content": "Office Size",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JM",
+        "content": "Owner",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JN",
+        "content": "Plant Size",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JO",
+        "content": "Previous Number of Branches",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JP",
+        "content": "Protested Bills",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JQ",
+        "content": "Suits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JR",
+        "content": "Uniform Commercial Code (UCC) Filings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JS",
+        "content": "Judicial Stay Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JT",
+        "content": "Warehouse Size",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JU",
+        "content": "Total Days Away from Work",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JV",
+        "content": "Total Days of Restricted Work Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JW",
+        "content": "Total Claims without Days Away from Work and without Restricted Work Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JX",
+        "content": "Secretaries",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JY",
+        "content": "Mechanics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JZ",
+        "content": "Auditors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K1",
+        "content": "Messengers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K2",
+        "content": "Primary Managers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K3",
+        "content": "Participation Shares",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Term in Latin America and Europe to quantify the number of shares held by a partner in a Limited Partnership",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K4",
+        "content": "Detrimental Legal Filings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K5",
+        "content": "Petitions Filed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K6",
+        "content": "Drafts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K7",
+        "content": "Business Failure National Average Incidence",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of firms in country that discontinued operations with loss to creditors",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K8",
+        "content": "Business Failure Industry Incidence",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of firms in a specific industry that discontinued operations with loss to creditors",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K9",
+        "content": "Business Failure Class Incidence",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of firms in a specific class that discontinued operations with loss to creditors",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KA",
+        "content": "Estimated",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The quantity shown is an estimated quantity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KB",
+        "content": "Net Quantity Increase",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The resultant quantity represents a net increase to a previously transmitted quantity, after adjustments have been made",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KC",
+        "content": "Net Quantity Decrease",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The resultant quantity represents a net decrease to a previously transmitted quantity, after adjustments have been made",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "KD",
+        "content": "Expenditure Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Originals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KF",
+        "content": "Duplicates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KG",
+        "content": "Completed Line Items",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KH",
+        "content": "Completed Contracts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Active Contracts Delinquent-Buying Party Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KJ",
+        "content": "Active Contracts Delinquent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KK",
+        "content": "Active Contracts Delinquent-Contractor Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Active Contracts Delinquent-Unknown Causes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Active Line Items Delinquent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KN",
+        "content": "Active Line Items Delinquent-Buying Party Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KO",
+        "content": "Active Line Items Delinquent-Contractor Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KP",
+        "content": "Active Line Items Delinquent-Unknown Causes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KQ",
+        "content": "Contracts Completed Delinquent-Buying Party Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KR",
+        "content": "Contract Completed Delinquent-Contractor Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KS",
+        "content": "Contracts Completed Delinquent-Unknown Causes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KU",
+        "content": "Reported Deficiencies",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KV",
+        "content": "Line Items Completed Delinquent-Buying Party Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KW",
+        "content": "Line Items Completed Delinquent-Contractor Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KX",
+        "content": "Line Items Completed Delinquent-Unknown Causes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KY",
+        "content": "Corrective Action Requests-Verbal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KZ",
+        "content": "Corrective Action Requests-Written",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L2",
+        "content": "Guarantee Fee Buyup Maximum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L3",
+        "content": "Contract Buyup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L4",
+        "content": "Contract Buydown",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L5",
+        "content": "Guarantee Fee Rate after Alternate Payment Method",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L6",
+        "content": "Guarantee Fee Rate after Buyup or Buydown",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L7",
+        "content": "Buyup or Buydown Rate per Basis Point",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L9",
+        "content": "Subject to loss or elimination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Life-time Reserve - Actual",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Medicare hospital insurance includes extra hospital days to be used if the patient has a long illness and is required to stay in the hospital over a specified number of days; this is the actual number of days in reserve",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LB",
+        "content": "Loss Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Late Payment Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "Life-time Reserve - Estimated",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Medicare hospital insurance includes extra hospital days to be used if the patient has a long illness and is required to stay in the hospital over a specified number of days; this is an estimate of the number of days in reserve",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LG",
+        "content": "Loss or Gain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LH",
+        "content": "Lost Gas",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LI",
+        "content": "Liquid Injection Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volume of liquids injected into a gas well to displace gas volumes in the reservoir and stimulate production on a monthly basis",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LK",
+        "content": "Corrective Action Requests-Method C",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LL",
+        "content": "Corrective Action Requests-Method D",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LM",
+        "content": "Corrective Action Requests-Method E",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Aged Active Line Items Delinquent-Contractor Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Lost Oil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Lease Periods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LQ",
+        "content": "Aged Line Items Delinquent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LR",
+        "content": "Aged Line Items Completed-Contractor Caused",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Oil Condensate Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Tariff Loss Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LU",
+        "content": "Lifetime Reserve Days - Applied to this Claim",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Medicare hospital insurance includes extra hospital days to be used if the patient has a long illness and is required to stay in the hospital more than a specified number of days; this is the actual number of days used for this claim",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LV",
+        "content": "Oil/Condensate Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volumes of crude oil and natural gas condensate produced from a well or property for a specific month",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LW",
+        "content": "Lost Work Time Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LX",
+        "content": "Lost Work Time Estimated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LY",
+        "content": "Length of Residency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LZ",
+        "content": "Lanes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M1",
+        "content": "Matching Equipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M2",
+        "content": "Maximum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M3",
+        "content": "Total Federal Points",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Points assigned for the expected number of Federal offices on an election ballot which are used to determine the allocation of shared expenses between campaigns for federal and non-federal elected offices",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "M4",
+        "content": "Contributions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M5",
+        "content": "Contributors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M6",
+        "content": "Endorsers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M7",
+        "content": "Functions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M8",
+        "content": "Guarantors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M9",
+        "content": "Points",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Miscellaneous Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Number of Public Officials",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Total Non-Federal Points",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Points assigned for the expected number of non-Federal offices on an election ballot which are used to determine the allocation of shared expenses between campaigns for federal and non-federal elected offices",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MD",
+        "content": "Million Dollar Roundtable Credits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Minimum Number of Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Manufactured",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MG",
+        "content": "Pledges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Total Points",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Miles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MJ",
+        "content": "Attendees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Tickets Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Maximum Maturity Extension",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Month",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Minimum Order Package Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MQ",
+        "content": "Maximum Ship Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Measured Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MX",
+        "content": "Maximum Number of Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N1",
+        "content": "Number of Attacks or Occurrences",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N2",
+        "content": "Number of Dead",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N3",
+        "content": "Number of Living",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N4",
+        "content": "Number of Times",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N5",
+        "content": "Minimum Forecast Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N6",
+        "content": "Maximum Forecast Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "Number of Non-covered Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NB",
+        "content": "Number of Units (Housing)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "Number of Claimants",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "Number of Late Charges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NE",
+        "content": "Non-Covered - Estimated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NF",
+        "content": "Number of Full-Time Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NG",
+        "content": "Number of Nonsufficient Fund Items",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NH",
+        "content": "Noncovered - Actual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NL",
+        "content": "Number of Levels",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NN",
+        "content": "Number of Hospitals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NO",
+        "content": "Number of Physicians",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "Number of Members",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NQ",
+        "content": "Number of Franchisees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NR",
+        "content": "Not Replaced Blood Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NS",
+        "content": "Number of Stations",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of stations, or terminating points, which are in use, deleted, added, etc. for service delivery; ports or lines on a computer, for example",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NT",
+        "content": "Reports",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NU",
+        "content": "Since Last Travel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NV",
+        "content": "Net",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NW",
+        "content": "Until Next Travel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O1",
+        "content": "Scheduled Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O2",
+        "content": "Scheduled Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O3",
+        "content": "Operational Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O4",
+        "content": "Operational Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O5",
+        "content": "Allocated Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O6",
+        "content": "Allocated Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O7",
+        "content": "Distributed Confirmed Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O8",
+        "content": "Distributed Confirmed Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O9",
+        "content": "Scheduling Tolerance Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OA",
+        "content": "Scheduling Tolerance Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OB",
+        "content": "Energy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Order Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OD",
+        "content": "Other Miscellaneous Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OE",
+        "content": "Number of Weeks Per Year",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OF",
+        "content": "Off Premise Sales Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OG",
+        "content": "Other Gas Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OH",
+        "content": "Other Injection Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OI",
+        "content": "Opening Statement Balance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OL",
+        "content": "Original Loan Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ON",
+        "content": "On Premise Sales Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OO",
+        "content": "Other Oil Condensate Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OQ",
+        "content": "Optimum Order Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OR",
+        "content": "Original",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OT",
+        "content": "Number of Operating Periods at Failure",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A measurement of the elapsed time or usage before equipment failure occurred",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OU",
+        "content": "Outlier Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OV",
+        "content": "Overage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OW",
+        "content": "Other Water Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P1",
+        "content": "Project Phases",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P3",
+        "content": "Physical Status III",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for Physical Status III patient, as defined by the American Society of Anesthesiologists",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "P4",
+        "content": "Physical Status IV",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for Physical Status IV patient, as defined by the American Society of Anesthesiologists",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "P5",
+        "content": "Physical Status V",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for Physical Status V, as defined by the American Society of Anesthesiologists",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "P6",
+        "content": "Number of Services or Procedures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P7",
+        "content": "Prescription Dosage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P8",
+        "content": "Prescription Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P9",
+        "content": "Number of People Living at Residence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Pipeline Adjustment or Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Pressure Base",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Prior Cumulative Imbalance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Payment Duration Weeks",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Period of Employment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Gas Used for Plant Fuel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Persistency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Promotional",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Parking Spaces",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Partial Baths",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Percentage of Ordered Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Owners of fabric that have third parties finish their fabric must have a way to convey on the purchase order the quantities of various levels of quality acceptable; i.e. 80% first, 10% second, 8% off quality, 2% unmerchantable",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PP",
+        "content": "Purchase of Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PQ",
+        "content": "Cumulative Quantity Required Prior to the First Scheduled Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Requirement Quantity that was Previously Released",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Prescription",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Patients",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Pitted Water",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PX",
+        "content": "Prior Units Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PY",
+        "content": "Paid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q1",
+        "content": "Minimum quantity to which tax rate applies",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q2",
+        "content": "Maximum quantity to which tax rate applies",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q3",
+        "content": "Quantity Earned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q4",
+        "content": "Quantity Carried Forward",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q5",
+        "content": "Number of 3 to 4 Year Olds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q6",
+        "content": "Autistic Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q7",
+        "content": "Deaf-blind Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q8",
+        "content": "Hearing Impaired Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q9",
+        "content": "Mentally Retarded Individuals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QA",
+        "content": "Quantity Approved",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Quantity allowed by the company processing the claim",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QB",
+        "content": "Quantity Dispensed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of refills given",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QC",
+        "content": "Quantity Disapproved",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QD",
+        "content": "Quantity Delivered",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QE",
+        "content": "Quantity Deferred",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Quantity required for orders, but not reserved",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QF",
+        "content": "High Fabrication Authorization Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The highest quantity of material authorized for production",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QH",
+        "content": "Quantity on Hold",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Product which cannot be shipped at the present time for any reason, exclusive of damaged quantity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QI",
+        "content": "Community Service Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QJ",
+        "content": "Number of Times Deported",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QL",
+        "content": "Jail Sentence Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QM",
+        "content": "Probation Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QN",
+        "content": "Restriction Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QO",
+        "content": "Operating Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QP",
+        "content": "Quantity by Position",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QQ",
+        "content": "Suspended Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QR",
+        "content": "High Raw Material Authorization Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The highest quantity of raw material or purchased components in their original state authorized to be secured for production",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QS",
+        "content": "Quantity Per Skid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QT",
+        "content": "Plant Thermal Reduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QU",
+        "content": "Quantity Serviced",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QV",
+        "content": "Quantity Cancelled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QW",
+        "content": "Quantity Withdrawn",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QX",
+        "content": "Qualifying Weeks",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QY",
+        "content": "Repayment Plan Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R1",
+        "content": "Replenishment (Fill)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R2",
+        "content": "Individuals with Orthopedic Impairment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R3",
+        "content": "Estimated Remaining Physical Life",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R4",
+        "content": "Individuals with Specific Learning Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R5",
+        "content": "Axles",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R6",
+        "content": "Platform Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R7",
+        "content": "Individuals with Visual Impairment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R8",
+        "content": "Individuals with Other Health Impairment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R9",
+        "content": "Fuel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Refills Authorized",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of times a drug prescription my be refilled",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RB",
+        "content": "Replaced Blood Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Number of Items Authorized at Store",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Number of Items Authorized at Warehouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Gas Returned to Earth",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Number of Items in Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Gas Used for Repressuring or Pressure Maintenance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Number of Shelf Tags",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJ",
+        "content": "Quantity Available on Shelf",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Gas Returned to Property for fuel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Room Count",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Units Rented",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Royalty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Number of Shelf Facings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Retail Sales Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Water Re-injected on Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RY",
+        "content": "Requirement Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S1",
+        "content": "Planned Unit Development (PUD) Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S2",
+        "content": "Rooms, Finished Area Above Grade",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S3",
+        "content": "Dwelling Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S4",
+        "content": "Garage or Carport Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S5",
+        "content": "Units for Sale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S6",
+        "content": "Gross Rent Multiplier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S7",
+        "content": "Age, High Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S8",
+        "content": "Age, Low Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S9",
+        "content": "Bedrooms, Finished Area Above Grade",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Shipments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Solicited",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Bathrooms, Finished Area Above Grade",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Criminal Sentence Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Gross Living, Finished Area Above Grade",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SF",
+        "content": "Site",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Swan-Ganz",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Anesthesia modifying units requested for the insertion of a Swan-Ganz catheter attendant to the administration of anesthesia",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SH",
+        "content": "Shortage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "Rooms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Area of Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SK",
+        "content": "Gas Shrinkage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Predominate Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "Minimum Criminal Sentence Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Oil Sedimentation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Days Supply",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Estimate of the number of days the supply will last",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SQ",
+        "content": "Product Sales Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Effective Age",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Shares of Preferred Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Standard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SU",
+        "content": "Forecasted Scanned Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Shares of Common Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Sample Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SX",
+        "content": "Maximum Criminal Sentence Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SY",
+        "content": "State or Province Motor Vehicle Penalty Points",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SZ",
+        "content": "Seasonal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T1",
+        "content": "Time Units Known",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T2",
+        "content": "Time Units Spent on Duty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T3",
+        "content": "Total Days on Market",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T4",
+        "content": "Total Rooms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T5",
+        "content": "Total Number of Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T6",
+        "content": "Total Number of Units for Sale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T7",
+        "content": "Tires",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Tank Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TB",
+        "content": "Oil Theft",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Total at Complete",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Total to Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Number of Theatres",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Total Gas Injection Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TH",
+        "content": "Theoretical Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Total Oil and/or Condensate Injection Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJ",
+        "content": "Duration in Current Job",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TK",
+        "content": "Total Oil and/or Condensate Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Total Water Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Total Beginning Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TO",
+        "content": "Total",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Time in Position",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Trips",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number of trips in the ambulance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TS",
+        "content": "Total Number of Parking Spaces",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Total Production Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Total Adjustments Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TV",
+        "content": "Total Gas Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TW",
+        "content": "Total Water Injection Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Total Ending Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TY",
+        "content": "Total Sales Volume",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U1",
+        "content": "Freelance Collectors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U2",
+        "content": "Branch Locations Owned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U3",
+        "content": "Branch Locations Leased",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UA",
+        "content": "Units Completed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UB",
+        "content": "Poultry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UC",
+        "content": "Livestock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UD",
+        "content": "Passengers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UE",
+        "content": "Trainers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UF",
+        "content": "Operators",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UG",
+        "content": "Gas Used on Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UH",
+        "content": "Inspectors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UI",
+        "content": "Collectors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UJ",
+        "content": "Professionals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UK",
+        "content": "Supervisors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UL",
+        "content": "Approximate Number of Units for Sale Projected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UM",
+        "content": "Administrators",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UN",
+        "content": "Promoters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UO",
+        "content": "Oil Condensate Used on Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UP",
+        "content": "Divisions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UQ",
+        "content": "Tables",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UR",
+        "content": "Fuel Pumps",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "US",
+        "content": "In-Use",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Machines",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UU",
+        "content": "Used",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UV",
+        "content": "Trademarks Used",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UW",
+        "content": "Available for Cultivation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UX",
+        "content": "Foremen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UY",
+        "content": "Travelling Employees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UZ",
+        "content": "Freelance Salespersons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V1",
+        "content": "Retention Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V2",
+        "content": "Available Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V3",
+        "content": "Transfer Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V4",
+        "content": "Surveys in Average Rating",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V5",
+        "content": "Vacancies",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VA",
+        "content": "Volume Shrinkage Adjustment or Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VB",
+        "content": "Blank Votes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VC",
+        "content": "Cumulative Earned Value",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The cumulative sum of the value of completed work or completed portions of work effort expressed in quantity units, typically hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VD",
+        "content": "Scattered Votes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Write-in votes that receive less than a jurisdictionally specified proportion of the total vote",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VE",
+        "content": "Earned Value",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The value of completed work or completed portions of work effort expressed in quantity units, typically hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VF",
+        "content": "Federal Votes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Ballots cast pursuant to 42 United States Code (USC) 1973, Paragraph ff-6",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VG",
+        "content": "Gas Vented",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VH",
+        "content": "Schedule Variance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The difference between the budget planned for a task and the earned value (work accomplished for the task), typically represented in hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VI",
+        "content": "Cumulative Schedule Variance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The cumulative sum of the difference between the budget planned for a task and the earned value (work accomplished for a task), typically represented in hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VJ",
+        "content": "Cumulative Variance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The difference between the actual numbers for a task and the earned value (work accomplished for the task), typically represented in hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VK",
+        "content": "Estimate at Complete",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Estimate of the effort required to complete a task or project, typically represented in hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VL",
+        "content": "At Complete Variance",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Difference between the budget at complete and the estimate at complete, typically represented in hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VM",
+        "content": "Variance Adjustment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Adjustment made to a variance to reflect other factors in measuring completed work, or estimate of effort needed to complete work, typically represented in hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VN",
+        "content": "No Votes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VP",
+        "content": "Presidential Votes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Ballots cast pursuant to 42 United States Code (USC) 1973, Paragraph aa-1",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VR",
+        "content": "Variance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VS",
+        "content": "Visits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VT",
+        "content": "Votes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VV",
+        "content": "Void Votes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VY",
+        "content": "Yes Votes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W0",
+        "content": "Bankruptcy Petitions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W1",
+        "content": "Buyers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W2",
+        "content": "Debentures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W3",
+        "content": "Debentures Filed against Directors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W4",
+        "content": "Detrimental Legal Filings against Directors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W5",
+        "content": "Failed Businesses of Directors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W6",
+        "content": "Professors",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W7",
+        "content": "Sellers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W8",
+        "content": "Skilled Workers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W9",
+        "content": "Trademarks Represented",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WA",
+        "content": "Total number of Workers' Compensation First Reports",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WB",
+        "content": "Total number of Workers' Compensation Subsequent Reports",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WC",
+        "content": "Total number of Workers' Compensation Combined Reports",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WD",
+        "content": "Units Worked per Day",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WE",
+        "content": "Limited Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code of federal regulations limited quantity for transportation of hazardous materials",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WG",
+        "content": "Weight Gain",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WL",
+        "content": "Weight Loss",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WO",
+        "content": "Operator's Working Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WP",
+        "content": "Number of Producing Wells Remaining on Property or Facility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WR",
+        "content": "Number of Producing Wells Remaining on Royalty Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WT",
+        "content": "Total Working Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WV",
+        "content": "Water Volume",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Volume of water produced with the oil or gas",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WW",
+        "content": "Weeks Worked",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WX",
+        "content": "License Withdrawal Duration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WY",
+        "content": "License Withdrawals Sent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X1",
+        "content": "Producing Wells",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X6",
+        "content": "Assessment Hours",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X7",
+        "content": "Duty Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X8",
+        "content": "Contract Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X9",
+        "content": "Number of Days Employed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XA",
+        "content": "Total of Issuable Assets",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XB",
+        "content": "Total System Backorder Quantity, High Priority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XC",
+        "content": "Total Service Backorder Quantity, High Priority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XD",
+        "content": "Total System Backorder Quantity, Low Priority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XE",
+        "content": "Total Service Backorder Quantity, Low Priority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XG",
+        "content": "On Hand and Due-In",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The total quantity on hand and on order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "XI",
+        "content": "Installment Payments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XJ",
+        "content": "Other War Reserve Material Requirements Protectable (OWRMRP) Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total of all War Reserve material to be protected",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "XL",
+        "content": "Approximate Number of Units Projected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XN",
+        "content": "Approximate Number of Holders",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XO",
+        "content": "Circulating Oil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XT",
+        "content": "Protected Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XU",
+        "content": "Reserved",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XV",
+        "content": "Requisitioning Objective",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XX",
+        "content": "Authorized Retention Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XY",
+        "content": "Safety Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XZ",
+        "content": "Backorder Lines",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total Number of transactions held in backorder status",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Y1",
+        "content": "Number of Lost Cards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y2",
+        "content": "Number of Stolen Cards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y3",
+        "content": "Number of Cards not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y4",
+        "content": "Number of Active Accounts This Cycle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y5",
+        "content": "Number of Open Accounts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y6",
+        "content": "Number of Accounts Past Due",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y7",
+        "content": "Number of Cards Outstanding",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YA",
+        "content": "Total Demand Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Sum total of all demands",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YB",
+        "content": "Total Demand Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of demand transactions reflected in total demand quantity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YC",
+        "content": "First Quarter Recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of recurring demands received in first past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YD",
+        "content": "First Quarter Recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of recurring demand transactions received in first past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YE",
+        "content": "First Quarter Non-recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of non-recurring demands received in first past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YF",
+        "content": "First Quarter Non-recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of non-recurring demand transactions received in first past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YG",
+        "content": "Second Quarter Recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of recurring demands received in second past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YH",
+        "content": "Second Quarter Recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of recurring demand transactions received in second past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YJ",
+        "content": "Second Quarter Non-recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of non-recurring demands received in second past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YK",
+        "content": "Second Quarter Non-recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of non-recurring demand transactions received in second past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YL",
+        "content": "Third Quarter Recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of recurring demands received in third past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YM",
+        "content": "Third Quarter Recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of recurring demand transactions received in third past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YN",
+        "content": "Third Quarter Non-recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of non-recurring demands received in third past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YP",
+        "content": "Third Quarter Non-recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of non-recurring demand transactions received in third past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YQ",
+        "content": "Fourth Quarter Recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of recurring demands received in fourth past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YR",
+        "content": "Fourth Quarter Recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of recurring demand transactions received in fourth past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YS",
+        "content": "Fourth Quarter Non-recurring Demand",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total quantity of non-recurring demands received in fourth past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YT",
+        "content": "Fourth Quarter Non-recurring Orders",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total number of non-recurring demand transactions received in fourth past quarter",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YU",
+        "content": "Trailers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YW",
+        "content": "Reorder Point Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Quantity at which a reorder should take place",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YX",
+        "content": "Contract Line Item Quantity",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The quantity of material cited under a specific contract line item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "YY",
+        "content": "Years",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z1",
+        "content": "Units Worked Last Day",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z2",
+        "content": "Units Worked per Week",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z3",
+        "content": "Units Worked per Quarter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z4",
+        "content": "Number Weeks Paid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z6",
+        "content": "Unused Accumulated Sick Days",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZA",
+        "content": "Federal Medicare or Medicaid Claim Mandate - Category 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZB",
+        "content": "Federal Medicare or Medicaid Claim Mandate - Category 2",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZC",
+        "content": "Federal Medicare or Medicaid Claim Mandate - Category 3",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZD",
+        "content": "Federal Medicare or Medicaid Claim Mandate - Category 4",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZE",
+        "content": "Federal Medicare or Medicaid Claim Mandate - Category 5",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZF",
+        "content": "Federal Pension Mandate - Category 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZG",
+        "content": "Federal Pension Mandate - Category 2",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZH",
+        "content": "Federal Pension Mandate - Category 3",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZI",
+        "content": "Holding Period",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The length of time material can be held while awaiting processing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZJ",
+        "content": "Federal Pension Mandate - Category 5",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZK",
+        "content": "Federal Medicare or Medicaid Payment Mandate - Category 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZL",
+        "content": "Federal Medicare or Medicaid Payment Mandate - Category 2",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZM",
+        "content": "Federal Medicare or Medicaid Payment Mandate - Category 3",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZN",
+        "content": "Federal Medicare or Medicaid Payment Mandate - Category 4",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZO",
+        "content": "Federal Medicare or Medicaid Payment Mandate - Category 5",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZP",
+        "content": "Federal Pension Mandate - Category 4",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZQ",
+        "content": "Shares Added",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZR",
+        "content": "Extended Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZS",
+        "content": "Amortization Term",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZT",
+        "content": "Beginning Shares",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZU",
+        "content": "Shares Deleted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZV",
+        "content": "Quantity of Dealer License Plates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZW",
+        "content": "Current Share Balance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZX",
+        "content": "Size of Household",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZY",
+        "content": "Project Units Sold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 1123
+  },
+  "appearsInSegments": [
+    {
+      "id": "ATN",
+      "name": "Attendance"
+    },
+    {
+      "id": "CAL",
+      "name": "Calendar"
+    },
+    {
+      "id": "CTB",
+      "name": "Restrictions/Conditions"
+    },
+    {
+      "id": "EB",
+      "name": "Eligibility or Benefit Information"
+    },
+    {
+      "id": "FH",
+      "name": "Family History"
+    },
+    {
+      "id": "FST",
+      "name": "Forecast Schedule"
+    },
+    {
+      "id": "GRI",
+      "name": "Statistical Government Information"
+    },
+    {
+      "id": "HSD",
+      "name": "Health Care Services Delivery"
+    },
+    {
+      "id": "INT",
+      "name": "Interest"
+    },
+    {
+      "id": "LN2",
+      "name": "Existing Real Estate Loan Specific Data"
+    },
+    {
+      "id": "PAM",
+      "name": "Period Amount"
+    },
+    {
+      "id": "PRC",
+      "name": "Payment Rate Change"
+    },
+    {
+      "id": "QTY",
+      "name": "Quantity Information"
+    },
+    {
+      "id": "REC",
+      "name": "Real Estate Condition"
+    },
+    {
+      "id": "RLT",
+      "name": "Real Estate Loan Type"
+    },
+    {
+      "id": "SHP",
+      "name": "Shipped/Received Information"
+    },
+    {
+      "id": "TOV",
+      "name": "Vehicle Use Information"
+    },
+    {
+      "id": "TRF",
+      "name": "Rating Factors"
+    },
+    {
+      "id": "UDA",
+      "name": "Underwriting Condition"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "673",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=673&title=Quantity+Qualifier&signature=304f42933a316b57c349b5f394f1bc6dc05e538e2eeb5560a5de4cbf9532674e",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

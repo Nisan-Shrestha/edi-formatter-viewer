@@ -1,0 +1,259 @@
+{
+  "elt": {
+    "data_element_number": "305",
+    "data_element_name": "Transaction Handling Code",
+    "data_element_type": "ID",
+    "definition": "Code designating the action to be taken by all parties",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "A",
+        "content": "Off Invoice (Deduction from Original Invoice)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B",
+        "content": "Debit/Credit Advice No Remittance Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C",
+        "content": "Payment Accompanies Remittance Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Make Payment Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Debit/Credit Advice with Remittance Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F",
+        "content": "Plan and Submit Suggested Purchase Order(s)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Plan Order(s) and Ship Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H",
+        "content": "Notification Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Remittance Information Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J",
+        "content": "Payment Requested (Adjustment to Account)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "Reimbursement to Follow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L",
+        "content": "Apply on Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M",
+        "content": "Memo/Additional Remittance Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N",
+        "content": "Check Issuance Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O",
+        "content": "Deduct from Next Remittance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P",
+        "content": "Prenotification of Future Transfers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q",
+        "content": "Credit Due, Payment Being Issued",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R",
+        "content": "Recurring Debit Authorization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S",
+        "content": "Single Debit Authorization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T",
+        "content": "Adjustment Requested",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Split Payment and Remittance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X",
+        "content": "Handling Party's Option to Split Payment and Remittance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 23
+  },
+  "appearsInSegments": [
+    {
+      "id": "BCD",
+      "name": "Beginning Credit/Debit Adjustment"
+    },
+    {
+      "id": "BMP",
+      "name": "Beginning Segment for Market Development Fund Settlement"
+    },
+    {
+      "id": "BPR",
+      "name": "Beginning Segment for Payment Order/Remittance Advice"
+    },
+    {
+      "id": "DAD",
+      "name": "Debit Authorization Detail"
+    },
+    {
+      "id": "OTI",
+      "name": "Original Transaction Identification"
+    },
+    {
+      "id": "XQ",
+      "name": "Reporting Date/Action"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "305",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=305&title=Transaction+Handling+Code&signature=bdda1c561da92339305cf746695b2662ce42bc7b2d6d7dd0694106d49e1fc710",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

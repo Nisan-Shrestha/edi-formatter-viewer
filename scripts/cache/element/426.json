@@ -1,0 +1,2749 @@
+{
+  "elt": {
+    "data_element_number": "426",
+    "data_element_name": "Adjustment Reason Code",
+    "data_element_type": "ID",
+    "definition": "Code indicating reason for debit or credit memo or adjustment to invoice, debit or credit memo, or payment",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "00",
+        "content": "Automated Credit Card Transaction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "01",
+        "content": "Pricing Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Allowance/Charge Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Extension Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "Item Not Accepted - Damaged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Item Not Accepted - Quality",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Quantity Contested",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Incorrect Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Substitute Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Terms of Sale Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Pallet/Container Charge Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Returns - Damage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Returns - Quality",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Returns - Dating",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Returns - Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Returns - Recall",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Non-Invoice Related Allowance/Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Required Data Missing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Not Company Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Duplicate Billing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Balance Due Declined",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Shipment Method of Payment Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Weight Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Special Charge Not Authorized",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Incorrect Discount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Item Not Accepted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Invoice Cancelled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Product Transfers Subject to Charge Back",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Rebated Shipments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Fee Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Delivery Charge Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Pickup Charge Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Oversize Premium Invalid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Currency Exchange Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Declared Value Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Commodity Code Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "Scale Number Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "37",
+        "content": "Dimensions Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Service Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Shipper/Consignee Ref. Number Missing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Address Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Item Not Accepted-Delay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Item Not Accepted - Loss",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Missing Discount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "44",
+        "content": "Required Documents Missing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Stale Bill Over 180 Days Old",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Transportation Charge Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Advanced Charge Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Service Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Processing Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Late Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Interest Penalty Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Credit for Overpayment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Remittance for Previous Underpayment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Freight Deducted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Tax Deducted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Advertising Allowance Taken",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Volume Discount Taken",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Invoice billing received after final billing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Item not received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "No open item on file",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "No open order on file",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Material/Item Description Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Customer Paid Invoice Which Was Previously Disputed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Sale of Property",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Sale of the property by the mortgagee within six (6) months after the foreclosure of a property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "65",
+        "content": "Claim Paid on Appraisal",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Claim filed within 15 days and 6 months following the foreclosure sale, and paid on the reappraised, foreclosed property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "66",
+        "content": "Disability Insurance or Income",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Death Benefit Reduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Employer Provided Pension",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Advanced Ship Notice Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Advertising Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Authorized Return",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Bill of Lading Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Cancel or Adjust Prior Credit/Debit Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "Total Order Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Cash Discount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Competitive Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Competitive Price",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Cooperative Advertising",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Overpayment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Credit as Agreed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Defective Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Evaluated Receipt Settlement (ERS) Delivery Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "84",
+        "content": "Deviation from Order Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "Distribution Discount/Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "86",
+        "content": "Duplicate Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Duplicate Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "88",
+        "content": "Duty Charge Variance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Early Buy Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "Early Payment Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "91",
+        "content": "Engraving Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "92",
+        "content": "Merchandise Not Ordered",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Field Destroy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Fixtures Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "Floor Stock Protection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "96",
+        "content": "Goods to Follow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "97",
+        "content": "Handling Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "98",
+        "content": "Labor Charges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "99",
+        "content": "Late Shipment of Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Layout/Design Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A2",
+        "content": "Misshipped (Wrong Product Received)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A3",
+        "content": "New Store Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A4",
+        "content": "Nonreceipt of Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A5",
+        "content": "Overage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Packing Violations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A7",
+        "content": "Payment on Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A8",
+        "content": "Promotional Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A9",
+        "content": "Proof of Delivery Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Prepaid Benefit or Advances",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Partial Wage Continuation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Apportionment or Contribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Non-Automated Credit Card Transaction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Unemployment Compensation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Guarantee Fee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Guaranteed Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Origination Fee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Released to Borrower",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Applied to Borrower's Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Auto No Fault",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Returned to Lender",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Acceleration of Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Returns - Overstock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Acceleration of Reimbursement of Attorney Fees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Returns - Discontinued",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Account Location Closed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "Accessory Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Advertising Contribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AW",
+        "content": "Student Card Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AX",
+        "content": "Person No Longer Employed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AY",
+        "content": "Employee on Leave",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZ",
+        "content": "Employee on Strike",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B1",
+        "content": "Proof of Shipment Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B2",
+        "content": "Rebate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B3",
+        "content": "Recovery Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B4",
+        "content": "Refurbishing Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B5",
+        "content": "Repair of Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B6",
+        "content": "Repay Discount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B7",
+        "content": "Restocking Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B8",
+        "content": "Routing Violation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B9",
+        "content": "Samples Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Canadian Goods and Services Tax",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "Quebec Goods and Services Tax",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "Canadian Harmonized Goods and Services Tax",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Bad Debt Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Fixture Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Return Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "Bag Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Opportunity Buy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Hanger Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "Insurance Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Postage Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Net Check Returned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Net Collection Expense (Factor)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Bonus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "Change to Box Office Gross",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Net Chargeback of Client Risk (Factor)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BR",
+        "content": "Benefit Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Paid During Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Settlement of Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Special Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C3",
+        "content": "Special Finish",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C4",
+        "content": "Stock Balance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C5",
+        "content": "Temporary Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C6",
+        "content": "Testing Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C7",
+        "content": "Third Party Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C8",
+        "content": "Ticketing Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C9",
+        "content": "Ticketing Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Cancelled Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Collected Balance Adjustment Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Employer's Legal Expenses Paid to Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Valuation As Of",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Valuation as of a specific point in time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CM",
+        "content": "Covered by Credit Memo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Adjusted Compensation Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Employer Paid Benefits due",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Capitation Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Capitation Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Charge for Unrequested Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CV",
+        "content": "Capital Passthru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CW",
+        "content": "Certified Registered Nurse Anesthetist Passthru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D1",
+        "content": "Transfer Between Accounts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D2",
+        "content": "Transportation Direct Billing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D3",
+        "content": "Unauthorized Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D4",
+        "content": "Unauthorized Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D5",
+        "content": "Volume Discount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D6",
+        "content": "Recovery of Standard Allowances",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D7",
+        "content": "Cost Associated with Reworked Material",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D8",
+        "content": "Count and Recount Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D9",
+        "content": "Store Stock Price Protection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Daylight Overdraft Charge Reversed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DB",
+        "content": "Pension or Retirement Plan Disability Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Canadian Pension Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Railroad Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Deposited Item Price Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Family Social Security",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Deduction Film Rental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DH",
+        "content": "District Advance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Social Security Supplemental Income",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJ",
+        "content": "Jones Act (Merchant Seaman Injured on the Job)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Damaged Film",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Deposited Item Volume Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Direct Medical Education Passthru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "Other Group Insurance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Pension or Retirement Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Social Security Retirements",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Social Security Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Railroad Retirement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DU",
+        "content": "Discontinued Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DV",
+        "content": "Civil Servants Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DW",
+        "content": "Subrogation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "Royalty Deduction Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DY",
+        "content": "Distribution Issue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E1",
+        "content": "Recoupment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E2",
+        "content": "Covered By Debit Memo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E3",
+        "content": "Withholding",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E4",
+        "content": "Warehouse Stock Price Protection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E5",
+        "content": "Invoice Price Protection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E6",
+        "content": "Goods and Services Tax 0% Rate, International Documentation Will Follow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E7",
+        "content": "Goods and Services Tax Decreased Due to Billing Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E8",
+        "content": "Goods and Services Tax Increased Due to Billing Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E9",
+        "content": "Order Cancelled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Encoding Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EP",
+        "content": "Expanded Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Employer Reimbursement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Expenses",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Defective",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F3",
+        "content": "Social Security",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F4",
+        "content": "No-Fault",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F5",
+        "content": "Other Long-term Disability Offset",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F6",
+        "content": "Indirect Offset Excess",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Other income defined under the contract which is deducted after the calculation of an employee's net benefit. This figure is then compared against a predefined aggregate percent to derive maximum payable benefit",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F7",
+        "content": "Black Lung Disease",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F8",
+        "content": "Rehabilitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F9",
+        "content": "Educational Benefit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Anticipation Taken",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Forwarding Balance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Fund Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Late Interest Paid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Film Rental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Change to Film Rental Terms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FU",
+        "content": "Forward Buy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G1",
+        "content": "Profit Sharing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G2",
+        "content": "Workmen's Compensation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Liability on employers to pay benefits and furnish care to employees injured and to pay benefits to dependents of employees killed in the course of and because of their employment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G3",
+        "content": "Pension",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G4",
+        "content": "Other Disability Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G5",
+        "content": "Other Income",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G6",
+        "content": "Salary Continuance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G7",
+        "content": "Short-term Disability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G8",
+        "content": "Permanent and Total Disability",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A physical or mental condition that makes an insured incapable of performing one or more duties for any occupation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "G9",
+        "content": "State Disability Plan",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique disability plan defined by state. This plan applies only to specific states",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GA",
+        "content": "Free Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GB",
+        "content": "Coupon Related",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GC",
+        "content": "Market Development Fund Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GD",
+        "content": "Samples",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GE",
+        "content": "Slotting Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GF",
+        "content": "Invalid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GG",
+        "content": "Unsalable Merchandise",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GH",
+        "content": "Billback Allowance Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GJ",
+        "content": "Unsalable Payments Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GK",
+        "content": "Split Commission Deduction - Basis Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GL",
+        "content": "Unresolved Customer Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GM",
+        "content": "Split Commissions Deduction - Commission Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GN",
+        "content": "General Advance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GO",
+        "content": "Graduate Medical Education Passthru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Guarantee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H1",
+        "content": "Information Forthcoming",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Awaiting paper correspondence with associated details",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H2",
+        "content": "Payment Previously Sent",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Payee received compensation at a prior time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H3",
+        "content": "Loan Paid in Full",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Mortgage company no longer has interest in property loan is paid-up",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H4",
+        "content": "Bill Insured",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Non-escrowed policy, collect premium directly from policyholder",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H5",
+        "content": "Loan Service Released",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Mortgage companies, servicing rights to a loan were sold to another company; therefore the mortgage company no longer has an interest in the property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H6",
+        "content": "Partial Payment Remitted",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total compensation was not sent",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H7",
+        "content": "Payment Forthcoming",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Total compensation will sent in the future",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H8",
+        "content": "Bill Mortgagee",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The mortgage company is informing the insurance company that they are escrowing for a policy that the insurance company indicated as nonescrow",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "H9",
+        "content": "Coverage Summary Needed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The mortgage company is informing the insurance company that coverage information was not provided with the renewal notification",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HA",
+        "content": "Change to House Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HB",
+        "content": "Medical Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Indemnity Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Expense Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HE",
+        "content": "Comprehensive Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HF",
+        "content": "Collision Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HG",
+        "content": "Bodily Injury Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HI",
+        "content": "Property Damage Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "Hemophilia Clotting Factor Supplement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Invoice Amount Does Not Match Account Analysis Statement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Interest Charge-Rate Reduced to New York Prime Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IE",
+        "content": "Interest Charge - Rate Reduced to Earnings Credit Rate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IF",
+        "content": "Insufficient Funds",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IL",
+        "content": "Interest Charge-Rate Reduced to London Inter-bank Offer Rate (LIBOR)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Inventory Policy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IP",
+        "content": "Incentive Premium Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IR",
+        "content": "Internal Revenue Service Withholding",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "Interim Settlement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J1",
+        "content": "Nonreimbursable",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J2",
+        "content": "Transportation Discrepancy Report (TDR) Submitted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J3",
+        "content": "Promised Adjustment Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J4",
+        "content": "Deficiency Report Authorized Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J5",
+        "content": "Duplicate Summary Billing (Same Bill Number)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J6",
+        "content": "Duplicate Summary Billing (Different Bill Number)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J7",
+        "content": "Duplicate Summary Billing (Second Billing)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J8",
+        "content": "Unable to Process",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J9",
+        "content": "Noninterfund Bill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JE",
+        "content": "Journal Entry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A financial entry that does not reflect the issuance of a payment or receipt of a voucher",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K1",
+        "content": "Other Coverage Placed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An indication that the insured has obtained permanent insurance from a firm other than the one that is currently billing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K2",
+        "content": "Invalid Policy Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The lender was not able to identify policy for which a notification was received",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "K3",
+        "content": "Renewal Not Received",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The lender is informing the insurance company that they have a loan with an expiring policy for which a renewal notification was not received",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L1",
+        "content": "Audit",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An itemized charge has been adjusted to this amount due to a pre-audit being performed; that audit identified a variance between the amount authorized by the receiver of that goods/service and the amount charged by the provider of the goods/service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L2",
+        "content": "Discount",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The dollar value of the discount applied which reduces the payment amount due the payee",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L3",
+        "content": "Penalty",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The dollar value of the penalty assessed a business entity for a past due debt",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L4",
+        "content": "Administrative Fees",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The dollar value of the administrative fee assessed a business entity for handling a debt",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L5",
+        "content": "Interest Due",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The dollar value of interest assessed a business entity for a past due debt",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L6",
+        "content": "Interest Owed",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The dollar value of interest owed a business entity for a past due payment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L7",
+        "content": "Miscellaneous Deductions",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A deduction taken from the amount due a business entity for which not specific reason code exists; this code must be accompanied by a free-form explanation of the deduction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L8",
+        "content": "Miscellaneous Credits",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An amount that increases the payment due a business entity for which no specific reason code exists; this code must be accompanied by a free-form explanation of the credit",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "L9",
+        "content": "Military Distribution Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Loans against Future Compensations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "Levy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LF",
+        "content": "Lawyer or Claimant Attorney Fees",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Ledger Overdraft Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Late Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Lump Sum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M1",
+        "content": "Advertising - Unidentified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M2",
+        "content": "Commissions Deductions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M3",
+        "content": "Gift Certificates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M4",
+        "content": "Salary Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Marketing Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Pickup Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Miscellaneous Costs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Incorrect Purchase Order Number on Bill of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Purchase Order Number Not on Bill of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Multiple Purchase Order Numbers on Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MG",
+        "content": "Purchase Order Number Incorrect on Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Purchase Order Number Not on Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Transfer or Debit Balance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MJ",
+        "content": "Truckload Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Warehouse Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Maximum Allowable Levy Exceeded",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Incorrect Product ID on Cartons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Incorrect Purchase Order Number on Carton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "No Product ID on Cartons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "No Purchase Order Number on Carton",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MQ",
+        "content": "Storage Charges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MR",
+        "content": "Manufacturer to Retail Bill-Back Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MV",
+        "content": "Miscellaneous Event",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N1",
+        "content": "Second Injury Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N2",
+        "content": "Future Credit Amount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N3",
+        "content": "Vocational Rehabilitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N4",
+        "content": "Uninsured Employer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N5",
+        "content": "Silicosis, Dust Diseases, and Logging Industry Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N6",
+        "content": "Vocationally Handicapped Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N7",
+        "content": "Non-designated Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "Cash Receipt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NB",
+        "content": "Non-Billable",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "Negative Charge",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transfer of Debt to Higher Level Agency",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ND",
+        "content": "Royalty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NL",
+        "content": "New Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NO",
+        "content": "New Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "New Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NR",
+        "content": "Negative Repayment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transfer of Debt to Lower Level Agency",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OA",
+        "content": "Organ Acquisition Passthru",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OB",
+        "content": "Offset for Affiliated Providers",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Overstock Condition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OL",
+        "content": "Court Ordered Lien",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OP",
+        "content": "Order Policy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OT",
+        "content": "Other Trading-Partner Specific Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P1",
+        "content": "Price Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P2",
+        "content": "Product Changeover",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P3",
+        "content": "Production Issue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Picture Advance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Materials",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Amendment of Limits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Paid to Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Employment Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Payment First",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Carrier Filed Limitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Commissions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Periodic Interim Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PJ",
+        "content": "Intercompany Sale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Lodging",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Payment Final",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Previous Month's Earnings Credit Carried Forward",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PN",
+        "content": "Meals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Federal Deposit Insurance Corporation (FDIC) Premium Overcharge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Quebec Pension Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PQ",
+        "content": "Overtime",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Prior Film Rental Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Product Exclusion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Severance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "Special",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "State Limitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PX",
+        "content": "Store Certificates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PY",
+        "content": "Tips",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PZ",
+        "content": "Equipment Rental",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R1",
+        "content": "Returned Deposited Item Price Incorrect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R2",
+        "content": "Returned Deposited Item Volume Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R3",
+        "content": "Returned Deposited Item Notification Volume Error",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R4",
+        "content": "Reduced Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R5",
+        "content": "Revised Plan (Re-plan)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R6",
+        "content": "Revised Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Retro-activity Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Agreed Freight Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Authorized Air Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Receiving Discrepancy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Return on Equity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Commission Discrepancy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Difference On Returns",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Early Shipment of Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Excessive Packing Materials",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJ",
+        "content": "Failure to Consolidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RK",
+        "content": "Freight on Returns Inbound Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Freight on Returns Outbound Only",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Returned Material",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Handling Charge for Item Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RO",
+        "content": "Handling Charge for Non Receipt of Goods",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Handling Charge for Late Advance Ship Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Handling Charge for Samples Not Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RR",
+        "content": "Handling Charge for Unreadable Advance Ship Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Incorrect Packing Assortment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "In-store Decoration Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RV",
+        "content": "Label Placement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Margin Contribution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RX",
+        "content": "Mark Down Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RY",
+        "content": "Multiple Shipment Penalty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RZ",
+        "content": "Opening Order Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Paper Invoice Missing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Service Cancelled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Screening Deduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Paper Packing Slip Missing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SF",
+        "content": "Shipping and Freight Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Pickup Charge or Advanced Charges",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Presentation of Merchandise Not As Specified",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "Purchaser Supplied Raw Material",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Returns Freight Discrepancy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SK",
+        "content": "Salary Discrepancy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Student Loan Repayment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "Shipped Past Purchase Order Cancellation Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Should Be Shipped Collect, But Was Shipped Prepaid",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Should be Shipped Prepaid, But Was Shipped Collect",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Sales Promotion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Store Contest Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Trade Discount",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Unauthorized Air Shipment-Chargeback is the Difference Between Air and Ground",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SU",
+        "content": "Unauthorized Air Shipment-Partial Freight Chargeback",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Unauthorized Air Shipment-Full Freight Chargeback",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Unauthorized or Incorrect Carrier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SX",
+        "content": "Volume Break Chargeback",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SY",
+        "content": "Weight Break Chargeback",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Theatre Advance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Total Deductions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Transportation Issue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Third Party Liability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UB",
+        "content": "Uncollected Balance Charge Reversed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UL",
+        "content": "Unable to Locate Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VC",
+        "content": "Value Date Incorrect for Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VD",
+        "content": "Value Date Incorrect for Debit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VO",
+        "content": "Void",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W6",
+        "content": "Safety Violations",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W8",
+        "content": "Intoxication",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W9",
+        "content": "Noncooperation: Rehabilitation, Training, Education, Medical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WA",
+        "content": "Actual Reduced Earnings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WB",
+        "content": "Regular Wage Minus Disability Benefit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WC",
+        "content": "Subrogation Recovery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WE",
+        "content": "Weather-related Event",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WH",
+        "content": "Payment Partial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WO",
+        "content": "Overpayment Recovery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WR",
+        "content": "Deemed Reduced Earnings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WS",
+        "content": "Special Fund Recovery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WT",
+        "content": "Deductibles Recovery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WU",
+        "content": "Unspecified Recovery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WW",
+        "content": "Overpayment Credit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WX",
+        "content": "Cost of Living",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WY",
+        "content": "Continuous Disability Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WZ",
+        "content": "Illegally Employed Minor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XA",
+        "content": "Age 65 Reduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XB",
+        "content": "Appeal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XC",
+        "content": "Advance Reimbursement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XD",
+        "content": "Individual Payment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XE",
+        "content": "Employer Credit",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Employer paid benefits in excess of covered weekly benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "XF",
+        "content": "Outlier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Add-on payment for hospital services to reimburse extraordinary costs",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 481
+  },
+  "appearsInSegments": [
+    {
+      "id": "AD1",
+      "name": "Adjustment Amount"
+    },
+    {
+      "id": "ADX",
+      "name": "Adjustment"
+    },
+    {
+      "id": "CDD",
+      "name": "Credit/Debit Adjustment Detail"
+    },
+    {
+      "id": "CFI",
+      "name": "Compensation Financial Information"
+    },
+    {
+      "id": "FCL",
+      "name": "Foreclosure"
+    },
+    {
+      "id": "FST",
+      "name": "Forecast Schedule"
+    },
+    {
+      "id": "RMR",
+      "name": "Remittance Advice Accounts Receivable Open Item Reference"
+    },
+    {
+      "id": "RMT",
+      "name": "Remittance Advice"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "426",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=426&title=Adjustment+Reason+Code&signature=2d3b8eba3e9d2eb367247924e6c4d49416143e9cfcbc31e431f7208cb7bb56ef",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

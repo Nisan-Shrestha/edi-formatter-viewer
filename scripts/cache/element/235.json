@@ -1,0 +1,3483 @@
+{
+  "elt": {
+    "data_element_number": "235",
+    "data_element_name": "Product/Service ID Qualifier",
+    "data_element_type": "ID",
+    "definition": "Code identifying the type/source of the descriptive number used in Product/Service ID (234)",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "00",
+        "content": "Credit Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Plant Equipment Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier is a plant equipment number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A2",
+        "content": "Department of Defense Identification Code (DoDIC)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Qualifies a code that uniquely identifies a type of explosive or ammunition",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A3",
+        "content": "Locally Assigned Control Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier is a locally assigned control number used to catalog and manage material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A4",
+        "content": "Subsistence Identification Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier is a brand-name resale subsistence item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A5",
+        "content": "Application State or Province",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A6",
+        "content": "Document Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier subclassifies the intended use of the transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A7",
+        "content": "Subline Item Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A further subdivision of a contract or exhibit line item that identifies a specific part of that contract or exhibit line item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A8",
+        "content": "Exhibit Line Item Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The line item of a document referenced in and appended to a procurement instrument which establishes a delivery requirement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AA",
+        "content": "Assembly Level Code, Vehicle Maintenance Reporting Standards (VMRS) 2000 Code Key 32",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Assembly within the vehicle system that contains the causal component",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AB",
+        "content": "Assembly",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Aggregation Code (Used to Consolidate Part Families)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "American Dental Association Codes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "This association's membership consists of U.S. dentists. It sets standards for the dental profession",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AE",
+        "content": "Serial Item and Contribution Identifier (Defined in ANSI 239.56)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Front Axle Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Age",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The period during which, after distillation and before bottling, distilled spirits have been stored in oak containers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AH",
+        "content": "Billboards Commercial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Alternate ISBN",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Piggyback Commercial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Refined Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Axle Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Allocation Methodology Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Asset Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Component Level Code, Vehicle Maintenance Reporting Standards (VMRS) 2000 Code Key 33",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Casual component within the vehicle assembly",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AQ",
+        "content": "Appraisal Product Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "ARINC Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Rear Axle Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Assortability Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "Appraisal Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Additional Product Identification Assigned by the Manufacturer",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "EAN.UCC (EAN International .Uniform Code Council) Application Identifier 240",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AW",
+        "content": "Well Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AX",
+        "content": "Assembly Lot Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A serialization number identifying good's manufacturing location",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AY",
+        "content": "System Level Code, Vehicle Maintenance Reporting Standards (VMRS) 2000 Code Key 31",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "System within the vehicle that contains the casual assembly",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AZ",
+        "content": "Axle Ratio",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B1",
+        "content": "Volume Set",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B2",
+        "content": "Library of Congress Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B3",
+        "content": "Edition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B4",
+        "content": "Binding Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B5",
+        "content": "Title Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B6",
+        "content": "Author Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B7",
+        "content": "Publisher Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B8",
+        "content": "Batch Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B9",
+        "content": "Front Axle Driven Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Bale Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BB",
+        "content": "Print Color Standard Reference",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Customer decides after trial run of a print on a pre-dyed fabric a point of reference for the shade of the print color, light or darkness of the print; this reference then becomes a standard for the finisher to go by - as a customer orders fabric this code is used to identify to finisher the shade of the print on the fabric",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BC",
+        "content": "Supplier Brand Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Buyer Ground Shade Identifier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "For each color there are various degrees of the color red for instance has degrees chinese red, fire engine red, etc; to each degree a symbol called ground shade is established by both the buyer and seller; to the buyer it might be fire engine red, whereas to the seller the same classification might have a different symbol; need to identify both in a purchase order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BE",
+        "content": "Buyer's Engineering Change Level Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "Vendor Ground Shade Identifier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "For each color there are various degrees of the color red for instance has degrees chinese red, fire engine red, etc; to each degree a symbol called ground shade is established by both the buyer and seller; to the buyer it might be fire engine red, whereas to the seller the same classification might have a different symbol; need to identify both in a purchase order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BG",
+        "content": "Ground Shade Standard Reference",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Buyer established shade reference at time first lot was dyed; this refers seller (dyer) back to a previous lot to match the shade",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BH",
+        "content": "Finish/Hand Standard Reference",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Fabrics can be finished in many types of finish: water repellent, Scotch Guard, etc.; within each finish a mill can create a degree of softness or hardness depending on how fabric should feel to the customer; this degree is assigned a reference number for reordering purposes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BI",
+        "content": "Rear Axle Rear Non Driven Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "Application Completion Method",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "Backing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Brand/Label",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BM",
+        "content": "Beam Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "Bar-Coded Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "Buyers Color",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Buyer's Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BQ",
+        "content": "Benefit ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BR",
+        "content": "Compensation Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Bill Subgroup Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BT",
+        "content": "Volume Type Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BU",
+        "content": "Bus Body Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BV",
+        "content": "Beverage Common Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Compensation Allocation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BX",
+        "content": "Bill Credit Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BY",
+        "content": "Concept Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZ",
+        "content": "Coverage Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Channel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Connector Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C3",
+        "content": "Classification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C4",
+        "content": "Configuration Item Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C5",
+        "content": "Insurance Plan Description Characteristics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C6",
+        "content": "Asset Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C7",
+        "content": "Asset Category",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A description of the scope of investment assets",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "C8",
+        "content": "Fund Sub-Advisor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C9",
+        "content": "Dun & Bradstreet Standard Product and Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Case",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Buyer's Catalog Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Compatible Cut Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Motor Vehicle-Line Designator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Class of Contract Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CF",
+        "content": "Chassis Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Commodity Grouping",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CH",
+        "content": "Country of Origin Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Common Language Equipment Identifier (CLEI)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CJ",
+        "content": "Current Procedural Terminology (CPT) Codes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Published by the AMA. It is a listing of descriptive terms and identifying codes for reporting medical services and procedures performed by physicians; the uniform language accurately designates medical, surgical, and diagnostic services, and thereby provides reliable communications among physicians, patients, and payers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CK",
+        "content": "Candidate Oil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Color",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "National Retail Federation Color Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Commodity Name",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Chemical Abstract Service (CAS) Registry Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Carry-over Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Equipment Code per COPAS standard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Contract Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Service code per COPAS standard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Continuation (ID Number Spans Multiple Product ID Data Elements)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Cut Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CV",
+        "content": "Customer Provided Equipment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The termination equipment being used will be provided by the customer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CW",
+        "content": "Contract Activity Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CX",
+        "content": "Completion Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CY",
+        "content": "Customer Company Registry Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZ",
+        "content": "Country from which Procured",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Country from which the item was obtained",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "D1",
+        "content": "Underwriting Method of Direct Writer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D2",
+        "content": "Medical Information Bureau (MIB) Authorization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D3",
+        "content": "Policy Form",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D4",
+        "content": "Plan Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D5",
+        "content": "Coverage Risk Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D6",
+        "content": "Medical Stop Loss Level Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D7",
+        "content": "Medical Stop Loss Coverage Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D8",
+        "content": "Medical Stop Loss Product Line Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Automobile Repair Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Distributor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Design Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Device Family",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Discount Grouping",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DH",
+        "content": "Transport4 Commodity Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Deposit Item Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Dye Lot Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Committee for Uniform Security Identification Procedure Number (CUSIP) Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DN",
+        "content": "Die Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "Dividend Use",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Discontinued Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DQ",
+        "content": "Event Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Drawing Revision Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Group ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Device Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DU",
+        "content": "Joint Life Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DV",
+        "content": "Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DW",
+        "content": "Nonforfeiture Option",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "International Classification of Diseases, 9th Revision, Clinical Modification (ICD-9-CM) - Diagnosis",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The International Classification of Diseases, 9th Revision, Clinical Modification (ICD-9-CM), Volumes I, II (diagnoses) and III (procedures), describes the classification of morbidity and mortality information for statistical purposes and for the indexing of healthcare records by diseases and procedures; this is a diagnosis code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DY",
+        "content": "Premium Rate Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DZ",
+        "content": "Diagnosis Code Pointer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E1",
+        "content": "Contract Change Authorization Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E2",
+        "content": "Fund Abbreviation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E3",
+        "content": "Fund Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E4",
+        "content": "Related Policy Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E5",
+        "content": "Tax Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E6",
+        "content": "Contract Transfer Reason Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "EAN-99 In-store Coupon Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Fuel Tank Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Engineering Change Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Engine Displacement Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Premium Use",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EF",
+        "content": "Exhibit Identifier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identification letter for an exhibit attached to a solicitation.",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EG",
+        "content": "Purpose of Insurance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Sales Presentation ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EI",
+        "content": "Expense Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EJ",
+        "content": "Service Feature ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EK",
+        "content": "Settlement/Payout Option",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EL",
+        "content": "Buyer's Subline Item Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A subset of a buyer's item number (e.g., the relationship of a contract subline item number to its corresponding contract line item number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EM",
+        "content": "Equipment Identification Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Product identification number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EN",
+        "content": "EAN/UCC - 13",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Data structure for the 13 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EO",
+        "content": "EAN/UCC - 8",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Data structure for the 8 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EP",
+        "content": "Buyer's End Product Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EQ",
+        "content": "Equipment Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Jurisdiction Specific Procedure and Supply Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ES",
+        "content": "Engine Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EU",
+        "content": "Skill Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Exchanged Part, Assembly or Product",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EZ",
+        "content": "Shift Worked",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F1",
+        "content": "Catalog Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier specifies a manufacturer's catalog that applies to an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F2",
+        "content": "Technical Order Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier specifies a technical order that applies to an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F3",
+        "content": "Technical Manual Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier specifies the technical manual listing the item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F4",
+        "content": "Series Identifier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An identification of equipment having the same basic design but not necessarily identical configurations (within the equipment model)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F5",
+        "content": "Obligation Authority Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier specifies the funding authority related to an expense or procurement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F6",
+        "content": "First Prior Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F7",
+        "content": "End-Item Description",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier describes an end-item associated with the use of the required material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F8",
+        "content": "Next Higher Used Assembly",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Item identifier describes the next higher assembly associated with the use of the required material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F9",
+        "content": "Former Publisher",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Failed Subassembly Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Form Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Coupon Family Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FD",
+        "content": "Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FE",
+        "content": "Feature",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FF",
+        "content": "Fifth Wheel Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FG",
+        "content": "Fund Manager",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FH",
+        "content": "Freddie Mac Affordable Lending Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Finish Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJ",
+        "content": "Fannie Mae Affordable Lending Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FK",
+        "content": "Freddie Mac Project Condominium Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Finish Lot Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FM",
+        "content": "Failed Subassembly Model Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FN",
+        "content": "Final Test Lot Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A serialization number identifying the final test event of goods",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FP",
+        "content": "Fabric Pieces Per Roll",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FQ",
+        "content": "Fannie Mae Project Condominium Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Front Axle, Rear",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FS",
+        "content": "National Stock Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Federal Supply Classification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FU",
+        "content": "National Alcohol Beverage Control Association (NABCA) Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FV",
+        "content": "Drug Identification Number (DIN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FW",
+        "content": "New Microcode",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Microcode: 1) One or more microinstructions, 2) A code, representing the instructions of an instruction set, that is implemented in a part of storage that is not program-addressable",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FX",
+        "content": "Federal Supply Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GA",
+        "content": "Gathering",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GC",
+        "content": "Grade Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GD",
+        "content": "Grain Direction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GE",
+        "content": "Generic Name Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GI",
+        "content": "Graphics Industry Bar Code (GIBC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GK",
+        "content": "Glider Kit",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "In the automotive industry a \"glider kit\" is the term for an incomplete vehicle with a vehicle identification number assigned and is typically manufactured without an engine, transmission, driveline, or rear axle(s); often the glider kit is used as the replacement shell for a vehicle involved in an accident",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GM",
+        "content": "General Services Administration (GSA) Special Item Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GN",
+        "content": "Grade Name",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GQ",
+        "content": "Group Qualifier Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "Gear Ratio",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GS",
+        "content": "General Specification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GU",
+        "content": "Volume Usage Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HC",
+        "content": "Health Care Financing Administration Common Procedural Coding System (HCPCS) Codes",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "HCFA coding scheme to group procedure(s) performed on an outpatient basis for payment to hospital under Medicare; primarily used for ambulatory surgical and other diagnostic departments",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HD",
+        "content": "International Harmonized Commodity Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "For customs authority purposes, the class and description of a subject part or material item per harmonized agreements on tariff commodity codes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HI",
+        "content": "HIBC (Health Care Industry Bar Code) Supplier Labeling Standard Primary Data Message",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The primary data message consists of the LIC (Labeler Identification Code), product catalog number, and unit-of-measure identifier",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HN",
+        "content": "Heat Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HP",
+        "content": "Health Insurance Prospective Payment System (HIPPS) Skilled Nursing Facility Rate Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Information Media Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IB",
+        "content": "International Standard Book Number (ISBN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Interior Color Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "International Classification of Diseases, 9th Revision, Clinical Modification (ICD-9-CM) - Procedure",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The International Classification of Diseases, 9th Revision, Clinical Modification (ICD-9-CM), Volumes I, II (diagnoses) and III (procedures), describes the classification of morbidity and mortality information for statistical purposes and for the indexing of healthcare records by diseases and procedures; this is a procedure code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IE",
+        "content": "Insurer's Fund Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IF",
+        "content": "Investment Fund Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IG",
+        "content": "Ignition Key Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "II",
+        "content": "Commodity Item Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Imprint (Trademark Code of Subsidiary)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Buyer's Item Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IQ",
+        "content": "IRS Qualification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IR",
+        "content": "Ingredient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "International Standard Serial Number (ISSN)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Buyer's Style Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IV",
+        "content": "Home Infusion EDI Coalition (HIEC) Product/Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IW",
+        "content": "Interchangeability Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Air Transport Association code specifying the interchangeability level among components",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IZ",
+        "content": "Buyer's Size Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JA",
+        "content": "Anniversary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JB",
+        "content": "Commission Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JC",
+        "content": "Commission Year",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JD",
+        "content": "Contribution Year",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JN",
+        "content": "Job Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JP",
+        "content": "Package Type Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Packaging method used for manufacturer product",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JS",
+        "content": "Job Sequence Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KA",
+        "content": "Engineering Data List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KB",
+        "content": "Data Category Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KD",
+        "content": "Replacement National Stock Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Military Standard",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KF",
+        "content": "Item Type Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KG",
+        "content": "Time Compliant Technical Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Cognizance Symbol",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KJ",
+        "content": "Material Control Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KK",
+        "content": "Special Material Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Item Management Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Shelf-Life Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KN",
+        "content": "Shelf-Life Action Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KP",
+        "content": "Kanban Plan Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L1",
+        "content": "Program Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L2",
+        "content": "Topic Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L3",
+        "content": "Subtopic Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L4",
+        "content": "Life/Annuity Service Features",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L5",
+        "content": "Line of Authority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L6",
+        "content": "Lube, Synthetic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Labor Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LB",
+        "content": "Logical Observation Identifier Names and Codes (LOINC) Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Laboratory Test Condition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LD",
+        "content": "SNOMED, Systematized Nomenclature of Medicine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LG",
+        "content": "Lift Gate Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LM",
+        "content": "Lottery Game Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Lottery Pack/Book Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Life/Annuity Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LR",
+        "content": "Lease Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Load Sequence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Lot Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LU",
+        "content": "Lot Pricing Unit Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Machine Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Measurement Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Mortgage Credit Data Order Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Method of Delivery Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Market Program Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MF",
+        "content": "Manufacturer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MG",
+        "content": "Manufacturer's Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MH",
+        "content": "Medication Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Mortgage Insurance Product Code or Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MJ",
+        "content": "Manual Transmission Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Front Axle Non Driven Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Motor Equipment Manufacturing Association (MEMA) Product Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Model Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Movement Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MP",
+        "content": "Mortgage Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MQ",
+        "content": "Mortgage Underwriting Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MR",
+        "content": "Maintenance Index Page Reference Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Military Specification (MILSPEC) Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MT",
+        "content": "Major Product/Material/Machine Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MU",
+        "content": "Authorized Parts List Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MV",
+        "content": "Equipment Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MW",
+        "content": "Equipment Hierarchical Sequence Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MX",
+        "content": "Repair Induction Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N1",
+        "content": "National Drug Code in 4-4-2 Format",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "4-digit manufacturer ID, 4-digit product ID, 2-digit trade package size",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N2",
+        "content": "National Drug Code in 5-3-2 Format",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "5-digit manufacturer ID, 3-digit product ID, 2-digit trade package size",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N3",
+        "content": "National Drug Code in 5-4-1 Format",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "5-digit manufacturer ID, 4-digit product ID, 1-digit trade package size",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N4",
+        "content": "National Drug Code in 5-4-2 Format",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "5-digit manufacturer ID, 4-digit product ID, 2-digit trade package size",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N5",
+        "content": "National Health Related Item Code in 5-5 Format",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N6",
+        "content": "National Health Related Item Code in 4-6 Format",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "National Drug Code (NDC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NE",
+        "content": "Yarn Count - English",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies that the spun yarn number is expressed in English units",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NG",
+        "content": "National Glass Association (NAGS) Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NH",
+        "content": "National Health Related Item Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NM",
+        "content": "Yarn Count - Metric",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies that the spun yarn number is expressed in Metric units",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NR",
+        "content": "Non-resaleable item (excluding deposit) number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NU",
+        "content": "National Uniform Billing Committee (NUBC) UB92 Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NW",
+        "content": "New Replacement Part or Assembly Defective",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NZ",
+        "content": "Combined NCCMA/Bank Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O0",
+        "content": "Old UCC-12",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the old identifier used in the life cycle of an item\n\nData structure for the 12 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "O7",
+        "content": "Old EAN/UCC-13",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the old identifier used in the life cycle of an item\n\nData structure for the 13 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "O8",
+        "content": "Old EAN/UCC-14",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the old identifier used in the life cycle of an item\n\nData structure for the 14 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "O9",
+        "content": "Old Vendor's (Seller's) Item Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the old identifier used in the life cycle of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OA",
+        "content": "Old U.P.C./EAN Case Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OB",
+        "content": "Old U.P.C./EAN Multipack Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Old U.P.C./EAN Consumer Package Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OD",
+        "content": "Old U.P.C./EAN Module Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OE",
+        "content": "Original Equipment Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OF",
+        "content": "Old Common Language Equipment Identifier (CLEI) Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Old Common Language Equipment Identifier (CLEI) codes are distinctive codes that provide a standard method of identifying telecommunications equipment or products in a uniform feature-oriented language",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OG",
+        "content": "Old Microcode",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Microcode: 1) One or more microinstructions, 2) A code, representing the instructions of an instruction set, that is implemented in a part of storage that is not program-addressable",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OH",
+        "content": "Opposite-Hand Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OI",
+        "content": "Optical Industry Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OL",
+        "content": "Optical Cable Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ON",
+        "content": "Customer Order Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OO",
+        "content": "Outside Production Operation Sheet Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The specific engineering level or release to be used for the manufacture of the material being procured",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OP",
+        "content": "Obsolete Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OR",
+        "content": "Offer Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OT",
+        "content": "Internal Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OU",
+        "content": "Original Unit of Issue",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P1",
+        "content": "Petroleum Accountants Society of Canada Operating and Maintenance Code - Goods and Services Tax Not Applicable",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P2",
+        "content": "Petroleum Accountants Society of Canada Capital Expenditure Code - Goods and Services Tax Not Applicable",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P3",
+        "content": "Petroleum Accountants Society of Canada Tubular Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P4",
+        "content": "Petroleum Accountants Society of Canada Non-Tubular Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P5",
+        "content": "Material Discharge Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number identifying the point where material is discharged",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "P6",
+        "content": "Pump, Fire",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P7",
+        "content": "Previous Carrier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P8",
+        "content": "Retail Price Look Up Number (PLU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P9",
+        "content": "Ply",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of single yarns twisted together to form a plied yarn",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PA",
+        "content": "Pattern Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Petroleum Accountants Society of Canada Operating and Maintenance Code - Goods and Services Tax Forwarded",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Prime Contractor Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Part Number Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Pieces in Roll",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PF",
+        "content": "Petroleum Accountants Society of Canada Capital Expenditure Code - Goods and Services Tax Forwarded",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Packaging Specification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Property and Casualty Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Purchaser's Item Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PJ",
+        "content": "Product Date Code (A code indicating the period during which a product was manufactured.)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Packaging Drawing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Purchaser's Order Line Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Number of Positions on Machine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PN",
+        "content": "Company Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Purchase Order Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Air Transportation Association Proprietary Rights Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Primary procurement source for the subject part number and the relationship of proprietary rights to the originator of the data",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PQ",
+        "content": "Product ID Attribute Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Process Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Position",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Print or Drawing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "Part Reference Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Often on a part or subassembly drawing there is a reference number shown that is not a part number but may refer to a set of notes for use in fabrication, assembly, or in repairing the item; it may refer to a physical location within the product, such as location of a particular part on a truck engine, or to a reference to a circuit location on an electronic assembly",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PV",
+        "content": "Advertising Package Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Part Drawing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PX",
+        "content": "Secondary Ply",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of plied yarns twisted together to form a thick strand yarn, also known as cabling",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PY",
+        "content": "Operator Assigned Property Identification",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned by the operator to the physical property where the drilling is conducted; the number is used to identify the product or service for which the joint partner is being billed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PZ",
+        "content": "Product Change Notice Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R0",
+        "content": "Replacement UCC-12",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the replacement identifier in the life cycle of an item\n\nData structure for the 12 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R1",
+        "content": "Replacement Subassembly Model Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R2",
+        "content": "Replacement Subassembly Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R3",
+        "content": "Rear Axle, Middle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R4",
+        "content": "Rear Axle, Pusher",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R5",
+        "content": "Rear Axle, Tag",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R6",
+        "content": "Rear Axle, Extended Tag",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R7",
+        "content": "Replacement EAN/UCC-13",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the replacement identifier in the life cycle of an item\n\nData structure for the 13 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R8",
+        "content": "Replacement EAN/UCC-14",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the replacement identifier in the life cycle of an item\n\nData structure for the 14 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "R9",
+        "content": "Replacement Vendor's (Seller's) Item Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code used to identify the replacement identifier in the life cycle of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RA",
+        "content": "Return Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "National Uniform Billing Committee (NUBC) UB82 Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Returnable Container Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Reel Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Reefer Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Repair From Product Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies a broken product that is to be used in a repair process to create a new product with different attributes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RG",
+        "content": "Reference Oil",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Radiator Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Rear Axle Front Rear Driven Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJ",
+        "content": "Rear Axle Rear Driven Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RK",
+        "content": "Rack Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Rate Detail Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Related Model Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RN",
+        "content": "Release Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RO",
+        "content": "Roll Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Replaced Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Automobile Rental Charge Item Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RR",
+        "content": "Replacement Product Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Set Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Reel Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Run Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RV",
+        "content": "Repair Tag Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Relative Value Units",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RY",
+        "content": "Record Keeping or Model Year",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RZ",
+        "content": "Related Model Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S1",
+        "content": "Shipper's Item Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S2",
+        "content": "Second Prior Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S3",
+        "content": "Phase",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S4",
+        "content": "Laboratory Sample Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S5",
+        "content": "State Sample Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S6",
+        "content": "Previous Sample Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S7",
+        "content": "Source of Deposit Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S8",
+        "content": "Source of Lead Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Schematic Diagram Reference Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Submission Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A sequential number indicating the number of times a lot has been submitted for a certain test event",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SC",
+        "content": "Seller's Date Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "Supplier Company Registry Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Section Print Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SF",
+        "content": "Surface Finish",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Seat Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Service Requested",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A numeric or alphanumeric code from a list of services available to the customer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SI",
+        "content": "Standard Industrial Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Religious Retail Non-book Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SK",
+        "content": "Stock Keeping Unit (SKU)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Seller's Lot Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SM",
+        "content": "National Retail Federation Size Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "System Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Superseded Purchase Order Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "When moving material from one customer to another, the material is being taken off of the Superseded P.O. and put on a new purchase order number; this will allow tracking of the material to the original P.O. Number when the superseded purchase order number is used to specifically identify the item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SQ",
+        "content": "Roll Sequence Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Substitute Product Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Superseded Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Style Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SU",
+        "content": "Side Up/Side Down",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SV",
+        "content": "Service Rendered",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Stock Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SX",
+        "content": "Sleeper Box Key Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SY",
+        "content": "Sleeper Box Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SZ",
+        "content": "Vendor Alphanumeric Size Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T2",
+        "content": "Tex",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A system of numbering yarns of all types of fibers; extensively used outside the U.S. for classification of exports",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "T3",
+        "content": "Third Prior Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Pipeline Transaction Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TB",
+        "content": "Association for Financial Professionals Service Code and Bank Service Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Six-digit Association for Financial Professionals (AFP) Service Code and a proprietary code assigned by the vendor",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TC",
+        "content": "Telecommunications Circuit ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Treatment Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Association for Financial Professionals Service Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Six-digit Association for Financial Professionals (AFP) Service Code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TF",
+        "content": "The Air Cargo Tariff (TACT) Commodity Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Automatic Transmission Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TH",
+        "content": "Transfer Case Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Trade In Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJ",
+        "content": "Auxiliary Transmission Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TK",
+        "content": "Transmission, Auxillary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Telephone Industry Manufacturer Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Railroad-Owned Unit Train Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Railroad Train Number composed of cars containing the same commodity with the same origin and destination",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TP",
+        "content": "Product Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Truck Body Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Transmission Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Type Selvage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Tested Material Identification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TV",
+        "content": "Line of Business",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TW",
+        "content": "Program Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Federal Aviation Administration (FAA) Service Bulletin Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The Federal Aviation Administration (FAA) Service Bulletin number which authorizes replacement of a subject part by the replacing part number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TY",
+        "content": "Telecommunications Industry Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TZ",
+        "content": "Program Description Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U2",
+        "content": "U.P.C. Shipping Container Code (1-2-5-5)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A 13-digit code that uniquely identifies the manufacturer's shipping unit, including the packaging indicator; the first digit is the packaging indicator, the next two digits are the number system characters, the next five digits are the manufacturer ID number, and the remaining five digits are the item code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "U3",
+        "content": "United Nations Common Coding System (UNCCS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U5",
+        "content": "Broker Price Opinion Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U6",
+        "content": "Real Estate Property Information Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UA",
+        "content": "U.P.C./EAN Case Code (2-5-5)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UB",
+        "content": "U.P.C./EAN Multipack Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UC",
+        "content": "Product Variant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UD",
+        "content": "U.P.C./EAN Consumer Package Code (2-5-5)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UE",
+        "content": "U.P.C./EAN Module Code (2-5-5)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UF",
+        "content": "User-Defined Shipping Container Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UG",
+        "content": "Drug U.P.C. Consumer Package Code (1-4-6-1)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A specific instance of the Univeral Product Code that uses a 4-digit manufacturer identifier code and a 6-digit product code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UH",
+        "content": "Drug U.P.C. Shipping Container Code (1-2-4-6-1)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A specific instance of the U.P.C. Shipping Container Code that uses a 4-digit manufacturer identifier code and a 6-digit product code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UI",
+        "content": "U.P.C. Consumer Package Code (1-5-5)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UJ",
+        "content": "U.P.C./EAN Coupon Code (2-5-5)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UK",
+        "content": "GTIN 14-digit Data Structure",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Data structure for the 14 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Item Number (GTIN)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UL",
+        "content": "U.P.C. Coupon Code (1-5-5-1)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UM",
+        "content": "Universal Vendor Marking, Short Code (UVM; U Line)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UN",
+        "content": "U.P.C. Case Code Number (1-1-5-5)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UO",
+        "content": "EAN.UCC Serial Shipping Container Code (SSCC)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A 20 digit number comprising Application Identifier (AI) '00' and SSCC",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UP",
+        "content": "UCC - 12",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Data structure for the 12 digit EAN.UCC (EAN International.Uniform Code Council) Global Trade Identification Number (GTIN). Also known as the Universal Product Code (U.P.C.)",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UQ",
+        "content": "United Nations (UN) Number (Dangerous Goods)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UR",
+        "content": "UCC/EAN-128 Coupon Extended Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "US",
+        "content": "Uniform Stock Symbol System Code Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Company-Owned Unit Train Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Company Train Number composed of cars containing the same commodity with the same origin and destination",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "UV",
+        "content": "Universal Vendor Marking, Long Code (UVM; R,P,M Lines)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UX",
+        "content": "Universal Product Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A unique identifier of a healthcare product",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VA",
+        "content": "Vendor's Style Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VB",
+        "content": "Vendor's Engineering Change Level Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VC",
+        "content": "Vendor's (Seller's) Catalog Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VE",
+        "content": "Vendor Color",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VI",
+        "content": "Vary Item Product Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VM",
+        "content": "Vehicle Maintenance Reporting Standards",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VN",
+        "content": "Vendor's (Seller's) Item Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VO",
+        "content": "Vendor's Order Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VP",
+        "content": "Vendor's (Seller's) Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VS",
+        "content": "Vendor's Supplemental Item Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VT",
+        "content": "Vintage",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The harvest year of the grapes that are part of the composition of a particular wine",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VU",
+        "content": "Vendor's Basic Unit Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VV",
+        "content": "Motor Vehicle ID Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VX",
+        "content": "Vendor's Specification Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W1",
+        "content": "End Item Serial Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The serial number assigned to the entire end-item assembly",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "W2",
+        "content": "Work Unit Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number assigned for type of work or service identification associated with the product",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "W5",
+        "content": "Reclamation Process",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Material must be reclaimed from a higher level system prior to release to Defense Reutilization and Marketing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "W6",
+        "content": "Woolen Run",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "U.S. system for numbering wool yarn using run process",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "W7",
+        "content": "Woolen Cut",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "U.S. system for numbering wool yarn using cut process",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WA",
+        "content": "Random Weight Aggregation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WB",
+        "content": "Car Class Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WC",
+        "content": "World Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WD",
+        "content": "Airline Flight Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WE",
+        "content": "Fare Basis Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WF",
+        "content": "Service Class Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WG",
+        "content": "Stop Over Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WJ",
+        "content": "Telecom Service Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WK",
+        "content": "Advanced Billing Concepts (ABC) Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WL",
+        "content": "Wafer Lot Identifier",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A serialization number identifying the manufacturer of integrated circuit wafers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WR",
+        "content": "Yarn Count Worsted",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "System for numbering spun yarn of long staple fibers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WS",
+        "content": "Wheel Chair Lift Serial Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XA",
+        "content": "Preferred Part Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XC",
+        "content": "Expendable Container Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XP",
+        "content": "Preferred National Stock Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XQ",
+        "content": "Preferred Manufacturer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XZ",
+        "content": "Contractor Establishment Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YP",
+        "content": "Publication Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZB",
+        "content": "Commercial and Government Entity (CAGE) Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A code that identifies a commercial contractor authorized to do business with the U.S. government",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZR",
+        "content": "Service Control Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 519
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACK",
+      "name": "Line Item Acknowledgment"
+    },
+    {
+      "id": "ADJ",
+      "name": "Adjustments to Balances or Services"
+    },
+    {
+      "id": "AM1",
+      "name": "Informational Values"
+    },
+    {
+      "id": "AXL",
+      "name": "Vehicle Axle Measurements"
+    },
+    {
+      "id": "BLI",
+      "name": "Basic Baseline Item Data"
+    },
+    {
+      "id": "CD2",
+      "name": "Multi-Valued Characteristics"
+    },
+    {
+      "id": "CR6",
+      "name": "Home Health Care Certification"
+    },
+    {
+      "id": "CRO",
+      "name": "Credit Report Order Details"
+    },
+    {
+      "id": "DLV",
+      "name": "Deliverable Information"
+    },
+    {
+      "id": "DSB",
+      "name": "Disability Information"
+    },
+    {
+      "id": "EMP",
+      "name": "Employer"
+    },
+    {
+      "id": "G17",
+      "name": "Item Detail - Invoice"
+    },
+    {
+      "id": "G19",
+      "name": "Line Item Detail - Quantity/Unit of Measure/Price Differences"
+    },
+    {
+      "id": "G21",
+      "name": "Product Information"
+    },
+    {
+      "id": "G28",
+      "name": "Line Item Numbers"
+    },
+    {
+      "id": "G39",
+      "name": "Item Characteristics - Vendor's Selling Unit"
+    },
+    {
+      "id": "G45",
+      "name": "Line Item Detail - Promotion"
+    },
+    {
+      "id": "G51",
+      "name": "Free Goods/Product Condition"
+    },
+    {
+      "id": "G54",
+      "name": "Module Description"
+    },
+    {
+      "id": "G55",
+      "name": "Item Characteristics - Consumer Unit"
+    },
+    {
+      "id": "G68",
+      "name": "Line Item Detail - Product"
+    },
+    {
+      "id": "G83",
+      "name": "Line Item Detail/Direct Store Delivery"
+    },
+    {
+      "id": "G89",
+      "name": "Line Item Detail - Adjustment"
+    },
+    {
+      "id": "HCP",
+      "name": "Health Care Pricing"
+    },
+    {
+      "id": "ID1",
+      "name": "Item Detail Dimensions"
+    },
+    {
+      "id": "ID3",
+      "name": "Dimensions Detail"
+    },
+    {
+      "id": "IT1",
+      "name": "Baseline Item Data (Invoice)"
+    },
+    {
+      "id": "IT8",
+      "name": "Conditions of Sale"
+    },
+    {
+      "id": "JID",
+      "name": "Equipment Detail"
+    },
+    {
+      "id": "JIL",
+      "name": "Line Item Detail for the Operating Expense Statement"
+    },
+    {
+      "id": "LAD",
+      "name": "Lading Detail"
+    },
+    {
+      "id": "LIC",
+      "name": "License Information"
+    },
+    {
+      "id": "LIN",
+      "name": "Item Identification"
+    },
+    {
+      "id": "MII",
+      "name": "Mortgage Insurance Information"
+    },
+    {
+      "id": "MNC",
+      "name": "Mortgage Note Characteristics"
+    },
+    {
+      "id": "PKL",
+      "name": "Multi-Pack Configuration"
+    },
+    {
+      "id": "PO1",
+      "name": "Baseline Item Data"
+    },
+    {
+      "id": "POC",
+      "name": "Line Item Change"
+    },
+    {
+      "id": "Q8",
+      "name": "Detail Delivery Exception Information"
+    },
+    {
+      "id": "RC",
+      "name": "Root Cause"
+    },
+    {
+      "id": "REP",
+      "name": "Repair Action"
+    },
+    {
+      "id": "SER",
+      "name": "Service Charges"
+    },
+    {
+      "id": "SII",
+      "name": "Sales Item Information"
+    },
+    {
+      "id": "SLN",
+      "name": "Subline Item Detail"
+    },
+    {
+      "id": "TIS",
+      "name": "Title Insurance Services"
+    },
+    {
+      "id": "UCS",
+      "name": "Underwriting Considerations"
+    },
+    {
+      "id": "W01",
+      "name": "Line Item Detail - Warehouse"
+    },
+    {
+      "id": "W04",
+      "name": "Item Detail Total"
+    },
+    {
+      "id": "W07",
+      "name": "Item Detail For Stock Receipt"
+    },
+    {
+      "id": "W12",
+      "name": "Warehouse Item Detail"
+    },
+    {
+      "id": "W19",
+      "name": "Warehouse Adjustment Item Detail"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "235",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=235&title=Product%2FService+ID+Qualifier&signature=eab7a3036cb28b3893b40d4a05318adeff7457fb4e61facc346e511625ff84cb",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

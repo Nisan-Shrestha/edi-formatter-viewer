@@ -1,0 +1,1784 @@
+{
+  "elt": {
+    "data_element_number": "143",
+    "data_element_name": "Transaction Set Identifier Code",
+    "data_element_type": "ID",
+    "definition": "Code uniquely identifying a Transaction Set",
+    "maximum_length": 3,
+    "minimum_length": 3,
+    "codes": [
+      {
+        "code_value": "100",
+        "content": "Insurance Plan Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "101",
+        "content": "Name and Address Lists",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "102",
+        "content": "Associated Data",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "103",
+        "content": "Abandoned Property Filings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "104",
+        "content": "Air Shipment Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "105",
+        "content": "Business Entity Filings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "106",
+        "content": "Motor Carrier Rate Proposal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "107",
+        "content": "Request for Motor Carrier Rate Proposal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "108",
+        "content": "Response to a Motor Carrier Rate Proposal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "109",
+        "content": "Vessel Content Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "110",
+        "content": "Air Freight Details and Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "111",
+        "content": "Individual Insurance Policy and Client Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "112",
+        "content": "Property Damage Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "113",
+        "content": "Election Campaign and Lobbyist Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "120",
+        "content": "Vehicle Shipping Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "121",
+        "content": "Vehicle Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "124",
+        "content": "Vehicle Damage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "125",
+        "content": "Multilevel Railcar Load Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "126",
+        "content": "Vehicle Application Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "127",
+        "content": "Vehicle Baying Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "128",
+        "content": "Dealer Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "129",
+        "content": "Vehicle Carrier Rate Update",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "130",
+        "content": "Student Educational Record (Transcript)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "131",
+        "content": "Student Educational Record (Transcript) Acknowledgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "132",
+        "content": "Human Resource Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "133",
+        "content": "Educational Institution Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "135",
+        "content": "Student Aid Origination Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "138",
+        "content": "Educational Testing and Prospect Request and Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "139",
+        "content": "Student Loan Guarantee Result",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "140",
+        "content": "Product Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "141",
+        "content": "Product Service Claim Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "142",
+        "content": "Product Service Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "143",
+        "content": "Product Service Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "144",
+        "content": "Student Loan Transfer and Status Verification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "146",
+        "content": "Request for Student Educational Record (Transcript)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "147",
+        "content": "Response to Request for Student Educational Record (Transcript)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "148",
+        "content": "Report of Injury, Illness or Incident",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "149",
+        "content": "Notice of Tax Adjustment or Assessment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "150",
+        "content": "Tax Rate Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "151",
+        "content": "Electronic Filing of Tax Return Data Acknowledgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "152",
+        "content": "Statistical Government Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "153",
+        "content": "Unemployment Insurance Tax Claim or Charge Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "154",
+        "content": "Secured Interest Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "155",
+        "content": "Business Credit Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "157",
+        "content": "Notice of Power of Attorney",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "158",
+        "content": "Tax Jurisdiction Sourcing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "159",
+        "content": "Motion Picture Booking Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "160",
+        "content": "Transportation Automatic Equipment Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "161",
+        "content": "Train Sheet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "163",
+        "content": "Transportation Appointment Schedule Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "170",
+        "content": "Revenue Receipts Statement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "175",
+        "content": "Court and Law Enforcement Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "176",
+        "content": "Court Submission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "179",
+        "content": "Environmental Compliance Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "180",
+        "content": "Return Merchandise Authorization and Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "185",
+        "content": "Royalty Regulatory Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "186",
+        "content": "Insurance Underwriting Requirements Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "187",
+        "content": "Premium Audit Request and Return",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "188",
+        "content": "Educational Course Inventory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "189",
+        "content": "Application for Admission to Educational Institutions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "190",
+        "content": "Student Enrollment Verification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "191",
+        "content": "Student Loan Pre-Claims and Claims",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "194",
+        "content": "Grant or Assistance Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "195",
+        "content": "Federal Communications Commission (FCC) License Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "196",
+        "content": "Contractor Cost Data Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "197",
+        "content": "Real Estate Title Evidence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "198",
+        "content": "Loan Verification Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "199",
+        "content": "Real Estate Settlement Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "200",
+        "content": "Mortgage Credit Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "201",
+        "content": "Residential Loan Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "202",
+        "content": "Secondary Mortgage Market Loan Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "203",
+        "content": "Secondary Mortgage Market Investor Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "204",
+        "content": "Motor Carrier Load Tender",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "205",
+        "content": "Mortgage Note",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "206",
+        "content": "Real Estate Inspection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "210",
+        "content": "Motor Carrier Freight Details and Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "211",
+        "content": "Motor Carrier Bill of Lading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "212",
+        "content": "Motor Carrier Delivery Trailer Manifest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "213",
+        "content": "Motor Carrier Shipment Status Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "214",
+        "content": "Transportation Carrier Shipment Status Message",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "215",
+        "content": "Motor Carrier Pickup Manifest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "216",
+        "content": "Motor Carrier Shipment Pickup Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "217",
+        "content": "Motor Carrier Loading and Route Guide",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "219",
+        "content": "Logistics Service Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "220",
+        "content": "Logistics Service Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "222",
+        "content": "Cartage Work Assignment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "223",
+        "content": "Consolidators Freight Bill and Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "224",
+        "content": "Motor Carrier Summary Freight Bill Manifest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "225",
+        "content": "Response to a Cartage Work Assignment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "227",
+        "content": "Trailer Usage Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "228",
+        "content": "Equipment Inspection Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "240",
+        "content": "Motor Carrier Package Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "242",
+        "content": "Data Status Tracking",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "244",
+        "content": "Product Source Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "245",
+        "content": "Real Estate Tax Service Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "248",
+        "content": "Account Assignment/Inquiry and Service/Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "249",
+        "content": "Animal Toxicological Data",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "250",
+        "content": "Purchase Order Shipment Management Document",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "251",
+        "content": "Pricing Support",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "252",
+        "content": "Insurance Producer Administration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "255",
+        "content": "Underwriting Information Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "256",
+        "content": "Periodic Compensation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "259",
+        "content": "Residential Mortgage Insurance Explanation of Benefits",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "260",
+        "content": "Application for Mortgage Insurance Benefits",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A claim filed for mortgage insurance benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "261",
+        "content": "Real Estate Information Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "262",
+        "content": "Real Estate Information Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "263",
+        "content": "Residential Mortgage Insurance Application Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "264",
+        "content": "Mortgage Loan Default Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "265",
+        "content": "Real Estate Title Insurance Services Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "266",
+        "content": "Mortgage or Property Record Change Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "267",
+        "content": "Individual Life, Annuity and Disability Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "268",
+        "content": "Annuity Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "269",
+        "content": "Health Care Benefit Coordination Verification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "270",
+        "content": "Eligibility, Coverage or Benefit Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "271",
+        "content": "Eligibility, Coverage or Benefit Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "272",
+        "content": "Property and Casualty Loss Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "273",
+        "content": "Insurance/Annuity Application Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "274",
+        "content": "Healthcare Provider Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "275",
+        "content": "Patient Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "276",
+        "content": "Health Care Claim Status Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "277",
+        "content": "Health Care Information Status Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "278",
+        "content": "Health Care Services Review Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "280",
+        "content": "Voter Registration Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "283",
+        "content": "Tax or Fee Exemption Certification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "284",
+        "content": "Commercial Vehicle Safety Reports",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "285",
+        "content": "Commercial Vehicle Safety and Credentials Information Exchange",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "286",
+        "content": "Commercial Vehicle Credentials",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "288",
+        "content": "Wage Determination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "290",
+        "content": "Cooperative Advertising Agreements",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "300",
+        "content": "Reservation (Booking Request) (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "301",
+        "content": "Confirmation (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "303",
+        "content": "Booking Cancellation (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "304",
+        "content": "Shipping Instructions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "309",
+        "content": "Customs Manifest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "310",
+        "content": "Freight Receipt and Invoice (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "311",
+        "content": "Canada Customs Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "312",
+        "content": "Arrival Notice (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "313",
+        "content": "Shipment Status Inquiry (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "315",
+        "content": "Status Details (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "317",
+        "content": "Delivery/Pickup Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "319",
+        "content": "Terminal Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "322",
+        "content": "Terminal Operations and Intermodal Ramp Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "323",
+        "content": "Vessel Schedule and Itinerary (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "324",
+        "content": "Vessel Stow Plan (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "325",
+        "content": "Consolidation of Goods In Container",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "326",
+        "content": "Consignment Summary List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "350",
+        "content": "Customs Status Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "352",
+        "content": "U.S. Customs Carrier General Order Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "353",
+        "content": "Customs Events Advisory Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "354",
+        "content": "U.S. Customs Automated Manifest Archive Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "355",
+        "content": "U.S. Customs Acceptance/Rejection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "356",
+        "content": "U.S. Customs Permit to Transfer Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "357",
+        "content": "U.S. Customs In-Bond Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "358",
+        "content": "Customs Consist Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "361",
+        "content": "Carrier Interchange Agreement (Ocean)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "362",
+        "content": "Cargo Insurance Advice of Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "404",
+        "content": "Rail Carrier Shipment Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "410",
+        "content": "Rail Carrier Freight Details and Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "412",
+        "content": "Trailer or Container Repair Billing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "414",
+        "content": "Rail Carhire Settlements",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "417",
+        "content": "Rail Carrier Waybill Interchange",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "418",
+        "content": "Rail Advance Interchange Consist",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "419",
+        "content": "Advance Car Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "420",
+        "content": "Car Handling Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "421",
+        "content": "Estimated Time of Arrival and Car Scheduling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "422",
+        "content": "Equipment Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "423",
+        "content": "Rail Industrial Switch List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "424",
+        "content": "Rail Carrier Services Settlement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "425",
+        "content": "Rail Waybill Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "426",
+        "content": "Rail Revenue Waybill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "429",
+        "content": "Railroad Retirement Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "431",
+        "content": "Railroad Station Master File",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "432",
+        "content": "Rail Deprescription",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "433",
+        "content": "Railroad Reciprocal Switch File",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "434",
+        "content": "Railroad Mark Register Update Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "435",
+        "content": "Standard Transportation Commodity Code Master",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "436",
+        "content": "Locomotive Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "437",
+        "content": "Railroad Junctions and Interchanges Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "440",
+        "content": "Shipment Weights",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "451",
+        "content": "Railroad Event Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "452",
+        "content": "Railroad Problem Log Inquiry or Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "453",
+        "content": "Railroad Service Commitment Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "455",
+        "content": "Railroad Parameter Trace Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "456",
+        "content": "Railroad Equipment Inquiry or Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "460",
+        "content": "Railroad Price Distribution Request or Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "463",
+        "content": "Rail Rate Reply",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "466",
+        "content": "Rate Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "468",
+        "content": "Rate Docket Journal Log",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "470",
+        "content": "Railroad Clearance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "475",
+        "content": "Rail Route File Maintenance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "485",
+        "content": "Ratemaking Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "486",
+        "content": "Rate Docket Expiration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "490",
+        "content": "Rate Group Definition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "492",
+        "content": "Miscellaneous Rates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "494",
+        "content": "Rail Scale Rates",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "500",
+        "content": "Medical Event Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "501",
+        "content": "Vendor Performance Review",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "503",
+        "content": "Pricing History",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "504",
+        "content": "Clauses and Provisions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "511",
+        "content": "Requisition",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for ordering equipment and material from a supply distribution system; this can also be used to inquire about, amend, or terminate the original order",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "517",
+        "content": "Material Obligation Validation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for verifying the continued need for open orders. Can also be used to confirm open order quantities and request reinstatement of previously cancelled open orders",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "521",
+        "content": "Income or Asset Offset",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "527",
+        "content": "Material Due-In and Receipt",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for reporting material dues-in, anticipated receipts, and receipts",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "536",
+        "content": "Logistics Reassignment",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for reporting information needed by a new manager when transferring inventory management responsibility between organizations",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "540",
+        "content": "Notice of Employment Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "561",
+        "content": "Contract Abstract",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A summary of the essential elements of a contract, sufficient to enable the contract administration process to commence",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "567",
+        "content": "Contract Completion Status",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Transaction set for reporting the administrative closure status of physically completed contracts",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "568",
+        "content": "Contract Payment Management Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "601",
+        "content": "U.S. Customs Export Shipment Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "602",
+        "content": "Transportation Services Tender",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "620",
+        "content": "Excavation Communication",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "625",
+        "content": "Well Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "650",
+        "content": "Maintenance Service Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "715",
+        "content": "Intermodal Group Loading Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "753",
+        "content": "Request for Routing Instructions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "754",
+        "content": "Routing Instructions",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "805",
+        "content": "Contract Pricing Proposal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "806",
+        "content": "Project Schedule Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "810",
+        "content": "Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "811",
+        "content": "Consolidated Service Invoice/Statement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "812",
+        "content": "Credit/Debit Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "813",
+        "content": "Electronic Filing of Tax Return Data",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "814",
+        "content": "General Request, Response or Confirmation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "815",
+        "content": "Cryptographic Service Message",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "816",
+        "content": "Organizational Relationships",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "818",
+        "content": "Commission Sales Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "819",
+        "content": "Joint Interest Billing and Operating Expense Statement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "820",
+        "content": "Payment Order/Remittance Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "821",
+        "content": "Financial Information Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "822",
+        "content": "Account Analysis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "823",
+        "content": "Lockbox",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "824",
+        "content": "Application Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "826",
+        "content": "Tax Information Exchange",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "827",
+        "content": "Financial Return Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "828",
+        "content": "Debit Authorization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "829",
+        "content": "Payment Cancellation Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "830",
+        "content": "Planning Schedule with Release Capability",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "831",
+        "content": "Application Control Totals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "832",
+        "content": "Price/Sales Catalog",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "833",
+        "content": "Mortgage Credit Report Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "834",
+        "content": "Benefit Enrollment and Maintenance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "835",
+        "content": "Health Care Claim Payment/Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "836",
+        "content": "Procurement Notices",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "837",
+        "content": "Health Care Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "838",
+        "content": "Trading Partner Profile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "839",
+        "content": "Project Cost Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "840",
+        "content": "Request for Quotation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "841",
+        "content": "Specifications/Technical Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "842",
+        "content": "Nonconformance Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "843",
+        "content": "Response to Request for Quotation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "844",
+        "content": "Product Transfer Account Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "845",
+        "content": "Price Authorization Acknowledgment/Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "846",
+        "content": "Inventory Inquiry/Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "847",
+        "content": "Material Claim",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "848",
+        "content": "Material Safety Data Sheet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "849",
+        "content": "Response to Product Transfer Account Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "850",
+        "content": "Purchase Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "851",
+        "content": "Asset Schedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "852",
+        "content": "Product Activity Data",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "853",
+        "content": "Routing and Carrier Instruction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "854",
+        "content": "Shipment Delivery Discrepancy Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "855",
+        "content": "Purchase Order Acknowledgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "856",
+        "content": "Ship Notice/Manifest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "857",
+        "content": "Shipment and Billing Notice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "858",
+        "content": "Shipment Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "859",
+        "content": "Freight Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "860",
+        "content": "Purchase Order Change Request - Buyer Initiated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "861",
+        "content": "Receiving Advice/Acceptance Certificate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "862",
+        "content": "Shipping Schedule",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "863",
+        "content": "Report of Test Results",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "864",
+        "content": "Text Message",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "865",
+        "content": "Purchase Order Change Acknowledgment/Request - Seller Initiated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "866",
+        "content": "Production Sequence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "867",
+        "content": "Product Transfer and Resale Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "868",
+        "content": "Electronic Form Structure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "869",
+        "content": "Order Status Inquiry",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "870",
+        "content": "Order Status Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "871",
+        "content": "Component Parts Content",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "872",
+        "content": "Residential Mortgage Insurance Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "873",
+        "content": "Commodity Movement Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "874",
+        "content": "Commodity Movement Services Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "875",
+        "content": "Grocery Products Purchase Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "876",
+        "content": "Grocery Products Purchase Order Change",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "877",
+        "content": "Manufacturer Coupon Family Code Structure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "878",
+        "content": "Product Authorization/De-authorization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "879",
+        "content": "Price Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "880",
+        "content": "Grocery Products Invoice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "881",
+        "content": "Manufacturer Coupon Redemption Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "882",
+        "content": "Direct Store Delivery Summary Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "883",
+        "content": "Market Development Fund Allocation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "884",
+        "content": "Market Development Fund Settlement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "885",
+        "content": "Retail Account Characteristics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "886",
+        "content": "Customer Call Reporting",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "887",
+        "content": "Coupon Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "888",
+        "content": "Item Maintenance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "889",
+        "content": "Promotion Announcement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "891",
+        "content": "Deduction Research Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "893",
+        "content": "Item Information Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "894",
+        "content": "Delivery/Return Base Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "895",
+        "content": "Delivery/Return Acknowledgment or Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "896",
+        "content": "Product Dimension Maintenance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "920",
+        "content": "Loss or Damage Claim - General Commodities",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "924",
+        "content": "Loss or Damage Claim - Motor Vehicle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "925",
+        "content": "Claim Tracer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "926",
+        "content": "Claim Status Report and Tracer Reply",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "928",
+        "content": "Automotive Inspection Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "940",
+        "content": "Warehouse Shipping Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "943",
+        "content": "Warehouse Stock Transfer Shipment Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "944",
+        "content": "Warehouse Stock Transfer Receipt Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "945",
+        "content": "Warehouse Shipping Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "947",
+        "content": "Warehouse Inventory Adjustment Advice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "980",
+        "content": "Functional Group Totals",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "990",
+        "content": "Response to a Load Tender",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "993",
+        "content": "Secured Receipt or Acknowledgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "996",
+        "content": "File Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "997",
+        "content": "Functional Acknowledgment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "998",
+        "content": "Set Cancellation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "999",
+        "content": "Implementation Acknowledgment",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 318
+  },
+  "appearsInSegments": [
+    {
+      "id": "AK2",
+      "name": "Transaction Set Response Header"
+    },
+    {
+      "id": "BGF",
+      "name": "Beginning Segment for File Transfer Information"
+    },
+    {
+      "id": "BT1",
+      "name": "Batch Totals"
+    },
+    {
+      "id": "E10",
+      "name": "Transaction Set Grouping"
+    },
+    {
+      "id": "OTI",
+      "name": "Original Transaction Identification"
+    },
+    {
+      "id": "ST",
+      "name": "Transaction Set Header"
+    },
+    {
+      "id": "TXN",
+      "name": "Transaction Capabilities"
+    },
+    {
+      "id": "ZD",
+      "name": "Transaction Set Deletion - ID, Reason, and Source"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "143",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=143&title=Transaction+Set+Identifier+Code&signature=4352035f76ed609befb62ed07f6a1e8ec1a71ea486aedacf1b1cc77f73557e6c",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

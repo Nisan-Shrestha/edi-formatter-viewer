@@ -1,0 +1,822 @@
+{
+  "seg": {
+    "segment_id": "CUR",
+    "segment_name": "Currency",
+    "purpose": "To specify the currency (dollars, pounds, francs, etc.) used in a transaction",
+    "relational_conditions": [
+      {
+        "elements": [
+          "08",
+          "07"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "09",
+          "07"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "10",
+          "11",
+          "12"
+        ],
+        "type": "L"
+      },
+      {
+        "elements": [
+          "11",
+          "10"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "12",
+          "10"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "13",
+          "14",
+          "15"
+        ],
+        "type": "L"
+      },
+      {
+        "elements": [
+          "14",
+          "13"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "15",
+          "13"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "16",
+          "17",
+          "18"
+        ],
+        "type": "L"
+      },
+      {
+        "elements": [
+          "17",
+          "16"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "18",
+          "16"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "19",
+          "20",
+          "21"
+        ],
+        "type": "L"
+      },
+      {
+        "elements": [
+          "20",
+          "19"
+        ],
+        "type": "C"
+      },
+      {
+        "elements": [
+          "21",
+          "19"
+        ],
+        "type": "C"
+      }
+    ],
+    "elements": [
+      {
+        "data_element_number": "98",
+        "requirement": "M",
+        "sequence": "01",
+        "repetition_count": "1",
+        "data_element_name": "Entity Identifier Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying an organizational entity, a physical location, property or an individual",
+        "maximum_length": 3,
+        "minimum_length": 2,
+        "codeCount": 1500
+      },
+      {
+        "data_element_number": "100",
+        "requirement": "M",
+        "sequence": "02",
+        "repetition_count": "1",
+        "data_element_name": "Currency Code",
+        "data_element_type": "ID",
+        "definition": "Code (Standard ISO) for country in whose currency the charges are specified",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 181
+      },
+      {
+        "data_element_number": "280",
+        "requirement": "O",
+        "sequence": "03",
+        "repetition_count": "1",
+        "data_element_name": "Exchange Rate",
+        "data_element_type": "R",
+        "definition": "Value to be used as a multiplier conversion factor to convert monetary value from one currency to another",
+        "maximum_length": 10,
+        "minimum_length": 4,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "98",
+        "requirement": "O",
+        "sequence": "04",
+        "repetition_count": "1",
+        "data_element_name": "Entity Identifier Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying an organizational entity, a physical location, property or an individual",
+        "maximum_length": 3,
+        "minimum_length": 2,
+        "codeCount": 1500
+      },
+      {
+        "data_element_number": "100",
+        "requirement": "O",
+        "sequence": "05",
+        "repetition_count": "1",
+        "data_element_name": "Currency Code",
+        "data_element_type": "ID",
+        "definition": "Code (Standard ISO) for country in whose currency the charges are specified",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 181
+      },
+      {
+        "data_element_number": "669",
+        "requirement": "O",
+        "sequence": "06",
+        "repetition_count": "1",
+        "data_element_name": "Currency Market/Exchange Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying the market upon which the currency exchange rate is based",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 6
+      },
+      {
+        "data_element_number": "374",
+        "requirement": "C",
+        "sequence": "07",
+        "repetition_count": "1",
+        "data_element_name": "Date/Time Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code specifying type of date or time, or both date and time",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 1280
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "O",
+        "sequence": "08",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C0807",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "337",
+        "requirement": "O",
+        "sequence": "09",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C0907",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Time",
+        "data_element_type": "TM",
+        "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+        "maximum_length": 8,
+        "minimum_length": 4,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "374",
+        "requirement": "C",
+        "sequence": "10",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "L101112",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date/Time Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code specifying type of date or time, or both date and time",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 1280
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "C",
+        "sequence": "11",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1110",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "337",
+        "requirement": "C",
+        "sequence": "12",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1210",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Time",
+        "data_element_type": "TM",
+        "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+        "maximum_length": 8,
+        "minimum_length": 4,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "374",
+        "requirement": "C",
+        "sequence": "13",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "L131415",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date/Time Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code specifying type of date or time, or both date and time",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 1280
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "C",
+        "sequence": "14",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1413",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "337",
+        "requirement": "C",
+        "sequence": "15",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1513",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Time",
+        "data_element_type": "TM",
+        "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+        "maximum_length": 8,
+        "minimum_length": 4,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "374",
+        "requirement": "C",
+        "sequence": "16",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "L161718",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date/Time Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code specifying type of date or time, or both date and time",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 1280
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "C",
+        "sequence": "17",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1716",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "337",
+        "requirement": "C",
+        "sequence": "18",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C1816",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Time",
+        "data_element_type": "TM",
+        "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+        "maximum_length": 8,
+        "minimum_length": 4,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "374",
+        "requirement": "C",
+        "sequence": "19",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "L192021",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date/Time Qualifier",
+        "data_element_type": "ID",
+        "definition": "Code specifying type of date or time, or both date and time",
+        "maximum_length": 3,
+        "minimum_length": 3,
+        "codeCount": 1280
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "C",
+        "sequence": "20",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C2019",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "337",
+        "requirement": "C",
+        "sequence": "21",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C2119",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Time",
+        "data_element_type": "TM",
+        "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+        "maximum_length": 8,
+        "minimum_length": 4,
+        "codeCount": 0
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "103",
+      "name": "Abandoned Property Filings"
+    },
+    {
+      "id": "105",
+      "name": "Business Entity Filings"
+    },
+    {
+      "id": "106",
+      "name": "Motor Carrier Rate Proposal"
+    },
+    {
+      "id": "107",
+      "name": "Request for Motor Carrier Rate Proposal"
+    },
+    {
+      "id": "140",
+      "name": "Product Registration"
+    },
+    {
+      "id": "141",
+      "name": "Product Service Claim Response"
+    },
+    {
+      "id": "142",
+      "name": "Product Service Claim"
+    },
+    {
+      "id": "143",
+      "name": "Product Service Notification"
+    },
+    {
+      "id": "148",
+      "name": "Report of Injury, Illness or Incident"
+    },
+    {
+      "id": "159",
+      "name": "Motion Picture Booking Confirmation"
+    },
+    {
+      "id": "186",
+      "name": "Insurance Underwriting Requirements Reporting"
+    },
+    {
+      "id": "187",
+      "name": "Premium Audit Request and Return"
+    },
+    {
+      "id": "219",
+      "name": "Logistics Service Request"
+    },
+    {
+      "id": "251",
+      "name": "Pricing Support"
+    },
+    {
+      "id": "255",
+      "name": "Underwriting Information Services"
+    },
+    {
+      "id": "256",
+      "name": "Periodic Compensation"
+    },
+    {
+      "id": "262",
+      "name": "Real Estate Information Report"
+    },
+    {
+      "id": "273",
+      "name": "Insurance/Annuity Application Status"
+    },
+    {
+      "id": "286",
+      "name": "Commercial Vehicle Credentials"
+    },
+    {
+      "id": "304",
+      "name": "Shipping Instructions"
+    },
+    {
+      "id": "362",
+      "name": "Cargo Insurance Advice of Shipment"
+    },
+    {
+      "id": "412",
+      "name": "Trailer or Container Repair Billing"
+    },
+    {
+      "id": "414",
+      "name": "Rail Carhire Settlements"
+    },
+    {
+      "id": "424",
+      "name": "Rail Carrier Services Settlement"
+    },
+    {
+      "id": "426",
+      "name": "Rail Revenue Waybill"
+    },
+    {
+      "id": "521",
+      "name": "Income or Asset Offset"
+    },
+    {
+      "id": "805",
+      "name": "Contract Pricing Proposal"
+    },
+    {
+      "id": "810",
+      "name": "Invoice"
+    },
+    {
+      "id": "811",
+      "name": "Consolidated Service Invoice/Statement"
+    },
+    {
+      "id": "812",
+      "name": "Credit/Debit Adjustment"
+    },
+    {
+      "id": "814",
+      "name": "General Request, Response or Confirmation"
+    },
+    {
+      "id": "818",
+      "name": "Commission Sales Report"
+    },
+    {
+      "id": "819",
+      "name": "Joint Interest Billing and Operating Expense Statement"
+    },
+    {
+      "id": "820",
+      "name": "Payment Order/Remittance Advice"
+    },
+    {
+      "id": "821",
+      "name": "Financial Information Reporting"
+    },
+    {
+      "id": "822",
+      "name": "Account Analysis"
+    },
+    {
+      "id": "823",
+      "name": "Lockbox"
+    },
+    {
+      "id": "827",
+      "name": "Financial Return Notice"
+    },
+    {
+      "id": "830",
+      "name": "Planning Schedule with Release Capability"
+    },
+    {
+      "id": "832",
+      "name": "Price/Sales Catalog"
+    },
+    {
+      "id": "835",
+      "name": "Health Care Claim Payment/Advice"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    },
+    {
+      "id": "838",
+      "name": "Trading Partner Profile"
+    },
+    {
+      "id": "840",
+      "name": "Request for Quotation"
+    },
+    {
+      "id": "843",
+      "name": "Response to Request for Quotation"
+    },
+    {
+      "id": "844",
+      "name": "Product Transfer Account Adjustment"
+    },
+    {
+      "id": "845",
+      "name": "Price Authorization Acknowledgment/Status"
+    },
+    {
+      "id": "846",
+      "name": "Inventory Inquiry/Advice"
+    },
+    {
+      "id": "847",
+      "name": "Material Claim"
+    },
+    {
+      "id": "849",
+      "name": "Response to Product Transfer Account Adjustment"
+    },
+    {
+      "id": "850",
+      "name": "Purchase Order"
+    },
+    {
+      "id": "851",
+      "name": "Asset Schedule"
+    },
+    {
+      "id": "855",
+      "name": "Purchase Order Acknowledgment"
+    },
+    {
+      "id": "856",
+      "name": "Ship Notice/Manifest"
+    },
+    {
+      "id": "857",
+      "name": "Shipment and Billing Notice"
+    },
+    {
+      "id": "860",
+      "name": "Purchase Order Change Request - Buyer Initiated"
+    },
+    {
+      "id": "861",
+      "name": "Receiving Advice/Acceptance Certificate"
+    },
+    {
+      "id": "865",
+      "name": "Purchase Order Change Acknowledgment/Request - Seller Initiated"
+    },
+    {
+      "id": "867",
+      "name": "Product Transfer and Resale Report"
+    },
+    {
+      "id": "870",
+      "name": "Order Status Report"
+    },
+    {
+      "id": "871",
+      "name": "Component Parts Content"
+    },
+    {
+      "id": "920",
+      "name": "Loss or Damage Claim - General Commodities"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "CUR",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=CUR&title=Currency&signature=62247f42592d62f34986932bb76b4c055fe8af62209de3253f74266a07494364",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": {
+      "compiledSource": "\"use strict\";\nconst {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];\nconst {useMDXComponents: _provideComponents} = arguments[0];\nfunction _createMdxContent(props) {\n  const _components = {\n    code: \"code\",\n    li: \"li\",\n    ol: \"ol\",\n    p: \"p\",\n    pre: \"pre\",\n    strong: \"strong\",\n    ..._provideComponents(),\n    ...props.components\n  };\n  return _jsxs(_Fragment, {\n    children: [_jsx(_components.p, {\n      children: \"Following is an example detailing the use of the CUR segment.\"\n    }), \"\\n\", _jsx(_components.p, {\n      children: \"Monetary values are assumed to be expressed in the currency of the country of the transaction originator unless the optional CUR segment is used to specify a different currency. The CUR segment also permits the transaction originator to indicate a specific exchange rate, foreign exchange location and date/time as the basis for a currency conversion.\"\n    }), \"\\n\", _jsxs(_components.p, {\n      children: [_jsx(_components.strong, {\n        children: \"Example 1.\"\n      }), \" Assuming the currency of the transaction originator is U.S. dollars, the following CUR segment, when used in the heading area of a transaction, would indicate that all monetary values appearing in the transaction are expressed in Canadian Dollars (CAD). (In this example the exchange rate is at the discretion of the discretion of the receiver).\"]\n    }), \"\\n\", _jsx(_components.pre, {\n      children: _jsx(_components.code, {\n        children: \"CUR*BY*CAD N/L\\n\"\n      })\n    }), \"\\n\", _jsxs(_components.p, {\n      children: [_jsx(_components.strong, {\n        children: \"Example 2.\"\n      }), \" Assuming the currency of the transaction originator is U.S. dollars, the following CUR segment, when used in the detail area of a transaction, describes a currency conversion for that particular item from U.S. dollars to Canadian dollars. It also indicates that a specific exchange rate, at a specified foreign exchange location on a given date/time be used as the basis for the currency conversion. Notes below the diagram describe the meaning of the element values.\"]\n    }), \"\\n\", _jsx(_components.pre, {\n      children: _jsx(_components.code, {\n        children: \"CUR*BY*USD*1.200*SE*CAD*NYC*007*950401*1400 N/L\\n                 1        2            3       4\\n\"\n      })\n    }), \"\\n\", _jsxs(_components.ol, {\n      children: [\"\\n\", _jsx(_components.li, {\n        children: \"Identifies the buyer's (BY) currency as U.S. dollars (USD).\"\n      }), \"\\n\", _jsx(_components.li, {\n        children: \"The multiplier (1.20) is the exchange rate factor for the conversion.\"\n      }), \"\\n\", _jsx(_components.li, {\n        children: \"Identifies the seller's (SE) currency as Canadian dollars (CAD).\"\n      }), \"\\n\", _jsx(_components.li, {\n        children: \"Indicates the basis for the exchange rate as the New York Foreign Exchange (NYC) and the effective date/time (007) as April 1, 1995 (950401) at 2:00 P.M. (1400).\"\n      }), \"\\n\"]\n    }), \"\\n\", _jsx(_components.p, {\n      children: \"The value for this item is to be converted to Canadian dollars (CAD) at the exchange rate of 1.20, based on the New York Foreign Exchange (NYC) at 2:00 P.M. (1400) on April 1, 1995. The actual unit price conversion for the item would be:\"\n    }), \"\\n\", _jsx(_components.p, {\n      children: \"The unit price value 7.50 (U.S. dollars) multiplied by the exchange rate (1.20) equals 9.00 Canadian dollars (7.50 X 1.20 = 9.00). CUR07 through CUR21 provide for five (5) dates/times relating to the currency conversion, i.e., effective date, expiration date, etc.\"\n    })]\n  });\n}\nfunction MDXContent(props = {}) {\n  const {wrapper: MDXLayout} = {\n    ..._provideComponents(),\n    ...props.components\n  };\n  return MDXLayout ? _jsx(MDXLayout, {\n    ...props,\n    children: _jsx(_createMdxContent, {\n      ...props\n    })\n  }) : _createMdxContent(props);\n}\nreturn {\n  default: MDXContent\n};\n",
+      "frontmatter": {},
+      "scope": {}
+    }
+  }
+}

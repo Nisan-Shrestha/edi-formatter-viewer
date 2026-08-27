@@ -1,0 +1,627 @@
+{
+  "elt": {
+    "data_element_number": "782",
+    "data_element_name": "Monetary Amount",
+    "data_element_type": "R",
+    "definition": "Monetary amount",
+    "maximum_length": 18,
+    "minimum_length": 1,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "AD1",
+      "name": "Adjustment Amount"
+    },
+    {
+      "id": "ADJ",
+      "name": "Adjustments to Balances or Services"
+    },
+    {
+      "id": "ADX",
+      "name": "Adjustment"
+    },
+    {
+      "id": "AIN",
+      "name": "Income"
+    },
+    {
+      "id": "AM1",
+      "name": "Informational Values"
+    },
+    {
+      "id": "AMT",
+      "name": "Monetary Amount Information"
+    },
+    {
+      "id": "AP1",
+      "name": "Alternate Parts"
+    },
+    {
+      "id": "ARS",
+      "name": "Applicant Residence Specifics"
+    },
+    {
+      "id": "ASL",
+      "name": "Asset Liability"
+    },
+    {
+      "id": "ASO",
+      "name": "Asset Ownership"
+    },
+    {
+      "id": "AVA",
+      "name": "Funds Availability"
+    },
+    {
+      "id": "AWD",
+      "name": "Amount with Description"
+    },
+    {
+      "id": "B11",
+      "name": "Beginning Segment for Shipment Status Inquiry"
+    },
+    {
+      "id": "BAL",
+      "name": "Balance Detail"
+    },
+    {
+      "id": "BFS",
+      "name": "Borrower Financial Summary"
+    },
+    {
+      "id": "BLN",
+      "name": "Balance Information"
+    },
+    {
+      "id": "BMA",
+      "name": "Beginning Segment for Market Development Fund Allocation"
+    },
+    {
+      "id": "BOX",
+      "name": "Box Office Detail"
+    },
+    {
+      "id": "BPR",
+      "name": "Beginning Segment for Payment Order/Remittance Advice"
+    },
+    {
+      "id": "BTA",
+      "name": "Beginning Tax Acknowledgment"
+    },
+    {
+      "id": "BUY",
+      "name": "Loan Buydown"
+    },
+    {
+      "id": "CAI",
+      "name": "Civil Action Income"
+    },
+    {
+      "id": "CAS",
+      "name": "Claims Adjustment"
+    },
+    {
+      "id": "CCI",
+      "name": "Credit Counseling Information"
+    },
+    {
+      "id": "CDA",
+      "name": "Consumer Credit Account"
+    },
+    {
+      "id": "CIV",
+      "name": "Civil Action Liability"
+    },
+    {
+      "id": "CLM",
+      "name": "Health Claim"
+    },
+    {
+      "id": "CLP",
+      "name": "Claim Level Data"
+    },
+    {
+      "id": "CN1",
+      "name": "Contract Information"
+    },
+    {
+      "id": "CRD",
+      "name": "Content Reporting Detail"
+    },
+    {
+      "id": "CS",
+      "name": "Contract Summary"
+    },
+    {
+      "id": "CST",
+      "name": "Cost Analysis"
+    },
+    {
+      "id": "CTP",
+      "name": "Pricing Information"
+    },
+    {
+      "id": "CV",
+      "name": "Cycle/Summary Value"
+    },
+    {
+      "id": "DAD",
+      "name": "Debit Authorization Detail"
+    },
+    {
+      "id": "DB",
+      "name": "Disbursement Information"
+    },
+    {
+      "id": "DOS",
+      "name": "Definition of Share"
+    },
+    {
+      "id": "DRT",
+      "name": "Deprescription Rate Detail"
+    },
+    {
+      "id": "DSB",
+      "name": "Disability Information"
+    },
+    {
+      "id": "EB",
+      "name": "Eligibility or Benefit Information"
+    },
+    {
+      "id": "EDF",
+      "name": "Educational Fee Information"
+    },
+    {
+      "id": "FAA",
+      "name": "Financial Asset Account"
+    },
+    {
+      "id": "FBB",
+      "name": "Foreign and Industry Business"
+    },
+    {
+      "id": "FC",
+      "name": "Financial Contribution"
+    },
+    {
+      "id": "FCL",
+      "name": "Foreclosure"
+    },
+    {
+      "id": "FIR",
+      "name": "Financial Information"
+    },
+    {
+      "id": "FIS",
+      "name": "Mortgage Loan Fiscal Data"
+    },
+    {
+      "id": "G3",
+      "name": "Compensation Information"
+    },
+    {
+      "id": "G13",
+      "name": "Store Size Attributes"
+    },
+    {
+      "id": "G17",
+      "name": "Item Detail - Invoice"
+    },
+    {
+      "id": "G32",
+      "name": "Survey Question Response"
+    },
+    {
+      "id": "G35",
+      "name": "Advertising Feature Information"
+    },
+    {
+      "id": "G38",
+      "name": "Claim Payment Information"
+    },
+    {
+      "id": "GF",
+      "name": "Furnished Goods and Services"
+    },
+    {
+      "id": "GR",
+      "name": "Guarantee Result Detail"
+    },
+    {
+      "id": "GRI",
+      "name": "Statistical Government Information"
+    },
+    {
+      "id": "HCP",
+      "name": "Health Care Pricing"
+    },
+    {
+      "id": "ICM",
+      "name": "Individual Income"
+    },
+    {
+      "id": "IDB",
+      "name": "Indebtedness for Student Loans"
+    },
+    {
+      "id": "INC",
+      "name": "Installment Information"
+    },
+    {
+      "id": "INV",
+      "name": "Investment Vehicle Selection"
+    },
+    {
+      "id": "JID",
+      "name": "Equipment Detail"
+    },
+    {
+      "id": "JIL",
+      "name": "Line Item Detail for the Operating Expense Statement"
+    },
+    {
+      "id": "L9",
+      "name": "Charge Detail"
+    },
+    {
+      "id": "L13",
+      "name": "Commodity Details"
+    },
+    {
+      "id": "LEQ",
+      "name": "Leased Equipment Information"
+    },
+    {
+      "id": "LN",
+      "name": "Loan Information"
+    },
+    {
+      "id": "LN1",
+      "name": "Loan Specific Data"
+    },
+    {
+      "id": "LRQ",
+      "name": "Mortgage Characteristics Requested"
+    },
+    {
+      "id": "M1",
+      "name": "Insurance"
+    },
+    {
+      "id": "MCD",
+      "name": "Mortgage Closing Data"
+    },
+    {
+      "id": "MIA",
+      "name": "Medicare Inpatient Adjudication"
+    },
+    {
+      "id": "MII",
+      "name": "Mortgage Insurance Information"
+    },
+    {
+      "id": "MLA",
+      "name": "Mortgage Loan Audit Information"
+    },
+    {
+      "id": "MOA",
+      "name": "Medicare Outpatient Adjudication"
+    },
+    {
+      "id": "MPP",
+      "name": "Mortgage Pool Program"
+    },
+    {
+      "id": "OBI",
+      "name": "Obligation Information"
+    },
+    {
+      "id": "PAM",
+      "name": "Period Amount"
+    },
+    {
+      "id": "PAS",
+      "name": "Property Appraisal Summary"
+    },
+    {
+      "id": "PAY",
+      "name": "Adjustable Payment Description"
+    },
+    {
+      "id": "PCR",
+      "name": "Payment Cancellation Request"
+    },
+    {
+      "id": "PCS",
+      "name": "Product Claim Status"
+    },
+    {
+      "id": "PDD",
+      "name": "Pricing Data Detail"
+    },
+    {
+      "id": "PDL",
+      "name": "Payment Details"
+    },
+    {
+      "id": "PEN",
+      "name": "Pension Information"
+    },
+    {
+      "id": "PEX",
+      "name": "Property or Housing Expense"
+    },
+    {
+      "id": "PLB",
+      "name": "Provider Level Adjustment"
+    },
+    {
+      "id": "PLI",
+      "name": "Previous Loan Information"
+    },
+    {
+      "id": "PPY",
+      "name": "Personal Property Description"
+    },
+    {
+      "id": "PRC",
+      "name": "Payment Rate Change"
+    },
+    {
+      "id": "PRD",
+      "name": "Mortgage Loan Product Description"
+    },
+    {
+      "id": "PS1",
+      "name": "Purchase Service"
+    },
+    {
+      "id": "PSA",
+      "name": "Partner Share Accounting"
+    },
+    {
+      "id": "PTF",
+      "name": "Property Transaction Financials"
+    },
+    {
+      "id": "PYD",
+      "name": "Payroll Deduction"
+    },
+    {
+      "id": "RES",
+      "name": "Real Estate Sales Price Change"
+    },
+    {
+      "id": "RIC",
+      "name": "Financial Return"
+    },
+    {
+      "id": "RLD",
+      "name": "Down Payment Data"
+    },
+    {
+      "id": "RMR",
+      "name": "Remittance Advice Accounts Receivable Open Item Reference"
+    },
+    {
+      "id": "RMT",
+      "name": "Remittance Advice"
+    },
+    {
+      "id": "RO",
+      "name": "Public Record or Obligation"
+    },
+    {
+      "id": "RPA",
+      "name": "Rate Amounts or Percents"
+    },
+    {
+      "id": "RTE",
+      "name": "Rate Information"
+    },
+    {
+      "id": "SER",
+      "name": "Service Charges"
+    },
+    {
+      "id": "SII",
+      "name": "Sales Item Information"
+    },
+    {
+      "id": "SLI",
+      "name": "Specific Loan Information"
+    },
+    {
+      "id": "SPA",
+      "name": "Status of Product or Activity"
+    },
+    {
+      "id": "STC",
+      "name": "Status Information"
+    },
+    {
+      "id": "SV1",
+      "name": "Professional Service"
+    },
+    {
+      "id": "SV2",
+      "name": "Institutional Service"
+    },
+    {
+      "id": "SV3",
+      "name": "Dental Service"
+    },
+    {
+      "id": "SV5",
+      "name": "Durable Medical Equipment Service"
+    },
+    {
+      "id": "SV6",
+      "name": "Anesthesia Service"
+    },
+    {
+      "id": "SVC",
+      "name": "Service Information"
+    },
+    {
+      "id": "SVD",
+      "name": "Service Line Adjudication"
+    },
+    {
+      "id": "TCD",
+      "name": "Itemized Call Detail"
+    },
+    {
+      "id": "TIA",
+      "name": "Tax Information and Amount"
+    },
+    {
+      "id": "TII",
+      "name": "Tax Installment Information"
+    },
+    {
+      "id": "TLN",
+      "name": "Tradeline"
+    },
+    {
+      "id": "TS2",
+      "name": "Transaction Supplemental Statistics"
+    },
+    {
+      "id": "TS3",
+      "name": "Transaction Statistics"
+    },
+    {
+      "id": "TSU",
+      "name": "Transaction Summary"
+    },
+    {
+      "id": "TXI",
+      "name": "Tax Information"
+    },
+    {
+      "id": "USD",
+      "name": "Usage-Sensitive Detail"
+    },
+    {
+      "id": "VAD",
+      "name": "Vehicle Advice Detail"
+    },
+    {
+      "id": "VC1",
+      "name": "Vehicle Detail"
+    },
+    {
+      "id": "VDI",
+      "name": "Value Description or Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "782",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=782&title=Monetary+Amount&signature=7c0f6746db94abd58039dcc0f0cfc8cfd4ed83d19b2dab5bf68f63d1a4dfec7b",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

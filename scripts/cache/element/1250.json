@@ -1,0 +1,666 @@
+{
+  "elt": {
+    "data_element_number": "1250",
+    "data_element_name": "Date Time Period Format Qualifier",
+    "data_element_type": "ID",
+    "definition": "Code indicating the date format, time format, or date and time format",
+    "maximum_length": 3,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "CC",
+        "content": "First Two Digits of Year Expressed in Format CCYY",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The first two characters in the year CCYY",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CD",
+        "content": "Month and Year Expressed in Format MMMYYYY",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Date expressed as Month, Month, Month, all upper case alpha and Year, Year, Year, Year e.g., JAN 1994, FEB 1994, etc",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CM",
+        "content": "Date in Format CCYYMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Date in Format CCYYQ",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Date expressed as Year, Year, Year, Year, e.g., 1996, and Q as quarter within that year",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CY",
+        "content": "Year Expressed in Format CCYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D6",
+        "content": "Date Expressed in Format YYMMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D8",
+        "content": "Date Expressed in Format CCYYMMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Range of Dates within a Single Month Expressed in Format DD-DD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DB",
+        "content": "Date Expressed in Format MMDDCCYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Day of Month in Numeric Format",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The numeric day of the month expressed using a lead zero if the number of the day is less than ten",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DDT",
+        "content": "Range of Dates and Time, Expressed in CCYYMMDD-CCYYMMDDHHMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Date and Time Expressed in Format CCYYMMDDHHMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DTD",
+        "content": "Range of Dates and Time, Expressed in CCYYMMDDHHMM-CCYYMMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DTS",
+        "content": "Range of Date and Time Expressed in Format CCYYMMDDHHMMSS-CCYYMMDDHHMMSS",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Last Digit of Year and Julian Date Expressed in Format YDDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KA",
+        "content": "Date Expressed in Format YYMMMDD",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Date expressed as Year, Year, Month, Month, Month, Day, Day, e.g., 94JAN01",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "MCY",
+        "content": "MMCCYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Month of Year and Day of Month Expressed in Format MMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MM",
+        "content": "Month of Year in Numeric Format",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The month of the year consecutively numbered from one for January to twelve for December and expressed using a lead zero if the number of the month is less than ten",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RD",
+        "content": "Range of Dates Expressed in Format MMDDCCYY-MMDDCCYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD2",
+        "content": "Range of Years Expressed in Format YY-YY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD4",
+        "content": "Range of Years Expressed in Format CCYY-CCYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD5",
+        "content": "Range of Years and Months Expressed in Format CCYYMM-CCYYMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD6",
+        "content": "Range of Dates Expressed in Format YYMMDD-YYMMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD8",
+        "content": "Range of Dates Expressed in Format CCYYMMDD-CCYYMMDD",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A range of dates expressed in the format CCYYMMDD-CCYYMMDD where CC is the first two digits of the calendar year, YY is the last two digits of the calendar year, MM is the month (01 to 12), and DD is the day in the month (01 to 31); the first occurrence of CCYYMMDD is the beginning date and the second occurrence is the ending date",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RDM",
+        "content": "Range of Dates Expressed in Format YYMMDD-MMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RDT",
+        "content": "Range of Date and Time, Expressed in Format CCYYMMDDHHMM-CCYYMMDDHHMM",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A range of dates and times expressed in the format CCYYMMDDHHMM-CCYYMMDDHHMM where CCYY is the numerical expression of the century CC and year YY, MM is the numerical expression of the month within the year, DD is the numerical expression of the day within the month, HH is the numerical expression of hours in the day based on a twenty-four hour clock, and MM is the numerical expression of minutes within an hour; the first occurrence of CCYYMMDDHHMM is the starting time and the second is the ending time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RMD",
+        "content": "Range of Months and Days Expressed in Format MMDD-MMDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RMY",
+        "content": "Range of Years and Months Expressed in Format YYMM-YYMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RTM",
+        "content": "Range of Time Expressed in Format HHMM-HHMM",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A range of times expressed in the form HHMM-HHMM where HH is the numerical expression of hours in the day based on a twenty-four hour clock and MM is the numerical expression of minutes within an hour; the first occurrence of HHMM is the starting time and the second is the ending time",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RTS",
+        "content": "Date and Time Expressed in Format CCYYMMDDHHMMSS",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Julian Date Expressed in Format DDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Time Expressed in Format HHMM",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Time expressed in the format HHMM where HH is the numerical expression of hours in the day based on a twenty-four hour clock and MM is the numerical expression of minutes within an hour",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TQ",
+        "content": "Date Expressed in Format MMYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Date and Time Expressed in Format DDMMYYHHMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Time Expressed in Format HHMMSS",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Time expressed in the format HHMMSS where HH is the numerical expression of hours in the day based on a twenty-four hour clock, MM is the numerical expression of minutes within an hour, and SS is the numerical expression of seconds within a minute",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TT",
+        "content": "Date Expressed in Format MMDDYY",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Date Expressed in Format YYDDD",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UN",
+        "content": "Unstructured",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YM",
+        "content": "Year and Month Expressed in Format YYMM",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YMM",
+        "content": "Range of Year and Months, Expressed in CCYYMMM-MMM Format",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YY",
+        "content": "Last Two Digits of Year Expressed in Format CCYY",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The year in the century (00 to 99)",
+            "paragraph_number": "1"
+          }
+        ]
+      }
+    ],
+    "codeCount": 42
+  },
+  "appearsInSegments": [
+    {
+      "id": "BCI",
+      "name": "Basic Claim Information"
+    },
+    {
+      "id": "BOR",
+      "name": "Beginning of Report"
+    },
+    {
+      "id": "CCI",
+      "name": "Credit Counseling Information"
+    },
+    {
+      "id": "CDA",
+      "name": "Consumer Credit Account"
+    },
+    {
+      "id": "CIV",
+      "name": "Civil Action Liability"
+    },
+    {
+      "id": "CR6",
+      "name": "Home Health Care Certification"
+    },
+    {
+      "id": "CRI",
+      "name": "Claim Report Information"
+    },
+    {
+      "id": "CRO",
+      "name": "Credit Report Order Details"
+    },
+    {
+      "id": "CSI",
+      "name": "Claim Status Information"
+    },
+    {
+      "id": "CSU",
+      "name": "Supplemental Course Data"
+    },
+    {
+      "id": "DB",
+      "name": "Disbursement Information"
+    },
+    {
+      "id": "DEF",
+      "name": "Delayed Repayment"
+    },
+    {
+      "id": "DEG",
+      "name": "Degree Record"
+    },
+    {
+      "id": "DMG",
+      "name": "Demographic Information"
+    },
+    {
+      "id": "DN2",
+      "name": "Tooth Summary"
+    },
+    {
+      "id": "DTM",
+      "name": "Date/Time Reference"
+    },
+    {
+      "id": "DTP",
+      "name": "Date or Time or Period"
+    },
+    {
+      "id": "DVI",
+      "name": "Dynamic Vehicle Information"
+    },
+    {
+      "id": "ENM",
+      "name": "School Enrollment Data"
+    },
+    {
+      "id": "ENR",
+      "name": "School Enrollment Information"
+    },
+    {
+      "id": "ER",
+      "name": "Rail Event Reporting"
+    },
+    {
+      "id": "ERP",
+      "name": "Educational Record Purpose"
+    },
+    {
+      "id": "EXI",
+      "name": "Excavation Ticket Information"
+    },
+    {
+      "id": "FAA",
+      "name": "Financial Asset Account"
+    },
+    {
+      "id": "GR",
+      "name": "Guarantee Result Detail"
+    },
+    {
+      "id": "HC",
+      "name": "Health Condition"
+    },
+    {
+      "id": "HS",
+      "name": "Health Screening"
+    },
+    {
+      "id": "ICH",
+      "name": "Individual Characteristics"
+    },
+    {
+      "id": "IMM",
+      "name": "Immunization Status"
+    },
+    {
+      "id": "INS",
+      "name": "Insured Benefit"
+    },
+    {
+      "id": "INT",
+      "name": "Interest"
+    },
+    {
+      "id": "IRA",
+      "name": "Investor Reporting Action"
+    },
+    {
+      "id": "ISC",
+      "name": "Interline Service Commitment Detail"
+    },
+    {
+      "id": "LID",
+      "name": "Loss Information Description"
+    },
+    {
+      "id": "LN",
+      "name": "Loan Information"
+    },
+    {
+      "id": "LN1",
+      "name": "Loan Specific Data"
+    },
+    {
+      "id": "MIS",
+      "name": "Mortgagee Information Status"
+    },
+    {
+      "id": "MPI",
+      "name": "Military Personnel Information"
+    },
+    {
+      "id": "MPP",
+      "name": "Mortgage Pool Program"
+    },
+    {
+      "id": "PAT",
+      "name": "Patient Information"
+    },
+    {
+      "id": "PCL",
+      "name": "Previous College"
+    },
+    {
+      "id": "PDL",
+      "name": "Payment Details"
+    },
+    {
+      "id": "PIN",
+      "name": "Previous Incident"
+    },
+    {
+      "id": "PLI",
+      "name": "Previous Loan Information"
+    },
+    {
+      "id": "PPD",
+      "name": "Payment Pattern Details"
+    },
+    {
+      "id": "PPY",
+      "name": "Personal Property Description"
+    },
+    {
+      "id": "PRC",
+      "name": "Payment Rate Change"
+    },
+    {
+      "id": "PTS",
+      "name": "Property Tax Status"
+    },
+    {
+      "id": "RAP",
+      "name": "Requirement, Attribute, and Proficiency"
+    },
+    {
+      "id": "REA",
+      "name": "Real Estate Property Information"
+    },
+    {
+      "id": "SCT",
+      "name": "School Type"
+    },
+    {
+      "id": "SES",
+      "name": "Academic Session Header"
+    },
+    {
+      "id": "SLA",
+      "name": "School Accreditation and Licensing"
+    },
+    {
+      "id": "SLI",
+      "name": "Specific Loan Information"
+    },
+    {
+      "id": "SOI",
+      "name": "Source of Income"
+    },
+    {
+      "id": "SOM",
+      "name": "Status of Mortgage"
+    },
+    {
+      "id": "SPA",
+      "name": "Status of Product or Activity"
+    },
+    {
+      "id": "SSC",
+      "name": "Beginning Segment for Service Commitment Advice"
+    },
+    {
+      "id": "SST",
+      "name": "Student Academic Status"
+    },
+    {
+      "id": "SUM",
+      "name": "Academic Summary"
+    },
+    {
+      "id": "TLN",
+      "name": "Tradeline"
+    },
+    {
+      "id": "TOV",
+      "name": "Vehicle Use Information"
+    },
+    {
+      "id": "TST",
+      "name": "Test Score Record"
+    },
+    {
+      "id": "VDI",
+      "name": "Value Description or Information"
+    },
+    {
+      "id": "VRC",
+      "name": "Vehicle Recovery"
+    },
+    {
+      "id": "YNQ",
+      "name": "Yes/No Question"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1250",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1250&title=Date+Time+Period+Format+Qualifier&signature=d1ee374bdf84f144cec5dbc56ff89504b2fa66986e4539862c76537a38eda572",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

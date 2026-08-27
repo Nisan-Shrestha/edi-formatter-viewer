@@ -1,0 +1,1145 @@
+{
+  "elt": {
+    "data_element_number": "100",
+    "data_element_name": "Currency Code",
+    "data_element_type": "ID",
+    "definition": "Code (Standard ISO) for country in whose currency the charges are specified",
+    "maximum_length": 3,
+    "minimum_length": 3,
+    "codes": [
+      {
+        "code_value": "AED",
+        "content": "UAE Dirham",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AFN",
+        "content": "Afghani",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ALL",
+        "content": "Lek",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AMD",
+        "content": "Armenian Dram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ANG",
+        "content": "Netherlands Antillean Guilder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AOA",
+        "content": "Kwanza",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ARS",
+        "content": "Argentine Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AUD",
+        "content": "Australian Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AWG",
+        "content": "Aruban Florin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZN",
+        "content": "Azerbaijan Manat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BAM",
+        "content": "Convertible Mark",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BBD",
+        "content": "Barbados Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BDT",
+        "content": "Taka",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BGN",
+        "content": "Bulgarian Lev",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BHD",
+        "content": "Bahraini Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BIF",
+        "content": "Burundi Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BMD",
+        "content": "Bermudian Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BND",
+        "content": "Brunei Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BOB",
+        "content": "Boliviano",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BOV",
+        "content": "Mvdol",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BRL",
+        "content": "Brazilian Real",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BSD",
+        "content": "Bahamian Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BTN",
+        "content": "Ngultrum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BWP",
+        "content": "Pula",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BYN",
+        "content": "Belarusian Ruble",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZD",
+        "content": "Belize Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CAD",
+        "content": "Canadian Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CDF",
+        "content": "Congolese Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CHE",
+        "content": "WIR Euro",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CHF",
+        "content": "Swiss Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CHW",
+        "content": "WIR Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CLF",
+        "content": "Unidad de Fomento",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CLP",
+        "content": "Chilean Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CNY",
+        "content": "Yuan Renminbi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COP",
+        "content": "Colombian Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COU",
+        "content": "Unidad de Valor Real",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CRC",
+        "content": "Costa Rican Colon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CUC",
+        "content": "Peso Convertible",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CUP",
+        "content": "Cuban Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CVE",
+        "content": "Cabo Verde Escudo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZK",
+        "content": "Czech Koruna",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJF",
+        "content": "Djibouti Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DKK",
+        "content": "Danish Krone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DOP",
+        "content": "Dominican Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DZD",
+        "content": "Algerian Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EGP",
+        "content": "Egyptian Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ERN",
+        "content": "Nakfa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ETB",
+        "content": "Ethiopian Birr",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EUR",
+        "content": "Euro",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJD",
+        "content": "Fiji Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FKP",
+        "content": "Falkland Islands Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GBP",
+        "content": "Pound Sterling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GEL",
+        "content": "Lari",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GHS",
+        "content": "Ghana Cedi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GIP",
+        "content": "Gibraltar Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GMD",
+        "content": "Dalasi",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GNF",
+        "content": "Guinean Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GTQ",
+        "content": "Quetzal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GYD",
+        "content": "Guyana Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HKD",
+        "content": "Hong Kong Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HNL",
+        "content": "Lempira",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HRK",
+        "content": "Kuna",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HTG",
+        "content": "Gourde",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HUF",
+        "content": "Forint",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IDR",
+        "content": "Rupiah",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ILS",
+        "content": "New Israeli Sheqel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "INR",
+        "content": "Indian Rupee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IQD",
+        "content": "Iraqi Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IRR",
+        "content": "Iranian Rial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ISK",
+        "content": "Iceland Krona",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JMD",
+        "content": "Jamaican Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JOD",
+        "content": "Jordanian Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JPY",
+        "content": "Yen",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KES",
+        "content": "Kenyan Shilling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KGS",
+        "content": "Som",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KHR",
+        "content": "Riel",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KMF",
+        "content": "Comorian Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KPW",
+        "content": "North Korean Won",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KRW",
+        "content": "Won",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KWD",
+        "content": "Kuwaiti Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KYD",
+        "content": "Cayman Islands Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KZT",
+        "content": "Tenge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LAK",
+        "content": "Lao Kip",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LBP",
+        "content": "Lebanese Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LKR",
+        "content": "Sri Lanka Rupee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LRD",
+        "content": "Liberian Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LSL",
+        "content": "Loti",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LYD",
+        "content": "Libyan Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MAD",
+        "content": "Moroccan Dirham",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MDL",
+        "content": "Moldovan Leu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MGA",
+        "content": "Malagasy Ariary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MKD",
+        "content": "Denar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MMK",
+        "content": "Kyat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MNT",
+        "content": "Tugrik",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MOP",
+        "content": "Pataca",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MRU",
+        "content": "Ouguiya",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MUR",
+        "content": "Mauritius Rupee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MVR",
+        "content": "Rufiyaa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MWK",
+        "content": "Malawi Kwacha",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MXN",
+        "content": "Mexican Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MXV",
+        "content": "Mexican Unidad de Inversion (UDI)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MYR",
+        "content": "Malaysian Ringgit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MZN",
+        "content": "Mozambique Metical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NAD",
+        "content": "Namibia Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NGN",
+        "content": "Naira",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NIO",
+        "content": "Cordoba Oro",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NOK",
+        "content": "Norwegian Krone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NPR",
+        "content": "Nepalese Rupee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NZD",
+        "content": "New Zealand Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OMR",
+        "content": "Rial Omani",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PAB",
+        "content": "Balboa",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PEN",
+        "content": "Sol",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PGK",
+        "content": "Kina",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PHP",
+        "content": "Philippine Peso",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PKR",
+        "content": "Pakistan Rupee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PLN",
+        "content": "Zloty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PYG",
+        "content": "Guarani",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QAR",
+        "content": "Qatari Rial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RON",
+        "content": "Romanian Leu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RSD",
+        "content": "Serbian Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RUB",
+        "content": "Russian Ruble",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RWF",
+        "content": "Rwanda Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SAR",
+        "content": "Saudi Riyal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SBD",
+        "content": "Solomon Islands Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SCR",
+        "content": "Seychelles Rupee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SDG",
+        "content": "Sudanese Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SEK",
+        "content": "Swedish Krona",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SGD",
+        "content": "Singapore Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHP",
+        "content": "Saint Helena Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLE",
+        "content": "Leone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLL",
+        "content": "Leone",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SOS",
+        "content": "Somali Shilling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SRD",
+        "content": "Surinam Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SSP",
+        "content": "South Sudanese Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "STN",
+        "content": "Dobra",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SVC",
+        "content": "El Salvador Colon",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SYP",
+        "content": "Syrian Pound",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SZL",
+        "content": "Lilangeni",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "THB",
+        "content": "Baht",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TJS",
+        "content": "Somoni",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TMT",
+        "content": "Turkmenistan New Manat",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TND",
+        "content": "Tunisian Dinar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TOP",
+        "content": "Pa’anga",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TRY",
+        "content": "Turkish Lira",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TTD",
+        "content": "Trinidad and Tobago Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TWD",
+        "content": "New Taiwan Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TZS",
+        "content": "Tanzanian Shilling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UAH",
+        "content": "Hryvnia",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UGX",
+        "content": "Uganda Shilling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "USD",
+        "content": "US Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "USN",
+        "content": "US Dollar (Next day)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UYI",
+        "content": "Uruguay Peso en Unidades Indexadas (UI)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UYU",
+        "content": "Peso Uruguayo",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UYW",
+        "content": "Unidad Previsional",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UZS",
+        "content": "Uzbekistan Sum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VED",
+        "content": "Bolívar Soberano",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VES",
+        "content": "Bolívar Soberano",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VND",
+        "content": "Dong",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VUV",
+        "content": "Vatu",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WST",
+        "content": "Tala",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XAF",
+        "content": "CFA Franc BEAC",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XAG",
+        "content": "Silver",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XAU",
+        "content": "Gold",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XBA",
+        "content": "Bond Markets Unit European Composite Unit (EURCO)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XBB",
+        "content": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XBC",
+        "content": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XBD",
+        "content": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XCD",
+        "content": "East Caribbean Dollar",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XDR",
+        "content": "SDR (Special Drawing Right)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XOF",
+        "content": "CFA Franc BCEAO",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XPD",
+        "content": "Palladium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XPF",
+        "content": "CFP Franc",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XPT",
+        "content": "Platinum",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XSU",
+        "content": "Sucre",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XTS",
+        "content": "Codes specifically reserved for testing purposes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XUA",
+        "content": "ADB Unit of Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XXX",
+        "content": "The codes assigned for transactions where no currency is involved",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "YER",
+        "content": "Yemeni Rial",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZAR",
+        "content": "Rand",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZMW",
+        "content": "Zambian Kwacha",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZWL",
+        "content": "Zimbabwe Dollar",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 181
+  },
+  "appearsInSegments": [
+    {
+      "id": "AWD",
+      "name": "Amount with Description"
+    },
+    {
+      "id": "B3B",
+      "name": "Beginning Segment for Rail Carrier's Invoice"
+    },
+    {
+      "id": "BCI",
+      "name": "Basic Claim Information"
+    },
+    {
+      "id": "BCM",
+      "name": "Beginning Segment for Contractor Cost Data Reporting"
+    },
+    {
+      "id": "BOL",
+      "name": "Beginning Segment for the Motor Carrier Bill of Lading"
+    },
+    {
+      "id": "BOX",
+      "name": "Box Office Detail"
+    },
+    {
+      "id": "BVA",
+      "name": "Beginning Vehicle Advice"
+    },
+    {
+      "id": "C3",
+      "name": "Currency Identifier"
+    },
+    {
+      "id": "C4",
+      "name": "Alternate Amount Due"
+    },
+    {
+      "id": "CGS",
+      "name": "Charge"
+    },
+    {
+      "id": "CII",
+      "name": "Conveyance Insurance Information"
+    },
+    {
+      "id": "CMA",
+      "name": "Cooperative Market Agreement"
+    },
+    {
+      "id": "CUR",
+      "name": "Currency"
+    },
+    {
+      "id": "DAM",
+      "name": "Damage Information"
+    },
+    {
+      "id": "DVI",
+      "name": "Dynamic Vehicle Information"
+    },
+    {
+      "id": "F01",
+      "name": "Identification of Claim (Claimant Originated)"
+    },
+    {
+      "id": "F11",
+      "name": "Status"
+    },
+    {
+      "id": "F13",
+      "name": "Payment Information"
+    },
+    {
+      "id": "FIR",
+      "name": "Financial Information"
+    },
+    {
+      "id": "ICM",
+      "name": "Individual Income"
+    },
+    {
+      "id": "L1",
+      "name": "Rate and Charges"
+    },
+    {
+      "id": "MLA",
+      "name": "Mortgage Loan Audit Information"
+    },
+    {
+      "id": "MS5",
+      "name": "Shipment Rates and Charges"
+    },
+    {
+      "id": "N10",
+      "name": "Quantity and Description"
+    },
+    {
+      "id": "Q6",
+      "name": "Shipment Details"
+    },
+    {
+      "id": "RD",
+      "name": "Rate Data"
+    },
+    {
+      "id": "VAT",
+      "name": "Vehicle Attribute"
+    },
+    {
+      "id": "VC1",
+      "name": "Vehicle Detail"
+    },
+    {
+      "id": "VR",
+      "name": "Rate Origin"
+    },
+    {
+      "id": "XH",
+      "name": "Pro Forma - B13 Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "100",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=100&title=Currency+Code&signature=1b64db7b4c2bcd5a3c89c3e1b522ba32897d2e081f6e64533af892a5069dd80a",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

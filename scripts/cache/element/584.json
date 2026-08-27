@@ -1,0 +1,627 @@
+{
+  "elt": {
+    "data_element_number": "584",
+    "data_element_name": "Employment Status Code",
+    "data_element_type": "ID",
+    "definition": "Code showing the general employment status of an employee/claimant",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "00",
+        "content": "Substitute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Leave of Absence with Pay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Leave of Absence without Pay",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Active",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Apprenticeship Full-time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Active Reserve",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Flexible Work Plan",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Employee/Employer defined work hours",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AG",
+        "content": "Alerted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Assigned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Affiliated with Outside Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Adjunct",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Active Military - Overseas",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Apprenticeship Part-time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Apprenticeship",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Academy Student",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Presidential Appointee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "Active Military - USA",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Non-applicable Employment Status Category",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Contractor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Consolidated Omnibus Budget Reconciliation Act (COBRA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Continued",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Discharged or Terminated for Cause",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "Dishonorably Discharged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Deceased",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DQ",
+        "content": "Disqualified: Medical or Physical Condition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Disqualified: Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Disabled",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EO",
+        "content": "Employed by Outside Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Furloughed: Job Abolished, Force Reduction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Furloughed: Bumped or Displaced",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Furloughed: Facility Closed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FO",
+        "content": "Furloughed: Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Full-time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Honorably Discharged",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Inactive",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IR",
+        "content": "Inactive Reserves",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L1",
+        "content": "Leave of Absence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L2",
+        "content": "Administrative Leave of Absence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L3",
+        "content": "Annual Leave of Absence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L4",
+        "content": "Leave of Absence due to Bereavement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L5",
+        "content": "Jury Duty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L6",
+        "content": "Suspension",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L7",
+        "content": "Sabbatical Leave of Absence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Leave of Absence: Personal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "Leave of Absence: Education",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LF",
+        "content": "Leave of Absence: Family Medical Leave Act (FMLA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LM",
+        "content": "Leave of Absence: Maternity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Leave of Absence for Non-Military Government Request Other Than Jury Duty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LS",
+        "content": "Leave of Absence: Sickness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LU",
+        "content": "Leave of Absence: Union",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LW",
+        "content": "Leave of Absence: Without Permission, Unauthorized",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LX",
+        "content": "Leave of Absence: Military",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NE",
+        "content": "Not Employed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OS",
+        "content": "On Strike",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OT",
+        "content": "Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Promoted",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Part-time Contractual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Plan to Enlist",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Permanent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PN",
+        "content": "Part-time Noncontractual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Probationary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Part-time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "Previous",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PW",
+        "content": "Piece Worker",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Resigned: Retired",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Relocated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Reassigned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Resigned: Moved",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Recommissioned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Resigned: Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Retired Military - Overseas",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Resigned: Personal Reasons",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RR",
+        "content": "Retired Without Recall",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Retired",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RU",
+        "content": "Retired Military - USA",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RW",
+        "content": "Dual Retired Status",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Retiree is working",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SA",
+        "content": "Resigned: Accepted Separation Allowance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Separated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Self-Employed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Seasonal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SU",
+        "content": "Suspended",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Terminated",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TF",
+        "content": "Temporary Full-Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Temporary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Tenured",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Temporary Part-Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Transferred",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UK",
+        "content": "Unknown",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VO",
+        "content": "Volunteer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XD",
+        "content": "Extra Duties Not Requiring Certification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 91
+  },
+  "appearsInSegments": [
+    {
+      "id": "DPN",
+      "name": "Dependent Information"
+    },
+    {
+      "id": "ELV",
+      "name": "Employee Leave Summary"
+    },
+    {
+      "id": "EMS",
+      "name": "Employment Position"
+    },
+    {
+      "id": "ESI",
+      "name": "Employment Status Information"
+    },
+    {
+      "id": "INS",
+      "name": "Insured Benefit"
+    },
+    {
+      "id": "MPI",
+      "name": "Military Personnel Information"
+    },
+    {
+      "id": "PAT",
+      "name": "Patient Information"
+    },
+    {
+      "id": "RU2",
+      "name": "Employing Carrier Response"
+    },
+    {
+      "id": "SBR",
+      "name": "Subscriber Information"
+    },
+    {
+      "id": "SCD",
+      "name": "Sales Commission Employee Detail"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "584",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=584&title=Employment+Status+Code&signature=f069dee9f2488b93c0264bb4724b0228f9a287c7d8782ec272caddd5f52fafbf",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

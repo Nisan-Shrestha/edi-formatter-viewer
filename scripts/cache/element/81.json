@@ -1,0 +1,351 @@
+{
+  "elt": {
+    "data_element_number": "81",
+    "data_element_name": "Weight",
+    "data_element_type": "R",
+    "definition": "Numeric value of weight",
+    "maximum_length": 10,
+    "minimum_length": 1,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "AT2",
+      "name": "Bill of Lading Line Item Detail"
+    },
+    {
+      "id": "AT8",
+      "name": "Shipment Weight, Packaging and Quantity Data"
+    },
+    {
+      "id": "AT9",
+      "name": "Trailer or Container Dimension and Weight"
+    },
+    {
+      "id": "AXL",
+      "name": "Vehicle Axle Measurements"
+    },
+    {
+      "id": "BTS",
+      "name": "Beginning Segment for Train Sheets"
+    },
+    {
+      "id": "CD3",
+      "name": "Carton (Package) Detail"
+    },
+    {
+      "id": "CF2",
+      "name": "Summary Freight Bill Detail"
+    },
+    {
+      "id": "CR1",
+      "name": "Ambulance Certification"
+    },
+    {
+      "id": "CR4",
+      "name": "Enteral or Parenteral Therapy Certification"
+    },
+    {
+      "id": "CTT",
+      "name": "Transaction Totals"
+    },
+    {
+      "id": "DMA",
+      "name": "Additional Demographic Information"
+    },
+    {
+      "id": "EM",
+      "name": "Equipment Characteristics"
+    },
+    {
+      "id": "F04",
+      "name": "Weight/Volume Loss"
+    },
+    {
+      "id": "G5",
+      "name": "Scale Information"
+    },
+    {
+      "id": "G05",
+      "name": "Total Shipment Information"
+    },
+    {
+      "id": "G20",
+      "name": "Item Packing Detail"
+    },
+    {
+      "id": "G31",
+      "name": "Total Invoice Quantity"
+    },
+    {
+      "id": "G76",
+      "name": "Total Purchase Order"
+    },
+    {
+      "id": "H6",
+      "name": "Special Services"
+    },
+    {
+      "id": "HLH",
+      "name": "Health Information"
+    },
+    {
+      "id": "ID1",
+      "name": "Item Detail Dimensions"
+    },
+    {
+      "id": "ID3",
+      "name": "Dimensions Detail"
+    },
+    {
+      "id": "ID4",
+      "name": "Load Details"
+    },
+    {
+      "id": "ISS",
+      "name": "Invoice Shipment Summary"
+    },
+    {
+      "id": "L0",
+      "name": "Line Item - Quantity and Weight"
+    },
+    {
+      "id": "L3",
+      "name": "Total Weight and Charges"
+    },
+    {
+      "id": "L8",
+      "name": "Line Item Subtotal"
+    },
+    {
+      "id": "L10",
+      "name": "Weight Information"
+    },
+    {
+      "id": "L13",
+      "name": "Commodity Details"
+    },
+    {
+      "id": "LAD",
+      "name": "Lading Detail"
+    },
+    {
+      "id": "M11",
+      "name": "Manifest Bill of Lading Details"
+    },
+    {
+      "id": "MS6",
+      "name": "Shipment Quantity and Weight"
+    },
+    {
+      "id": "N7",
+      "name": "Equipment Details"
+    },
+    {
+      "id": "N10",
+      "name": "Quantity and Description"
+    },
+    {
+      "id": "OID",
+      "name": "Order Information Detail"
+    },
+    {
+      "id": "PAT",
+      "name": "Patient Information"
+    },
+    {
+      "id": "PLD",
+      "name": "Pallet Shipment Information"
+    },
+    {
+      "id": "PS",
+      "name": "Protective Service Instructions"
+    },
+    {
+      "id": "Q2",
+      "name": "Status Details (Ocean)"
+    },
+    {
+      "id": "Q6",
+      "name": "Shipment Details"
+    },
+    {
+      "id": "S5",
+      "name": "Stop-off Details"
+    },
+    {
+      "id": "SHD",
+      "name": "Shipment Detail"
+    },
+    {
+      "id": "SMO",
+      "name": "Operational Services"
+    },
+    {
+      "id": "SWD",
+      "name": "Switching Details"
+    },
+    {
+      "id": "T2",
+      "name": "Transit Inbound Lading"
+    },
+    {
+      "id": "TD1",
+      "name": "Carrier Details (Quantity and Weight)"
+    },
+    {
+      "id": "TD3",
+      "name": "Carrier Details (Equipment)"
+    },
+    {
+      "id": "TEM",
+      "name": "Pickup Totals"
+    },
+    {
+      "id": "V2",
+      "name": "Vessel Information"
+    },
+    {
+      "id": "V9",
+      "name": "Event Detail"
+    },
+    {
+      "id": "VC1",
+      "name": "Vehicle Detail"
+    },
+    {
+      "id": "W03",
+      "name": "Total Shipment Information (Warehouse)"
+    },
+    {
+      "id": "W12",
+      "name": "Warehouse Item Detail"
+    },
+    {
+      "id": "W19",
+      "name": "Warehouse Adjustment Item Detail"
+    },
+    {
+      "id": "W20",
+      "name": "Line Item Detail - Packing"
+    },
+    {
+      "id": "W28",
+      "name": "Consolidation Information"
+    },
+    {
+      "id": "W76",
+      "name": "Total Shipping Order"
+    },
+    {
+      "id": "WGP",
+      "name": "Tariff Weight Group"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "81",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=81&title=Weight&signature=2dba90548341c4ec0bb539b8955b6b904be4957d3731f47730cd3ddb7f8319d4",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

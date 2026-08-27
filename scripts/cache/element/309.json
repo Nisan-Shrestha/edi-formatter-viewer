@@ -1,0 +1,1274 @@
+{
+  "elt": {
+    "data_element_number": "309",
+    "data_element_name": "Location Qualifier",
+    "data_element_type": "ID",
+    "definition": "Code identifying type of location",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "10",
+        "content": "Nearest Cross Street",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Secondary Cross Street",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Range",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Geographic delineations established by public land survey, often six miles on the latitudinal axis",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "13",
+        "content": "Section",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Geographic delineations established by public land survey, often one mile square",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "14",
+        "content": "Quarter Section",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Geographic delineations established by public land survey, often 1/2 mile square portion of a \"section\"",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "18",
+        "content": "Marker Identifier Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Route",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Route Subdivision",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Grid Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Page",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Marker Type",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies type of facility",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "28",
+        "content": "Latitude-Longitude Source",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Map Source",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Map Reference",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Grid Source",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Aliquot",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the subdivided portion of a one square mile legal survey area section",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "33",
+        "content": "Block",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Drainhole Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "City Block",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Footage Call Direction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Location Direction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Outer Continental Lease Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Lot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Map Quadrangle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Principal Meridian",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A starting point of a rectangular land survey area",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "44",
+        "content": "Outer Continental Shelf Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Outer Continental Shelf Block",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Official Protraction Diagram",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Quarter Quarter Quarter Section",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The subdivided description for a usual ten-acre portion of a legal survey area section",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "48",
+        "content": "Quarter Quarter Section",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The subdivided description for a usual forty- acre portion of a legal survey area section",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "49",
+        "content": "Section Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Abstract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Labor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "League",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Survey",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Tier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Tract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Universal Transverse Mercator Quadrant",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A designation of a rectangular survey area used for large scale mapping",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "59",
+        "content": "Course Direction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Sender's Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Receiver's Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A",
+        "content": "Jurisdiction to Receive Credit for Uniform Commercial Code Filing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Annual Statements Mailing Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "City and State",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "All Points",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Qualifies a code that identifies a geographic area where transportation rates apply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AR",
+        "content": "Armed Services Location Designation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B",
+        "content": "Transmitting Utility",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B1",
+        "content": "Branch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Business Economic Area (BEA) Region Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Government Bill of Lading Office Code (GBLOC)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Qualifies a code that identifies the location of a government office authorized to process transportation bills of lading",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BS",
+        "content": "Place of Business",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C",
+        "content": "Consignor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Geopolitical Name Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Country of Origin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Confirmation Mailing Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Country",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Canada Customs Office Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CE",
+        "content": "Correspondence Mailing Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Congressional District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "City",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "National Rate Basis (NRB)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Consolidated Metropolitan Statistical Area (CMSA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "County/Parish and State",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "In Tank Car",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Canadian SPLC",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CY",
+        "content": "County/Parish",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Census Schedule D",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Distribution Center Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Destination (Shipping)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DL",
+        "content": "Delivery Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "District Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "District of Residence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Domicile Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Uniform Commercial Code Filing Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "Event Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Borough",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EL",
+        "content": "Employer Location",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A specific work location where an injury occurred",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F",
+        "content": "Current Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Factory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FE",
+        "content": "Freight Equalization Point",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FF",
+        "content": "Foreign Freight Forwarder Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Federal Information Processing Standards (FIPS) 55 (Named Populated Places)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "U.S. Custom's Facilities Information and Resource Management Systems (FIRMS)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FS",
+        "content": "Freight Station Accounting Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Foreign Trade Zone",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A secured area legally outside a nation's customs territory, usually located in or near customs ports of entry, industrial parks or terminal warehouse facilities; while in a zone, merchandise is not covered by a customs bond or subject to duty or excise tax",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FV",
+        "content": "Free Alongside Vessel (Free On Board [F.O.B.] Point)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Census Block Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GL",
+        "content": "Freight Station Geographic Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H",
+        "content": "Home Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Home Base Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "International Air Transport Association (IATA) Location Qualifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IB",
+        "content": "Issue Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IM",
+        "content": "Military Standard Movement Procedures (MILSTAMP)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IP",
+        "content": "Postal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "In Store",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Intermediate FOB Point",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A location indicating the point of destination is not the origin or final destination but rather at some other point",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "J",
+        "content": "Census Tract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "Census Schedule K",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Port of Embarkation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Port of Loading",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KP",
+        "content": "Government Furnished Property FOB Point",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L",
+        "content": "Local Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Local Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M",
+        "content": "Mailing Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Mill",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MO",
+        "content": "Main Campus",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Metropolitan Sampling Area (MSA) Region Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MZ",
+        "content": "Mexican Postal Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NS",
+        "content": "City/State from Points",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O",
+        "content": "Office Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OA",
+        "content": "Origin (After Loading on Equipment)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OF",
+        "content": "Other Unlisted Free On Board (FOB) Point",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An FOB Point that cannot be predetermined",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OL",
+        "content": "Open and Prepay Station List Code(SCAC & Number)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OP",
+        "content": "Other Unlisted Acceptance Point",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An acceptance Point that cannot be predetermined",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "OR",
+        "content": "Origin (Shipping Point)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OV",
+        "content": "On Vessel (Free On Board [FOB] point)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P",
+        "content": "Permanent Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Port of Arrival",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Port where shipment enters country",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PB",
+        "content": "Port of Discharge",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Port where shipment is unloaded",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PC",
+        "content": "Policy Mailing Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Place of Delivery",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Port of Entry",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Port where customs is declared",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PF",
+        "content": "Parents Address",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PG",
+        "content": "Primary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Prior Business",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Plant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PM",
+        "content": "Primary Metropolitan Statistical Area (PMSA)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PO",
+        "content": "Principal Servicing Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PP",
+        "content": "Pool Point",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PQ",
+        "content": "3 Digit U.S. ZIP",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "4 Digit U.S. ZIP",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "5 Digit U.S. ZIP",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "3 Digit Canadian Postal Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PU",
+        "content": "6 Digit Canadian Postal Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PV",
+        "content": "9 DIGIT U.S. ZIP",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PZ",
+        "content": "11 DIGIT U.S. ZIP",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q",
+        "content": "Birthplace",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Rate Area Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Qualifies a code that identifies a geographic area where transportation rates apply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RC",
+        "content": "In Rail Car",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Regional Education Service Agency",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An educational agency funded by a state or by school districts for the purpose of providing services to multiple schools or school districts",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RG",
+        "content": "Region Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Qualifies a code that identifies a geographic area where transportation rates apply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RJ",
+        "content": "Region",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Rural",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RS",
+        "content": "Standard Carrier Alpha Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Route Administrative Message To",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Secondary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Suburban",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "City/State and Points Within",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "School District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Summer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Storage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "School Campus Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "U.S. SPLC",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SN",
+        "content": "Store Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "State/Province",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "School",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "In Storage Tank",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SW",
+        "content": "Switching District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Tank",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TC",
+        "content": "Transcontinental Freight Bureau",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Tribal Land",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Terminal Cargo Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TM",
+        "content": "Terminal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TN",
+        "content": "Township",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Temporary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Rail Territory",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Taxing District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UN",
+        "content": "United Nations Location Code (UNLOCODE)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UR",
+        "content": "Urban",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Business Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VA",
+        "content": "Vacation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VI",
+        "content": "Village",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VS",
+        "content": "Vessel Stowage Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W",
+        "content": "Worldwide Geographic Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WF",
+        "content": "Wharf",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WH",
+        "content": "Warehouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WI",
+        "content": "Winter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X1",
+        "content": "National Center for Education Statistics Locale Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZN",
+        "content": "Zone Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Qualifies a code that identifies a geographic area where transportation rates apply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 184
+  },
+  "appearsInSegments": [
+    {
+      "id": "B4",
+      "name": "Beginning Segment for Inquiry or Reply"
+    },
+    {
+      "id": "CHB",
+      "name": "Chargeback Information"
+    },
+    {
+      "id": "FOB",
+      "name": "F.O.B. Related Instructions"
+    },
+    {
+      "id": "GR2",
+      "name": "Train Data"
+    },
+    {
+      "id": "GR4",
+      "name": "Loading Cluster"
+    },
+    {
+      "id": "GY",
+      "name": "Geography"
+    },
+    {
+      "id": "M2",
+      "name": "Sales/Delivery Terms"
+    },
+    {
+      "id": "M20",
+      "name": "Permit to Transfer Request Details"
+    },
+    {
+      "id": "N4",
+      "name": "Geographic Location"
+    },
+    {
+      "id": "P5",
+      "name": "Port Function"
+    },
+    {
+      "id": "PPA",
+      "name": "Property Location"
+    },
+    {
+      "id": "PR1",
+      "name": "Price Request Parameter List 1"
+    },
+    {
+      "id": "R4",
+      "name": "Port or Terminal"
+    },
+    {
+      "id": "R2A",
+      "name": "Route Information with Preference"
+    },
+    {
+      "id": "REA",
+      "name": "Real Estate Property Information"
+    },
+    {
+      "id": "S9",
+      "name": "Stop-off Station"
+    },
+    {
+      "id": "SCL",
+      "name": "Rate Basis/Scales"
+    },
+    {
+      "id": "SMR",
+      "name": "Cross Reference"
+    },
+    {
+      "id": "TAX",
+      "name": "Tax Reference"
+    },
+    {
+      "id": "TCD",
+      "name": "Itemized Call Detail"
+    },
+    {
+      "id": "TD5",
+      "name": "Carrier Details (Routing Sequence/Transit Time)"
+    },
+    {
+      "id": "W28",
+      "name": "Consolidation Information"
+    },
+    {
+      "id": "X01",
+      "name": "Automated Manifest Archive Status Details"
+    },
+    {
+      "id": "Y4",
+      "name": "Container Release"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "309",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=309&title=Location+Qualifier&signature=f2e75837f6289c39b82c66573b2b721d66e91b165cc7992358d1ec927fcfa3b7",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

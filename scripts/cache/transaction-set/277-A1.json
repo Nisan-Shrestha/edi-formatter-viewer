@@ -1,0 +1,1421 @@
+{
+  "appearsIn": [
+    "x12-hipaa-005010"
+  ],
+  "transaction": {
+    "purpose": "This X12 Transaction Set contains the format and establishes the data contents of the Health Care Information Status Notification Transaction Set (277) for use within the context of an Electronic Data Interchange (EDI) environment. This transaction set can be used by a health care payer or authorized agent to notify a provider, recipient, or authorized agent regarding the status of a health care claim or encounter or to request additional information from the provider regarding a health care claim or encounter, health care services review, or transactions related to the provisions of health care. This transaction set is not intended to replace the Health Care Claim Payment/Advice Transaction Set (835) and therefore, will not be used for account payment posting. The notification may be at a summary or service line detail level. The notification may be solicited or unsolicited.",
+    "transaction_set_id": "277",
+    "transaction_set_name": "X212 - Status Request Response",
+    "functional_group_id": "HN",
+    "heading": [
+      {
+        "purpose": "To indicate the start of a transaction set and to assign a control number",
+        "segment_id": "ST",
+        "segment_name": "Transaction Set Header",
+        "elements": [],
+        "area": "1",
+        "requirement": "M",
+        "notes": [],
+        "segmentLookupKey": "1::0100:ST",
+        "maximum_use": "1",
+        "sequence": "0100"
+      },
+      {
+        "purpose": "To define the business hierarchical structure of the transaction set and identify the business application purpose and reference data, i.e., number, date, and time",
+        "segment_id": "BHT",
+        "segment_name": "Beginning of Hierarchical Transaction",
+        "elements": [],
+        "area": "1",
+        "requirement": "M",
+        "notes": [],
+        "segmentLookupKey": "1::0200:BHT",
+        "maximum_use": "1",
+        "sequence": "0200"
+      }
+    ],
+    "detail": [
+      {
+        "transaction_set_id": "277-A1",
+        "area": "2",
+        "requirement": "M",
+        "sequence": "0100",
+        "loop_level": 2,
+        "loop_identifier": "2000A",
+        "loop_repeat": ">1",
+        "content": [
+          {
+            "purpose": "To identify dependencies among and the content of hierarchically related groups of data segments",
+            "segment_id": "HL",
+            "segment_name": "Information Source Level",
+            "elements": [],
+            "area": "2",
+            "requirement": "M",
+            "notes": [
+              {
+                "content": "This entity is the payer who has the current status information for the specified claims.",
+                "paragraph_number": "1",
+                "note_type": "industry"
+              }
+            ],
+            "segmentLookupKey": "2:2000A:0100:HL",
+            "maximum_use": "1",
+            "sequence": "0100"
+          },
+          {
+            "transaction_set_id": "277-A1",
+            "area": "2",
+            "requirement": "M",
+            "sequence": "0500",
+            "loop_level": 2,
+            "loop_identifier": "2100A",
+            "loop_repeat": "1",
+            "content": [
+              {
+                "purpose": "To supply the full name of an individual or organizational entity",
+                "segment_id": "NM1",
+                "segment_name": "Payer Name",
+                "elements": [],
+                "relational_conditions": [
+                  {
+                    "elements": [
+                      "08",
+                      "09"
+                    ],
+                    "type": "P"
+                  },
+                  {
+                    "elements": [
+                      "11",
+                      "10"
+                    ],
+                    "type": "C"
+                  },
+                  {
+                    "elements": [
+                      "12",
+                      "03"
+                    ],
+                    "type": "C"
+                  }
+                ],
+                "area": "2",
+                "requirement": "M",
+                "notes": [],
+                "segmentLookupKey": "2:2100A:0500:NM1",
+                "maximum_use": "1",
+                "sequence": "0500"
+              },
+              {
+                "purpose": "To identify a person or office to whom administrative communications should be directed",
+                "segment_id": "PER",
+                "segment_name": "Payer Contact Information",
+                "elements": [],
+                "relational_conditions": [
+                  {
+                    "elements": [
+                      "03",
+                      "04"
+                    ],
+                    "type": "P"
+                  },
+                  {
+                    "elements": [
+                      "05",
+                      "06"
+                    ],
+                    "type": "P"
+                  },
+                  {
+                    "elements": [
+                      "07",
+                      "08"
+                    ],
+                    "type": "P"
+                  }
+                ],
+                "area": "2",
+                "requirement": "O",
+                "notes": [
+                  {
+                    "content": "Required when the payer's contact information is not otherwise specified in a Trading Partner Agreement and the Information Receiver does not know how to contact the payer. If not required by this implementation guide, may be provided at the sender's discretion, but cannot be required by the receiver.",
+                    "paragraph_number": "1",
+                    "note_type": "industry"
+                  },
+                  {
+                    "content": "When the communication number represents a telephone number in the United States and other countries using the North American Dialing Plan (for voice, data, fax, etc.), the communication number should always include the area code and phone number using the format AAABBBCCCC. A telephone extension, when applicable is reported in the communication number immediately after the telephone number.",
+                    "paragraph_number": "1",
+                    "note_type": "industry"
+                  }
+                ],
+                "segmentLookupKey": "2:2100A:0800:PER",
+                "maximum_use": "1",
+                "sequence": "0800"
+              }
+            ]
+          },
+          {
+            "transaction_set_id": "277-A1",
+            "area": "2",
+            "requirement": "M",
+            "sequence": "0100",
+            "loop_level": 3,
+            "loop_identifier": "2000B",
+            "loop_repeat": ">1",
+            "content": [
+              {
+                "purpose": "To identify dependencies among and the content of hierarchically related groups of data segments",
+                "segment_id": "HL",
+                "segment_name": "Information Receiver Level",
+                "elements": [],
+                "area": "2",
+                "requirement": "M",
+                "notes": [
+                  {
+                    "content": "This entity expects a response from the Information Source. See Section 1.4.1 Transaction Participants for more information on the Information Receiver.",
+                    "paragraph_number": "1",
+                    "note_type": "industry"
+                  }
+                ],
+                "segmentLookupKey": "3:2000B:0100:HL",
+                "maximum_use": "1",
+                "sequence": "0100"
+              },
+              {
+                "transaction_set_id": "277-A1",
+                "area": "2",
+                "requirement": "M",
+                "sequence": "0500",
+                "loop_level": 3,
+                "loop_identifier": "2100B",
+                "loop_repeat": "1",
+                "content": [
+                  {
+                    "purpose": "To supply the full name of an individual or organizational entity",
+                    "segment_id": "NM1",
+                    "segment_name": "Information Receiver Name",
+                    "elements": [],
+                    "relational_conditions": [
+                      {
+                        "elements": [
+                          "08",
+                          "09"
+                        ],
+                        "type": "P"
+                      },
+                      {
+                        "elements": [
+                          "11",
+                          "10"
+                        ],
+                        "type": "C"
+                      },
+                      {
+                        "elements": [
+                          "12",
+                          "03"
+                        ],
+                        "type": "C"
+                      }
+                    ],
+                    "area": "2",
+                    "requirement": "M",
+                    "notes": [
+                      {
+                        "content": "This is the individual or organization requesting to receive the status information.;",
+                        "paragraph_number": "1",
+                        "note_type": "industry"
+                      }
+                    ],
+                    "segmentLookupKey": "3:2100B:0500:NM1",
+                    "maximum_use": "1",
+                    "sequence": "0500"
+                  }
+                ]
+              },
+              {
+                "transaction_set_id": "277-A1",
+                "area": "2",
+                "requirement": "O",
+                "sequence": "0900",
+                "loop_level": 3,
+                "loop_identifier": "2200B",
+                "loop_repeat": "1",
+                "content": [
+                  {
+                    "purpose": "To uniquely identify a transaction to an application",
+                    "segment_id": "TRN",
+                    "segment_name": "Information Receiver Trace Identifier",
+                    "elements": [],
+                    "area": "2",
+                    "requirement": "M",
+                    "notes": [
+                      {
+                        "content": "Required when rejecting claim status requests for errors at Information Source or Information Receiver levels. If not required by this implementation guide, do not send.",
+                        "paragraph_number": "1",
+                        "note_type": "industry"
+                      },
+                      {
+                        "content": "If reporting error status at this level, 2000C, 2000D and 2000E Loops are not used.",
+                        "paragraph_number": "1",
+                        "note_type": "industry"
+                      }
+                    ],
+                    "segmentLookupKey": "3:2200B:0900:TRN",
+                    "maximum_use": "1",
+                    "sequence": "0900"
+                  },
+                  {
+                    "purpose": "To report the status, required action, and paid information of a claim or service line",
+                    "segment_id": "STC",
+                    "segment_name": "Information Receiver Status Information",
+                    "elements": [],
+                    "area": "2",
+                    "requirement": "M",
+                    "notes": [
+                      {
+                        "content": "See Section 1.4.3 - Status Information (STC) Segment Usage for specific STC segment information related to the hierarchical level, composites and code use.",
+                        "paragraph_number": "1",
+                        "note_type": "industry"
+                      }
+                    ],
+                    "segmentLookupKey": "3:2200B:1000:STC",
+                    "maximum_use": ">1",
+                    "sequence": "1000"
+                  }
+                ]
+              },
+              {
+                "transaction_set_id": "277-A1",
+                "area": "2",
+                "requirement": "O",
+                "sequence": "0100",
+                "loop_level": 4,
+                "loop_identifier": "2000C",
+                "loop_repeat": ">1",
+                "content": [
+                  {
+                    "purpose": "To identify dependencies among and the content of hierarchically related groups of data segments",
+                    "segment_id": "HL",
+                    "segment_name": "Service Provider Level",
+                    "elements": [],
+                    "area": "2",
+                    "requirement": "M",
+                    "notes": [
+                      {
+                        "content": "Required when status was not reported at the Information Receiver level. If not required by this implementation guide, do not send.",
+                        "paragraph_number": "1",
+                        "note_type": "industry"
+                      },
+                      {
+                        "content": "This entity delivered the health care service. See Section 1.4.1 Transaction Participants for more information on the Provider.",
+                        "paragraph_number": "1",
+                        "note_type": "industry"
+                      }
+                    ],
+                    "segmentLookupKey": "4:2000C:0100:HL",
+                    "maximum_use": "1",
+                    "sequence": "0100"
+                  },
+                  {
+                    "transaction_set_id": "277-A1",
+                    "area": "2",
+                    "requirement": "M",
+                    "sequence": "0500",
+                    "loop_level": 4,
+                    "loop_identifier": "2100C",
+                    "loop_repeat": "2",
+                    "content": [
+                      {
+                        "purpose": "To supply the full name of an individual or organizational entity",
+                        "segment_id": "NM1",
+                        "segment_name": "Provider Name",
+                        "elements": [],
+                        "relational_conditions": [
+                          {
+                            "elements": [
+                              "08",
+                              "09"
+                            ],
+                            "type": "P"
+                          },
+                          {
+                            "elements": [
+                              "11",
+                              "10"
+                            ],
+                            "type": "C"
+                          },
+                          {
+                            "elements": [
+                              "12",
+                              "03"
+                            ],
+                            "type": "C"
+                          }
+                        ],
+                        "area": "2",
+                        "requirement": "M",
+                        "notes": [
+                          {
+                            "content": "During the transition to NPI, for those health care providers covered under the NPI mandate, two iterations of the 2100C Loop may be sent to accommodate reporting dual provider identification numbers (NPI and Legacy). When two iterations are reported, the NPI number will be in the iteration where the NM108 qualifier will be 'XX' and the legacy number will be in the iteration where the NM108 qualifier will be either 'SV' or 'FI'.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          },
+                          {
+                            "content": "After the transition to NPI, for those health care providers covered under the NPI mandate, only one iteration of the 2100C loop may be sent with the NPI reported in the NM109 and NM108=XX.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          }
+                        ],
+                        "segmentLookupKey": "4:2100C:0500:NM1",
+                        "maximum_use": "1",
+                        "sequence": "0500"
+                      }
+                    ]
+                  },
+                  {
+                    "transaction_set_id": "277-A1",
+                    "area": "2",
+                    "requirement": "O",
+                    "sequence": "0900",
+                    "loop_level": 4,
+                    "loop_identifier": "2200C",
+                    "loop_repeat": "1",
+                    "content": [
+                      {
+                        "purpose": "To uniquely identify a transaction to an application",
+                        "segment_id": "TRN",
+                        "segment_name": "Provider of Service Trace Identifier",
+                        "elements": [],
+                        "area": "2",
+                        "requirement": "M",
+                        "notes": [
+                          {
+                            "content": "Required when rejecting the claim status request(s) for errors at the provider level. If not required by this implementation guide, do not send.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          },
+                          {
+                            "content": "If reporting error status at this level, the 2000D and 2000E Loops related to this provider are not used.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          },
+                          {
+                            "content": "The TRN Segment is syntactically required in order to use the Loop 2200C STC. TRN02 can be either a default value of zero (0) or any value the Information Source chooses to assign.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          }
+                        ],
+                        "segmentLookupKey": "4:2200C:0900:TRN",
+                        "maximum_use": "1",
+                        "sequence": "0900"
+                      },
+                      {
+                        "purpose": "To report the status, required action, and paid information of a claim or service line",
+                        "segment_id": "STC",
+                        "segment_name": "Provider Status Information",
+                        "elements": [],
+                        "area": "2",
+                        "requirement": "M",
+                        "notes": [
+                          {
+                            "content": "See Section 1.4.3 - Status Information (STC) Segment Usage for specific STC segment information related to the hierarchical level, composites and code use.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          }
+                        ],
+                        "segmentLookupKey": "4:2200C:1000:STC",
+                        "maximum_use": ">1",
+                        "sequence": "1000"
+                      }
+                    ]
+                  },
+                  {
+                    "transaction_set_id": "277-A1",
+                    "area": "2",
+                    "requirement": "O",
+                    "sequence": "0100",
+                    "loop_level": 5,
+                    "loop_identifier": "2000D",
+                    "loop_repeat": ">1",
+                    "content": [
+                      {
+                        "purpose": "To identify dependencies among and the content of hierarchically related groups of data segments",
+                        "segment_id": "HL",
+                        "segment_name": "Subscriber Level",
+                        "elements": [],
+                        "area": "2",
+                        "requirement": "M",
+                        "notes": [
+                          {
+                            "content": "When the patient is the subscriber or a dependent with a unique identification number, the claim status response information is reflected in the 2200D Loop under the Subscriber HL, 2000D Loop (HL03 = 22). The Dependent HL, 2000E Loop is not used. See Section 1.4.1.1 for more information on defining the patient.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          },
+                          {
+                            "content": "Required when the patient is the subscriber or a dependent with a unique identification number and status was not reported at the Provider level. If not required by this implementation guide, do not send.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          },
+                          {
+                            "content": "When requesting and responding to claim status for both a subscriber and a dependent of that subscriber, the Subscriber HL Loop 2000D must be followed by the subscriber's claim status data, Loop 2200D. In this instance, HL04=0 would be used. Then the Subscriber HL Loop 2000D must be repeated prior to the dependent HL Loop 2000E and their corresponding claim status data, Loop 2200E. In this instance, HL04=1 would be used. See Section 1.4.2.3 for an example of this structure.",
+                            "paragraph_number": "1",
+                            "note_type": "industry"
+                          }
+                        ],
+                        "segmentLookupKey": "5:2000D:0100:HL",
+                        "maximum_use": "1",
+                        "sequence": "0100"
+                      },
+                      {
+                        "transaction_set_id": "277-A1",
+                        "area": "2",
+                        "requirement": "M",
+                        "sequence": "0500",
+                        "loop_level": 5,
+                        "loop_identifier": "2100D",
+                        "loop_repeat": "1",
+                        "content": [
+                          {
+                            "purpose": "To supply the full name of an individual or organizational entity",
+                            "segment_id": "NM1",
+                            "segment_name": "Subscriber Name",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "08",
+                                  "09"
+                                ],
+                                "type": "P"
+                              },
+                              {
+                                "elements": [
+                                  "11",
+                                  "10"
+                                ],
+                                "type": "C"
+                              },
+                              {
+                                "elements": [
+                                  "12",
+                                  "03"
+                                ],
+                                "type": "C"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "M",
+                            "notes": [],
+                            "segmentLookupKey": "5:2100D:0500:NM1",
+                            "maximum_use": "1",
+                            "sequence": "0500"
+                          }
+                        ]
+                      },
+                      {
+                        "transaction_set_id": "277-A1",
+                        "area": "2",
+                        "requirement": "O",
+                        "sequence": "0900",
+                        "loop_level": 5,
+                        "loop_identifier": "2200D",
+                        "loop_repeat": ">1",
+                        "content": [
+                          {
+                            "purpose": "To uniquely identify a transaction to an application",
+                            "segment_id": "TRN",
+                            "segment_name": "Claim Status Tracking Number",
+                            "elements": [],
+                            "area": "2",
+                            "requirement": "M",
+                            "notes": [
+                              {
+                                "content": "This is the trace or reference number from the originator of the transaction that was provided for this patient's 276 request.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "Required when the patient is the subscriber or a dependent with a unique identification number. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "When the patient is not the subscriber or a dependent with a unique identification number, the Loop 2200E TRN and subsequent segments will be used to reflect the claim status information.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:0900:TRN",
+                            "maximum_use": "1",
+                            "sequence": "0900"
+                          },
+                          {
+                            "purpose": "To report the status, required action, and paid information of a claim or service line",
+                            "segment_id": "STC",
+                            "segment_name": "Claim Level Status Information",
+                            "elements": [],
+                            "area": "2",
+                            "requirement": "M",
+                            "notes": [
+                              {
+                                "content": "See Section 1.4.3 - Status Information (STC) Segment Usage for specific STC segment information related to the hierarchical level, composites and code use.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1000:STC",
+                            "maximum_use": ">1",
+                            "sequence": "1000"
+                          },
+                          {
+                            "purpose": "To specify identifying information",
+                            "segment_id": "REF",
+                            "segment_name": "Payer Claim Control Number",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "02",
+                                  "03"
+                                ],
+                                "type": "R"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "Required when a claim is located in the Information Source's system. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "This is the payer's assigned control number, also known as, Internal Control Number (ICN), Document Control Number (DCN), or Claim Control Number (CCN).",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1100:REF",
+                            "maximum_use": "1",
+                            "sequence": "1100"
+                          },
+                          {
+                            "purpose": "To specify identifying information",
+                            "segment_id": "REF",
+                            "segment_name": "Institutional Bill Type Identification",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "02",
+                                  "03"
+                                ],
+                                "type": "R"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "Required on institutional claims when different than the value submitted on the 276 request. If not required by this implementation guide, may be provided at the sender's discretion but cannot be required by the receiver.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1120:REF",
+                            "maximum_use": "1",
+                            "sequence": "1100"
+                          },
+                          {
+                            "purpose": "To specify identifying information",
+                            "segment_id": "REF",
+                            "segment_name": "Patient Control Number",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "02",
+                                  "03"
+                                ],
+                                "type": "R"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "Required when the Patient Control Number was submitted on the 276 request or when available on claims located in the Information Source's system. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "The maximum number of characters supported for the Patient Control Number is `20'.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1145:REF",
+                            "maximum_use": "1",
+                            "sequence": "1100"
+                          },
+                          {
+                            "purpose": "To specify identifying information",
+                            "segment_id": "REF",
+                            "segment_name": "Pharmacy Prescription Number",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "02",
+                                  "03"
+                                ],
+                                "type": "R"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "Required when the Pharmacy Prescription Number was submitted on the 276 request or when available on claims located in the Information Source's system. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1150:REF",
+                            "maximum_use": "1",
+                            "sequence": "1100"
+                          },
+                          {
+                            "purpose": "To specify identifying information",
+                            "segment_id": "REF",
+                            "segment_name": "Voucher Identifier",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "02",
+                                  "03"
+                                ],
+                                "type": "R"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "Required when a voucher identifier is associated with the response claim. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "Some payers assign voucher identifiers to a group of claims as part of the payment process prior to payment being issued.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1155:REF",
+                            "maximum_use": "1",
+                            "sequence": "1100"
+                          },
+                          {
+                            "purpose": "To specify identifying information",
+                            "segment_id": "REF",
+                            "segment_name": "Claim Identification Number For Clearinghouses and Other Transmission Intermediaries",
+                            "elements": [],
+                            "relational_conditions": [
+                              {
+                                "elements": [
+                                  "02",
+                                  "03"
+                                ],
+                                "type": "R"
+                              }
+                            ],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "Required when received on the 276 status request. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1160:REF",
+                            "maximum_use": "1",
+                            "sequence": "1100"
+                          },
+                          {
+                            "purpose": "To specify any or all of a date, a time, or a time period",
+                            "segment_id": "DTP",
+                            "segment_name": "Claim Service Date",
+                            "elements": [],
+                            "area": "2",
+                            "requirement": "O",
+                            "notes": [
+                              {
+                                "content": "For professional claims, this date is derived from the service level dates.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "When reporting a claim level date, use the date from the Information Source's system for claim matches, otherwise return the date from the 276 status request.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "Required for institutional claims or for professional and dental claims when the service line date is not used. If not required by this implementation guide, may be provided at the sender's discretion but cannot be required by the receiver.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "5:2200D:1200:DTP",
+                            "maximum_use": "1",
+                            "sequence": "1200"
+                          },
+                          {
+                            "transaction_set_id": "277-A1",
+                            "area": "2",
+                            "requirement": "O",
+                            "sequence": "1800",
+                            "loop_level": 5,
+                            "loop_identifier": "2220D",
+                            "loop_repeat": ">1",
+                            "content": [
+                              {
+                                "purpose": "To supply payment and control information to a provider for a particular service",
+                                "segment_id": "SVC",
+                                "segment_name": "Service Line Information",
+                                "elements": [],
+                                "area": "2",
+                                "requirement": "M",
+                                "notes": [
+                                  {
+                                    "content": "Required when reporting status for Service Lines. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  },
+                                  {
+                                    "content": "For Institutional claims, when both an NUBC revenue code and a HCPCS or HIPPS code are reported, the HCPCS or HIPPS code is reported in SVC01-2 and the revenue code is reported in SVC04. When only a revenue code is used, it is reported in SVC01-2.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "5:2220D:1800:SVC",
+                                "maximum_use": "1",
+                                "sequence": "1800"
+                              },
+                              {
+                                "purpose": "To report the status, required action, and paid information of a claim or service line",
+                                "segment_id": "STC",
+                                "segment_name": "Service Line Status Information",
+                                "elements": [],
+                                "area": "2",
+                                "requirement": "M",
+                                "notes": [
+                                  {
+                                    "content": "See Section 1.4.3 - Status Information (STC) Segment Usage for specific STC segment information related to the hierarchical level, composites and code use.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "5:2220D:1900:STC",
+                                "maximum_use": ">1",
+                                "sequence": "1900"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Service Line Item Identification",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required when the Service Line Item Identification was submitted on the 276 request and service level status is reported. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "5:2220D:2000:REF",
+                                "maximum_use": "1",
+                                "sequence": "2000"
+                              },
+                              {
+                                "purpose": "To specify any or all of a date, a time, or a time period",
+                                "segment_id": "DTP",
+                                "segment_name": "Service Line Date",
+                                "elements": [],
+                                "area": "2",
+                                "requirement": "M",
+                                "notes": [],
+                                "segmentLookupKey": "5:2220D:2100:DTP",
+                                "maximum_use": "1",
+                                "sequence": "2100"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "transaction_set_id": "277-A1",
+                        "area": "2",
+                        "requirement": "O",
+                        "sequence": "0100",
+                        "loop_level": 6,
+                        "loop_identifier": "2000E",
+                        "loop_repeat": ">1",
+                        "content": [
+                          {
+                            "purpose": "To identify dependencies among and the content of hierarchically related groups of data segments",
+                            "segment_id": "HL",
+                            "segment_name": "Dependent Level",
+                            "elements": [],
+                            "area": "2",
+                            "requirement": "M",
+                            "notes": [
+                              {
+                                "content": "When the patient is a dependent, the claim status response information is reflected in the 2200E Loop under the Dependent HL, 2000E Loop (HL03 = 23). See Section 1.4.1.1 for more information on defining the patient.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              },
+                              {
+                                "content": "Required when the patient is a dependent who does not have a unique identification number. If not required by this implementation guide, do not send.",
+                                "paragraph_number": "1",
+                                "note_type": "industry"
+                              }
+                            ],
+                            "segmentLookupKey": "6:2000E:0100:HL",
+                            "maximum_use": "1",
+                            "sequence": "0100"
+                          },
+                          {
+                            "transaction_set_id": "277-A1",
+                            "area": "2",
+                            "requirement": "M",
+                            "sequence": "0500",
+                            "loop_level": 6,
+                            "loop_identifier": "2100E",
+                            "loop_repeat": "1",
+                            "content": [
+                              {
+                                "purpose": "To supply the full name of an individual or organizational entity",
+                                "segment_id": "NM1",
+                                "segment_name": "Dependent Name",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "08",
+                                      "09"
+                                    ],
+                                    "type": "P"
+                                  },
+                                  {
+                                    "elements": [
+                                      "11",
+                                      "10"
+                                    ],
+                                    "type": "C"
+                                  },
+                                  {
+                                    "elements": [
+                                      "12",
+                                      "03"
+                                    ],
+                                    "type": "C"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "M",
+                                "notes": [],
+                                "segmentLookupKey": "6:2100E:0500:NM1",
+                                "maximum_use": "1",
+                                "sequence": "0500"
+                              }
+                            ]
+                          },
+                          {
+                            "transaction_set_id": "277-A1",
+                            "area": "2",
+                            "requirement": "M",
+                            "sequence": "0900",
+                            "loop_level": 6,
+                            "loop_identifier": "2200E",
+                            "loop_repeat": ">1",
+                            "content": [
+                              {
+                                "purpose": "To uniquely identify a transaction to an application",
+                                "segment_id": "TRN",
+                                "segment_name": "Claim Status Tracking Number",
+                                "elements": [],
+                                "area": "2",
+                                "requirement": "M",
+                                "notes": [
+                                  {
+                                    "content": "This is the trace or reference number from the originator of the transaction that was provided for this patient's 276 request.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:0900:TRN",
+                                "maximum_use": "1",
+                                "sequence": "0900"
+                              },
+                              {
+                                "purpose": "To report the status, required action, and paid information of a claim or service line",
+                                "segment_id": "STC",
+                                "segment_name": "Claim Level Status Information",
+                                "elements": [],
+                                "area": "2",
+                                "requirement": "M",
+                                "notes": [
+                                  {
+                                    "content": "See Section 1.4.3 - Status Information (STC) Segment Usage for specific STC segment information related to the hierarchical level, composites and code use.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1000:STC",
+                                "maximum_use": ">1",
+                                "sequence": "1000"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Payer Claim Control Number",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required when a claim is located in the Information Source's system. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  },
+                                  {
+                                    "content": "This is the payer's assigned control number, also known as, Internal Control Number (ICN), Document Control Number (DCN), or Claim Control Number (CCN).",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1100:REF",
+                                "maximum_use": "1",
+                                "sequence": "1100"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Institutional Bill Type Identification",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required on institutional claims when different than the value submitted on the 276 request. If not required by this implementation guide, may be provided at the sender's discretion but cannot be required by the receiver.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1120:REF",
+                                "maximum_use": "1",
+                                "sequence": "1100"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Patient Control Number",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required when the Patient Control Number was submitted on the 276 request or when available on claims located in the Information Source's system. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  },
+                                  {
+                                    "content": "The maximum number of characters supported for the Patient Control Number is `20'.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1145:REF",
+                                "maximum_use": "1",
+                                "sequence": "1100"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Pharmacy Prescription Number",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required when the Pharmacy Prescription Number was submitted on the 276 request or when available on claims located in the Information Source's system. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1150:REF",
+                                "maximum_use": "1",
+                                "sequence": "1100"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Voucher Identifier",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required when a voucher identifier is associated with the response claim. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  },
+                                  {
+                                    "content": "Some payers assign voucher identifiers to a group of claims as part of the payment process prior to payment being issued.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1155:REF",
+                                "maximum_use": "1",
+                                "sequence": "1100"
+                              },
+                              {
+                                "purpose": "To specify identifying information",
+                                "segment_id": "REF",
+                                "segment_name": "Claim Identification Number For Clearinghouses and Other Transmission Intermediaries",
+                                "elements": [],
+                                "relational_conditions": [
+                                  {
+                                    "elements": [
+                                      "02",
+                                      "03"
+                                    ],
+                                    "type": "R"
+                                  }
+                                ],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "Required when received on the 276 status request. If not required by this implementation guide, do not send.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1160:REF",
+                                "maximum_use": "1",
+                                "sequence": "1100"
+                              },
+                              {
+                                "purpose": "To specify any or all of a date, a time, or a time period",
+                                "segment_id": "DTP",
+                                "segment_name": "Claim Service Date",
+                                "elements": [],
+                                "area": "2",
+                                "requirement": "O",
+                                "notes": [
+                                  {
+                                    "content": "For professional claims, this date is derived from the service level dates.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  },
+                                  {
+                                    "content": "When reporting a claim level date, use the date from the Information Source's system for claim matches, otherwise return the date from the 276 status request.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  },
+                                  {
+                                    "content": "Required for institutional claims or for professional and dental claims when the service line date is not used. If not required by this implementation guide, may be provided at the sender's discretion but cannot be required by the receiver.",
+                                    "paragraph_number": "1",
+                                    "note_type": "industry"
+                                  }
+                                ],
+                                "segmentLookupKey": "6:2200E:1200:DTP",
+                                "maximum_use": "1",
+                                "sequence": "1200"
+                              },
+                              {
+                                "transaction_set_id": "277-A1",
+                                "area": "2",
+                                "requirement": "O",
+                                "sequence": "1800",
+                                "loop_level": 6,
+                                "loop_identifier": "2220E",
+                                "loop_repeat": ">1",
+                                "content": [
+                                  {
+                                    "purpose": "To supply payment and control information to a provider for a particular service",
+                                    "segment_id": "SVC",
+                                    "segment_name": "Service Line Information",
+                                    "elements": [],
+                                    "area": "2",
+                                    "requirement": "M",
+                                    "notes": [
+                                      {
+                                        "content": "Required when reporting status for Service Lines. If not required by this implementation guide, do not send.",
+                                        "paragraph_number": "1",
+                                        "note_type": "industry"
+                                      },
+                                      {
+                                        "content": "For Institutional claims, when both an NUBC revenue code and a HCPCS or HIPPS code are reported, the HCPCS or HIPPS code is reported in SVC01-2 and the revenue code is reported in SVC04. When only a revenue code is used, it is reported in SVC01-2.",
+                                        "paragraph_number": "1",
+                                        "note_type": "industry"
+                                      }
+                                    ],
+                                    "segmentLookupKey": "6:2220E:1800:SVC",
+                                    "maximum_use": "1",
+                                    "sequence": "1800"
+                                  },
+                                  {
+                                    "purpose": "To report the status, required action, and paid information of a claim or service line",
+                                    "segment_id": "STC",
+                                    "segment_name": "Service Line Status Information",
+                                    "elements": [],
+                                    "area": "2",
+                                    "requirement": "M",
+                                    "notes": [
+                                      {
+                                        "content": "See Section 1.4.3 - Status Information (STC) Segment Usage for specific STC segment information related to the hierarchical level, composites and code use.",
+                                        "paragraph_number": "1",
+                                        "note_type": "industry"
+                                      }
+                                    ],
+                                    "segmentLookupKey": "6:2220E:1900:STC",
+                                    "maximum_use": ">1",
+                                    "sequence": "1900"
+                                  },
+                                  {
+                                    "purpose": "To specify identifying information",
+                                    "segment_id": "REF",
+                                    "segment_name": "Service Line Item Identification",
+                                    "elements": [],
+                                    "relational_conditions": [
+                                      {
+                                        "elements": [
+                                          "02",
+                                          "03"
+                                        ],
+                                        "type": "R"
+                                      }
+                                    ],
+                                    "area": "2",
+                                    "requirement": "O",
+                                    "notes": [
+                                      {
+                                        "content": "Required when the Service Line Item Identification was submitted on the 276 request and service level status is reported. If not required by this implementation guide, do not send.",
+                                        "paragraph_number": "1",
+                                        "note_type": "industry"
+                                      }
+                                    ],
+                                    "segmentLookupKey": "6:2220E:2000:REF",
+                                    "maximum_use": "1",
+                                    "sequence": "2000"
+                                  },
+                                  {
+                                    "purpose": "To specify any or all of a date, a time, or a time period",
+                                    "segment_id": "DTP",
+                                    "segment_name": "Service Line Date",
+                                    "elements": [],
+                                    "area": "2",
+                                    "requirement": "M",
+                                    "notes": [],
+                                    "segmentLookupKey": "6:2220E:2100:DTP",
+                                    "maximum_use": "1",
+                                    "sequence": "2100"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "purpose": "To indicate the end of the transaction set and provide the count of the transmitted segments (including the beginning (ST) and ending (SE) segments)",
+        "segment_id": "SE",
+        "segment_name": "Transaction Set Trailer",
+        "elements": [],
+        "area": "2",
+        "requirement": "M",
+        "notes": [],
+        "segmentLookupKey": "7::2700:SE",
+        "maximum_use": "1",
+        "sequence": "2700"
+      }
+    ],
+    "transaction_set_addendum": "A1",
+    "summary": []
+  },
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-hipaa-005010",
+  "set": "277-A1",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=transactionSet&release=x12-hipaa-005010&id=277&title=X212+-+Status+Request+Response&signature=53b58c77bd8564640f0842df8b690835c134302d95b50e540e1c93dd401d0664",
+    "alt": "Transaction Set"
+  },
+  "setInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

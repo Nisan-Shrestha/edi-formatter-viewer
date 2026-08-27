@@ -1,0 +1,394 @@
+{
+  "elt": {
+    "data_element_number": "569",
+    "data_element_name": "Account Number Qualifier",
+    "data_element_type": "ID",
+    "definition": "Code indicating the type of account",
+    "maximum_length": 3,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "1",
+        "content": "New Business Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "01",
+        "content": "Time Deposit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2",
+        "content": "Group Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3",
+        "content": "Policy Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Checking Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4",
+        "content": "Money Market Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5",
+        "content": "Retirement Account Vested Interest at Market Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Stock",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6",
+        "content": "Retirement Account Vested Interest Net Cash Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Bond",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7",
+        "content": "Individual Retirement Account (IRA) Vested Interest at Market Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Life Insurance Face Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8",
+        "content": "Individual Retirement Account (IRA) Vested Interest Net Cash Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Retirement Account - Vested Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9",
+        "content": "Corporate Controlled Retirement Account Vested Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Business Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Trust Fund Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Stocks and Bonds Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Life Insurance Account - Net Cash Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Employee Retirement Account (401K)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Agency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ALC",
+        "content": "Agency Location Code (ALC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ANN",
+        "content": "Annuity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Application",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Brokerage Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Charge Back Account for Returns",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Credit Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CDM",
+        "content": "Controlled Disbursement Master Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CDS",
+        "content": "Controlled Disbursement Sub Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Cash Management",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CRU",
+        "content": "Credit Union",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Demand Deposit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Debit Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Existing Carrier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EPC",
+        "content": "Enriched Plan Contract Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GL",
+        "content": "Financial Institution General Ledger Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Loan Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LTD",
+        "content": "Long-term Disability Policy Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MUT",
+        "content": "Mutual Fund",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRI",
+        "content": "Primary Bank",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Return Items on Demand Deposit Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "REL",
+        "content": "Relationship Summary Account",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Relationship Summary Account is a key account under which individual accounts are related",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RS",
+        "content": "Return Items on Savings Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Savings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKA",
+        "content": "Safekeeping (Custody) Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZB1",
+        "content": "Zero Balance Master Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZB2",
+        "content": "Zero Balance Affiliate Account",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 48
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACT",
+      "name": "Account Identification"
+    },
+    {
+      "id": "BPR",
+      "name": "Beginning Segment for Payment Order/Remittance Advice"
+    },
+    {
+      "id": "DEP",
+      "name": "Deposit"
+    },
+    {
+      "id": "FAA",
+      "name": "Financial Asset Account"
+    },
+    {
+      "id": "PDL",
+      "name": "Payment Details"
+    },
+    {
+      "id": "PM",
+      "name": "Electronic Funds Transfer Information"
+    },
+    {
+      "id": "RIC",
+      "name": "Financial Return"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "569",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=569&title=Account+Number+Qualifier&signature=c8b8e416ab19a7a5571e3b175f03518e1692a8bf3dc0e5c315819f0746f61fcd",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

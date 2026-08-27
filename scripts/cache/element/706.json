@@ -1,0 +1,762 @@
+{
+  "elt": {
+    "data_element_number": "706",
+    "data_element_name": "Entity Relationship Code",
+    "data_element_type": "ID",
+    "definition": "Code describing entity relationship",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "01",
+        "content": "Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Child",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Corporation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "Subsidiary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Wholly-Owned Subsidiary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Division",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Doing Business As",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Component",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Partnership",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Partner",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Member",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Association",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Headquarters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Profit Center",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Cost Center",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Product Line",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Union",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Multinational Corporation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Sibling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Affiliate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Direct Affiliate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A direct affiliate is a member that is affiliated directly to the parent organization and is not affiliated to an owner, owner affiliate, or group",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "25",
+        "content": "Established Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Not Established Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Domestic Partner",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Power of Attorney Delegee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Significant Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Ultimate Parent Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Branch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Owned",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Managed",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Leased",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "36",
+        "content": "Group Affiliate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "37",
+        "content": "Owner Affiliate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "38",
+        "content": "Owner",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "39",
+        "content": "Related for U.S. Customs Purposes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Related for U.S. Bureau of the Census Purposes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Spouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Adoptive Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Bank",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "44",
+        "content": "Brother",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Business Associate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Daughter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Dependent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Employee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Employer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Father",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Fiancée",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Foreman",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Foster Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Friend",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Grand Child",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Grand Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "57",
+        "content": "Guardian",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Inforce Policyholder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Institution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Minister",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "Mother",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Neighbor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Non Family",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "None",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Other",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Other Family",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Self",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Sister",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Step Child",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Supervisor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Teacher",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Unknown",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Business Name",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Counselor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "75",
+        "content": "Sanctioning Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "76",
+        "content": "Sponsoring Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "77",
+        "content": "Same Job as Applicant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "78",
+        "content": "Stockholder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "79",
+        "content": "Attorney",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "80",
+        "content": "Aunt",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "81",
+        "content": "Brother-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "82",
+        "content": "Cousin",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "83",
+        "content": "Daughter-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "84",
+        "content": "Family",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "85",
+        "content": "Father-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "86",
+        "content": "Financial Interest",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "87",
+        "content": "Marketing Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "88",
+        "content": "Mother-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "89",
+        "content": "Nephew",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "90",
+        "content": "Niece",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "91",
+        "content": "Officer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "92",
+        "content": "Principal Customer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "93",
+        "content": "Principal Supplier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "94",
+        "content": "Sister-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "95",
+        "content": "Son",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "96",
+        "content": "Son-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "97",
+        "content": "Uncle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "98",
+        "content": "Descendant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "99",
+        "content": "Director",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Principal Stockholder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Insured Entity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Allied Professional",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Ancillary Referral",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Contact",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Contract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Health Care Facility Affiliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Independent Physician/Practice Association (IPA) Affiliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Referral Lab Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Managed Care Organization Affiliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Medical Director",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Health Care Network Affiliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Office Manager",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "On-call Physician",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Physician Hospital Organization (PHO) Affiliation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Provider in Practice",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Referred by Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Referred to Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Referral X-ray Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Parent-in-law",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "Step Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Former Spouse",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AW",
+        "content": "Ward",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Custodial Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OP",
+        "content": "Obligated Parent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Principal",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 124
+  },
+  "appearsInSegments": [
+    {
+      "id": "ERI",
+      "name": "Entity Relationship"
+    },
+    {
+      "id": "N1",
+      "name": "Party Identification"
+    },
+    {
+      "id": "NM1",
+      "name": "Individual or Organizational Name"
+    },
+    {
+      "id": "PT",
+      "name": "Patron"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "706",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=706&title=Entity+Relationship+Code&signature=6723c79f2368b2d8d9750108024b65e967c7697c92048af9f4cb67e0e344693a",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

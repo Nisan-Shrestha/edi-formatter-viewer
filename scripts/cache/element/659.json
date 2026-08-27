@@ -1,0 +1,230 @@
+{
+  "elt": {
+    "data_element_number": "659",
+    "data_element_name": "Basis of Verification Code",
+    "data_element_type": "ID",
+    "definition": "Code indicating the basis of verification",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "1",
+        "content": "Birth Certificate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2",
+        "content": "Passport",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "3",
+        "content": "Hospital Certificate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "4",
+        "content": "Affidavit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5",
+        "content": "Immigration Document",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "6",
+        "content": "Baptismal or Church Certificate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "7",
+        "content": "Physician's Certificate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "8",
+        "content": "Undocumented",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "9",
+        "content": "Driver's License",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A",
+        "content": "Photo ID",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B",
+        "content": "Social Insurance Certificate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Canadian social insurance certificate",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "C",
+        "content": "US Passport",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Certificate of US Citizenship",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Certificate of Naturalization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F",
+        "content": "Unexpired Foreign Passport with Stamp or Attached Immigration and Naturalization Service (INS) Form Indicating Unexpired Employment Authorization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Alien Registration Receipt Card with Photograph",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H",
+        "content": "Unexpired Temporary Resident Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Unexpired Employment Authorization Card",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J",
+        "content": "Unexpired Reentry Permit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "Unexpired Refugee Travel Document",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 20
+  },
+  "appearsInSegments": [
+    {
+      "id": "DMG",
+      "name": "Demographic Information"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "659",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=659&title=Basis+of+Verification+Code&signature=6e1185ec16388e931f02b883420965429b86badc26f795e7dc6242b68fe771d0",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

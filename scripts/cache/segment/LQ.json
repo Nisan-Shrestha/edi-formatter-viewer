@@ -1,0 +1,516 @@
+{
+  "seg": {
+    "segment_id": "LQ",
+    "segment_name": "Industry Code Identification",
+    "purpose": "To identify standard industry codes",
+    "relational_conditions": [
+      {
+        "elements": [
+          "01",
+          "02"
+        ],
+        "type": "C"
+      }
+    ],
+    "elements": [
+      {
+        "data_element_number": "1270",
+        "requirement": "O",
+        "sequence": "01",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "C0102",
+            "paragraph_number": "1",
+            "note_type": "N"
+          }
+        ],
+        "data_element_name": "Code List Qualifier Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying a specific industry code list",
+        "maximum_length": 3,
+        "minimum_length": 1,
+        "codeCount": 948
+      },
+      {
+        "data_element_number": "1271",
+        "requirement": "C",
+        "sequence": "02",
+        "repetition_count": "1",
+        "data_element_name": "Industry Code",
+        "data_element_type": "AN",
+        "definition": "Code indicating a code from a specific industry code list",
+        "maximum_length": 30,
+        "minimum_length": 1,
+        "codeCount": 0
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "105",
+      "name": "Business Entity Filings"
+    },
+    {
+      "id": "111",
+      "name": "Individual Insurance Policy and Client Information"
+    },
+    {
+      "id": "113",
+      "name": "Election Campaign and Lobbyist Reporting"
+    },
+    {
+      "id": "124",
+      "name": "Vehicle Damage"
+    },
+    {
+      "id": "132",
+      "name": "Human Resource Information"
+    },
+    {
+      "id": "133",
+      "name": "Educational Institution Record"
+    },
+    {
+      "id": "135",
+      "name": "Student Aid Origination Record"
+    },
+    {
+      "id": "139",
+      "name": "Student Loan Guarantee Result"
+    },
+    {
+      "id": "140",
+      "name": "Product Registration"
+    },
+    {
+      "id": "142",
+      "name": "Product Service Claim"
+    },
+    {
+      "id": "148",
+      "name": "Report of Injury, Illness or Incident"
+    },
+    {
+      "id": "155",
+      "name": "Business Credit Report"
+    },
+    {
+      "id": "159",
+      "name": "Motion Picture Booking Confirmation"
+    },
+    {
+      "id": "160",
+      "name": "Transportation Automatic Equipment Identification"
+    },
+    {
+      "id": "175",
+      "name": "Court and Law Enforcement Notice"
+    },
+    {
+      "id": "176",
+      "name": "Court Submission"
+    },
+    {
+      "id": "179",
+      "name": "Environmental Compliance Reporting"
+    },
+    {
+      "id": "180",
+      "name": "Return Merchandise Authorization and Notification"
+    },
+    {
+      "id": "185",
+      "name": "Royalty Regulatory Report"
+    },
+    {
+      "id": "187",
+      "name": "Premium Audit Request and Return"
+    },
+    {
+      "id": "189",
+      "name": "Application for Admission to Educational Institutions"
+    },
+    {
+      "id": "190",
+      "name": "Student Enrollment Verification"
+    },
+    {
+      "id": "195",
+      "name": "Federal Communications Commission (FCC) License Application"
+    },
+    {
+      "id": "197",
+      "name": "Real Estate Title Evidence"
+    },
+    {
+      "id": "203",
+      "name": "Secondary Mortgage Market Investor Report"
+    },
+    {
+      "id": "262",
+      "name": "Real Estate Information Report"
+    },
+    {
+      "id": "267",
+      "name": "Individual Life, Annuity and Disability Application"
+    },
+    {
+      "id": "271",
+      "name": "Eligibility, Coverage or Benefit Information"
+    },
+    {
+      "id": "272",
+      "name": "Property and Casualty Loss Notification"
+    },
+    {
+      "id": "273",
+      "name": "Insurance/Annuity Application Status"
+    },
+    {
+      "id": "274",
+      "name": "Healthcare Provider Information"
+    },
+    {
+      "id": "283",
+      "name": "Tax or Fee Exemption Certification"
+    },
+    {
+      "id": "284",
+      "name": "Commercial Vehicle Safety Reports"
+    },
+    {
+      "id": "285",
+      "name": "Commercial Vehicle Safety and Credentials Information Exchange"
+    },
+    {
+      "id": "286",
+      "name": "Commercial Vehicle Credentials"
+    },
+    {
+      "id": "288",
+      "name": "Wage Determination"
+    },
+    {
+      "id": "362",
+      "name": "Cargo Insurance Advice of Shipment"
+    },
+    {
+      "id": "422",
+      "name": "Equipment Order"
+    },
+    {
+      "id": "423",
+      "name": "Rail Industrial Switch List"
+    },
+    {
+      "id": "432",
+      "name": "Rail Deprescription"
+    },
+    {
+      "id": "435",
+      "name": "Standard Transportation Commodity Code Master"
+    },
+    {
+      "id": "463",
+      "name": "Rail Rate Reply"
+    },
+    {
+      "id": "500",
+      "name": "Medical Event Reporting"
+    },
+    {
+      "id": "501",
+      "name": "Vendor Performance Review"
+    },
+    {
+      "id": "503",
+      "name": "Pricing History"
+    },
+    {
+      "id": "504",
+      "name": "Clauses and Provisions"
+    },
+    {
+      "id": "511",
+      "name": "Requisition"
+    },
+    {
+      "id": "517",
+      "name": "Material Obligation Validation"
+    },
+    {
+      "id": "527",
+      "name": "Material Due-In and Receipt"
+    },
+    {
+      "id": "536",
+      "name": "Logistics Reassignment"
+    },
+    {
+      "id": "561",
+      "name": "Contract Abstract"
+    },
+    {
+      "id": "567",
+      "name": "Contract Completion Status"
+    },
+    {
+      "id": "568",
+      "name": "Contract Payment Management Report"
+    },
+    {
+      "id": "620",
+      "name": "Excavation Communication"
+    },
+    {
+      "id": "625",
+      "name": "Well Information"
+    },
+    {
+      "id": "650",
+      "name": "Maintenance Service Order"
+    },
+    {
+      "id": "810",
+      "name": "Invoice"
+    },
+    {
+      "id": "811",
+      "name": "Consolidated Service Invoice/Statement"
+    },
+    {
+      "id": "812",
+      "name": "Credit/Debit Adjustment"
+    },
+    {
+      "id": "814",
+      "name": "General Request, Response or Confirmation"
+    },
+    {
+      "id": "816",
+      "name": "Organizational Relationships"
+    },
+    {
+      "id": "821",
+      "name": "Financial Information Reporting"
+    },
+    {
+      "id": "824",
+      "name": "Application Advice"
+    },
+    {
+      "id": "830",
+      "name": "Planning Schedule with Release Capability"
+    },
+    {
+      "id": "832",
+      "name": "Price/Sales Catalog"
+    },
+    {
+      "id": "835",
+      "name": "Health Care Claim Payment/Advice"
+    },
+    {
+      "id": "836",
+      "name": "Procurement Notices"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    },
+    {
+      "id": "838",
+      "name": "Trading Partner Profile"
+    },
+    {
+      "id": "840",
+      "name": "Request for Quotation"
+    },
+    {
+      "id": "842",
+      "name": "Nonconformance Report"
+    },
+    {
+      "id": "843",
+      "name": "Response to Request for Quotation"
+    },
+    {
+      "id": "846",
+      "name": "Inventory Inquiry/Advice"
+    },
+    {
+      "id": "850",
+      "name": "Purchase Order"
+    },
+    {
+      "id": "856",
+      "name": "Ship Notice/Manifest"
+    },
+    {
+      "id": "857",
+      "name": "Shipment and Billing Notice"
+    },
+    {
+      "id": "860",
+      "name": "Purchase Order Change Request - Buyer Initiated"
+    },
+    {
+      "id": "861",
+      "name": "Receiving Advice/Acceptance Certificate"
+    },
+    {
+      "id": "863",
+      "name": "Report of Test Results"
+    },
+    {
+      "id": "865",
+      "name": "Purchase Order Change Acknowledgment/Request - Seller Initiated"
+    },
+    {
+      "id": "867",
+      "name": "Product Transfer and Resale Report"
+    },
+    {
+      "id": "869",
+      "name": "Order Status Inquiry"
+    },
+    {
+      "id": "870",
+      "name": "Order Status Report"
+    },
+    {
+      "id": "873",
+      "name": "Commodity Movement Services"
+    },
+    {
+      "id": "881",
+      "name": "Manufacturer Coupon Redemption Detail"
+    },
+    {
+      "id": "885",
+      "name": "Retail Account Characteristics"
+    },
+    {
+      "id": "888",
+      "name": "Item Maintenance"
+    },
+    {
+      "id": "940",
+      "name": "Warehouse Shipping Order"
+    },
+    {
+      "id": "945",
+      "name": "Warehouse Shipping Advice"
+    },
+    {
+      "id": "947",
+      "name": "Warehouse Inventory Adjustment Advice"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "LQ",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=LQ&title=Industry+Code+Identification&signature=bded293b2ce8176377101c28ff2febbb8f58421210dc680330e8747dcfd44987",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

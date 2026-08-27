@@ -1,0 +1,415 @@
+{
+  "elt": {
+    "data_element_number": "337",
+    "data_element_name": "Time",
+    "data_element_type": "TM",
+    "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+    "maximum_length": 8,
+    "minimum_length": 4,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "ADT",
+      "name": "Animal Parturition Status"
+    },
+    {
+      "id": "AT7",
+      "name": "Shipment Status Details"
+    },
+    {
+      "id": "ATR",
+      "name": "Animal Test Result"
+    },
+    {
+      "id": "B4",
+      "name": "Beginning Segment for Inquiry or Reply"
+    },
+    {
+      "id": "B10",
+      "name": "Beginning Segment for Transportation Carrier Shipment Status Message"
+    },
+    {
+      "id": "BAA",
+      "name": "Beginning Segment for Product Transfer Account Adjustment"
+    },
+    {
+      "id": "BAT",
+      "name": "Batch"
+    },
+    {
+      "id": "BAX",
+      "name": "Beginning Segment for Advance Consist and Transportation Automatic Equipment ID"
+    },
+    {
+      "id": "BC",
+      "name": "Beginning Segment for Contract Completion Status"
+    },
+    {
+      "id": "BCP",
+      "name": "Beginning Segment for Contract Pricing Proposal"
+    },
+    {
+      "id": "BCQ",
+      "name": "Beginning Segment for Shipper's Car Order"
+    },
+    {
+      "id": "BGN",
+      "name": "Beginning Segment"
+    },
+    {
+      "id": "BHT",
+      "name": "Beginning of Hierarchical Transaction"
+    },
+    {
+      "id": "BIA",
+      "name": "Beginning Segment for Inventory Inquiry/Advice"
+    },
+    {
+      "id": "BLN",
+      "name": "Balance Information"
+    },
+    {
+      "id": "BLR",
+      "name": "Transportation Carrier Identification"
+    },
+    {
+      "id": "BLS",
+      "name": "Beginning Segment for Asset Schedule"
+    },
+    {
+      "id": "BNR",
+      "name": "Beginning Segment For Nonconformance Report"
+    },
+    {
+      "id": "BOL",
+      "name": "Beginning Segment for the Motor Carrier Bill of Lading"
+    },
+    {
+      "id": "BPA",
+      "name": "Beginning Segment for Price Authorization Acknowledgment/Status"
+    },
+    {
+      "id": "BPT",
+      "name": "Beginning Segment for Product Transfer and Resale"
+    },
+    {
+      "id": "BR",
+      "name": "Beginning Segment for Material Management"
+    },
+    {
+      "id": "BRA",
+      "name": "Beginning Segment for Receiving Advice or Acceptance Certificate"
+    },
+    {
+      "id": "BRC",
+      "name": "Beginning Segment for Response to Product Transfer Account Adjustment"
+    },
+    {
+      "id": "BSI",
+      "name": "Beginning Segment for Order Status Inquiry"
+    },
+    {
+      "id": "BSN",
+      "name": "Beginning Segment for Ship Notice"
+    },
+    {
+      "id": "BSR",
+      "name": "Beginning Segment for Order Status Report"
+    },
+    {
+      "id": "BTP",
+      "name": "Beginning Segment For Trading Partner Profile"
+    },
+    {
+      "id": "BTR",
+      "name": "Beginning Segment for Test Results"
+    },
+    {
+      "id": "CAL",
+      "name": "Calendar"
+    },
+    {
+      "id": "CSD",
+      "name": "Consolidated Shipment Invoice Data"
+    },
+    {
+      "id": "CUR",
+      "name": "Currency"
+    },
+    {
+      "id": "DEP",
+      "name": "Deposit"
+    },
+    {
+      "id": "DH",
+      "name": "Dealer Hours"
+    },
+    {
+      "id": "DM",
+      "name": "Demurrage/Detention/ Storage Rate"
+    },
+    {
+      "id": "DTM",
+      "name": "Date/Time Reference"
+    },
+    {
+      "id": "ESI",
+      "name": "Employment Status Information"
+    },
+    {
+      "id": "FIR",
+      "name": "Financial Information"
+    },
+    {
+      "id": "FST",
+      "name": "Forecast Schedule"
+    },
+    {
+      "id": "G4",
+      "name": "Scale Identification"
+    },
+    {
+      "id": "G37",
+      "name": "Labor Activity"
+    },
+    {
+      "id": "G62",
+      "name": "Date/Time"
+    },
+    {
+      "id": "GR2",
+      "name": "Train Data"
+    },
+    {
+      "id": "GS",
+      "name": "Functional Group Header"
+    },
+    {
+      "id": "IS2",
+      "name": "Scheduled Events"
+    },
+    {
+      "id": "ISC",
+      "name": "Interline Service Commitment Detail"
+    },
+    {
+      "id": "ISD",
+      "name": "Railroad Interline Service Definition Detail"
+    },
+    {
+      "id": "JIT",
+      "name": "Just-In-Time Schedule"
+    },
+    {
+      "id": "JL",
+      "name": "Journal Identification"
+    },
+    {
+      "id": "LFI",
+      "name": "Beginning Segment for Locomotive Information"
+    },
+    {
+      "id": "M3",
+      "name": "Release"
+    },
+    {
+      "id": "M15",
+      "name": "Customs Events Advisory Details"
+    },
+    {
+      "id": "N9",
+      "name": "Extended Reference Information"
+    },
+    {
+      "id": "OTI",
+      "name": "Original Transaction Identification"
+    },
+    {
+      "id": "P4",
+      "name": "Port Information"
+    },
+    {
+      "id": "PAM",
+      "name": "Period Amount"
+    },
+    {
+      "id": "PLA",
+      "name": "Place or Location"
+    },
+    {
+      "id": "POD",
+      "name": "Proof of Delivery"
+    },
+    {
+      "id": "PUN",
+      "name": "Beginning Segment for Motor Carrier Pickup Notification"
+    },
+    {
+      "id": "Q5",
+      "name": "Status Details"
+    },
+    {
+      "id": "RDT",
+      "name": "Revision Date/Time"
+    },
+    {
+      "id": "SCH",
+      "name": "Line Item Schedule"
+    },
+    {
+      "id": "SG",
+      "name": "Shipment Status"
+    },
+    {
+      "id": "SHP",
+      "name": "Shipped/Received Information"
+    },
+    {
+      "id": "SR",
+      "name": "Requested Service Schedule"
+    },
+    {
+      "id": "TCD",
+      "name": "Itemized Call Detail"
+    },
+    {
+      "id": "TRL",
+      "name": "Equipment Usage Information"
+    },
+    {
+      "id": "TSU",
+      "name": "Transaction Summary"
+    },
+    {
+      "id": "TXN",
+      "name": "Transaction Capabilities"
+    },
+    {
+      "id": "V9",
+      "name": "Event Detail"
+    },
+    {
+      "id": "W17",
+      "name": "Warehouse Receipt Identification"
+    },
+    {
+      "id": "WS",
+      "name": "Work Schedule"
+    },
+    {
+      "id": "X4",
+      "name": "Customs Release Information"
+    },
+    {
+      "id": "Y3",
+      "name": "Space Confirmation"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "337",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=337&title=Time&signature=12b51e053beb78767f35c83c60c183103d841ac338674f3436cec6cf9fb4d4ee",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

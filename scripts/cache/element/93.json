@@ -1,0 +1,343 @@
+{
+  "elt": {
+    "data_element_number": "93",
+    "data_element_name": "Name",
+    "data_element_type": "AN",
+    "definition": "Free-form name",
+    "maximum_length": 60,
+    "minimum_length": 1,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACT",
+      "name": "Account Identification"
+    },
+    {
+      "id": "BAU",
+      "name": "Beginning Segment for the Debit Authorization"
+    },
+    {
+      "id": "CAI",
+      "name": "Civil Action Income"
+    },
+    {
+      "id": "CI",
+      "name": "Carrier Interchange Agreement"
+    },
+    {
+      "id": "CII",
+      "name": "Conveyance Insurance Information"
+    },
+    {
+      "id": "CIV",
+      "name": "Civil Action Liability"
+    },
+    {
+      "id": "CRS",
+      "name": "Course Record"
+    },
+    {
+      "id": "CSE",
+      "name": "Educational Course Information"
+    },
+    {
+      "id": "CSU",
+      "name": "Supplemental Course Data"
+    },
+    {
+      "id": "DED",
+      "name": "Deductions"
+    },
+    {
+      "id": "DMI",
+      "name": "Data Maintenance Information"
+    },
+    {
+      "id": "DVI",
+      "name": "Dynamic Vehicle Information"
+    },
+    {
+      "id": "E1",
+      "name": "Empty Car Disposition - Pended Destination Consignee"
+    },
+    {
+      "id": "G3",
+      "name": "Compensation Information"
+    },
+    {
+      "id": "G4",
+      "name": "Scale Identification"
+    },
+    {
+      "id": "G61",
+      "name": "Contact"
+    },
+    {
+      "id": "G86",
+      "name": "Signature Identification"
+    },
+    {
+      "id": "GID",
+      "name": "Group Identification"
+    },
+    {
+      "id": "ID2",
+      "name": "Item Image Detail"
+    },
+    {
+      "id": "IN2",
+      "name": "Individual Name Structure Components"
+    },
+    {
+      "id": "JL",
+      "name": "Journal Identification"
+    },
+    {
+      "id": "LH6",
+      "name": "Hazardous Certification"
+    },
+    {
+      "id": "LN2",
+      "name": "Existing Real Estate Loan Specific Data"
+    },
+    {
+      "id": "LT",
+      "name": "Letter of Recommendation"
+    },
+    {
+      "id": "M7A",
+      "name": "Seal Number Replacement"
+    },
+    {
+      "id": "MCD",
+      "name": "Mortgage Closing Data"
+    },
+    {
+      "id": "N1",
+      "name": "Party Identification"
+    },
+    {
+      "id": "N2",
+      "name": "Additional Name Information"
+    },
+    {
+      "id": "OBI",
+      "name": "Obligation Information"
+    },
+    {
+      "id": "OP",
+      "name": "Other Programs and Services"
+    },
+    {
+      "id": "PD",
+      "name": "Pricing Data"
+    },
+    {
+      "id": "PER",
+      "name": "Administrative Communications Contact"
+    },
+    {
+      "id": "PIN",
+      "name": "Previous Incident"
+    },
+    {
+      "id": "PL",
+      "name": "Proposal Cost Logic"
+    },
+    {
+      "id": "POD",
+      "name": "Proof of Delivery"
+    },
+    {
+      "id": "PRJ",
+      "name": "Multifamily Housing Project"
+    },
+    {
+      "id": "PT",
+      "name": "Patron"
+    },
+    {
+      "id": "RAP",
+      "name": "Requirement, Attribute, and Proficiency"
+    },
+    {
+      "id": "RC",
+      "name": "Root Cause"
+    },
+    {
+      "id": "RDM",
+      "name": "Remittance Delivery Method"
+    },
+    {
+      "id": "RT",
+      "name": "Rate Destination"
+    },
+    {
+      "id": "RU1",
+      "name": "Retirement Board Detail"
+    },
+    {
+      "id": "S1",
+      "name": "Stop-off Name"
+    },
+    {
+      "id": "SA",
+      "name": "Status Action"
+    },
+    {
+      "id": "SBR",
+      "name": "Subscriber Information"
+    },
+    {
+      "id": "SBT",
+      "name": "Subtest"
+    },
+    {
+      "id": "SCH",
+      "name": "Line Item Schedule"
+    },
+    {
+      "id": "SES",
+      "name": "Academic Session Header"
+    },
+    {
+      "id": "SHI",
+      "name": "Security Holding Information"
+    },
+    {
+      "id": "SP",
+      "name": "Special Program"
+    },
+    {
+      "id": "THE",
+      "name": "Screen Theater Identification"
+    },
+    {
+      "id": "TST",
+      "name": "Test Score Record"
+    },
+    {
+      "id": "UWI",
+      "name": "Underwriting Information"
+    },
+    {
+      "id": "V2",
+      "name": "Vessel Information"
+    },
+    {
+      "id": "VEH",
+      "name": "Vehicle Information"
+    },
+    {
+      "id": "WLD",
+      "name": "Workload Detail"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "93",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=93&title=Name&signature=9a284c4b871b9c651adb365fabbee569baf73d2db48ce92978d38267806b3d58",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

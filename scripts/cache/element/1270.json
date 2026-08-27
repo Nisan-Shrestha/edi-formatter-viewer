@@ -1,0 +1,6094 @@
+{
+  "elt": {
+    "data_element_number": "1270",
+    "data_element_name": "Code List Qualifier Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying a specific industry code list",
+    "maximum_length": 3,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "0",
+        "content": "Document Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that subclassify a transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "1",
+        "content": "Free On Board Site Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The destination site where the seller agrees to deliver merchandise on board the conveyance without extra charge",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "3",
+        "content": "Kind of Contract Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Various kinds of contracts for tailoring reports",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4",
+        "content": "Type of Contract Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Types of contract pricing provisions",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "5",
+        "content": "Criticality Designator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Classifies the order of importance of contracts for production and performance surveillance",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "7",
+        "content": "Quality Assurance Site Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The site at which quality assurance is performed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "8",
+        "content": "Acceptance Site Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The site at which assent to ownership of contract line items takes place",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "10",
+        "content": "Transaction Status Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A transaction other than normal and therefore requiring special handling",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "11",
+        "content": "Contract Delivery Date Revision Agent Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The kind of organization that caused an item to be undeliverable within the contract time schedule",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "12",
+        "content": "Reason for Contract Delivery Date Revision Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The reason why delivery of an item will not be made by the contract delivery date",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "13",
+        "content": "Recommendations Regarding Delayed Deliveries Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Describes which actions should be taken on delayed deliveries from contractors",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "14",
+        "content": "Contract Shipment Advice Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Information about a shipment of material from a contractor to the government",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "15",
+        "content": "Individual Insurance Financial Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Cash Discount Stipulation Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "When cash discount terms for prompt payment apply to the contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "17",
+        "content": "Shipment Acceptance Discrepancy Explanation Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Either the reason for a difference between the quantity shipped and accepted, or why documentation is missing or incomplete",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "18",
+        "content": "Insurance Plan Description Characteristics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Contract Close-out Group Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Classifies contracts to evaluate the closing of physically complete contracts against the established time standard",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "20",
+        "content": "Payment Type Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Type of payment made to a contractor in anticipation of performance, actual performance, or partial performance of a contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "21",
+        "content": "Contract Fund Reporting Transaction Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Type of cash record specified in a notice of contract payment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "22",
+        "content": "Contract Payment Deduction or Collection Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Authorized deduction and collection conditions that can be used to adjust gross amounts or reflect monies collected",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "23",
+        "content": "Obligation Variance Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that indicate a difference that changes the gross amount to be paid to the contractor from those amounts recorded as payable by the contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "24",
+        "content": "Plus or Minus Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that signify whether a data field is to be considered algebraically positive or negative",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "25",
+        "content": "Reason for Delayed Closing of Contract File Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Factors that contribute to the delay in closing a contract file within the time period established as the norm",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "26",
+        "content": "Contract Payment Line Item Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Status of a contract line item after a particular payment or collection has been applied",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "27",
+        "content": "Special Reimbursable Provisions Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Requirements expressing contractor responsibilities not directly involving performance for which the contractor may be reimbursed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "28",
+        "content": "Kind of Modification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Specific conditions concerning the modification of header records",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "29",
+        "content": "Purchasing Contract Officer (PCO) Instructions Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Instructions in response to recommended actions regarding actual or anticipated changes to contract line item delivery dates",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "30",
+        "content": "Type of Delay Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the nature of a delay in delivery",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "31",
+        "content": "Healthcare Provider Characteristics and Resources",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Container and Roll-on/Roll-off Number Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Specific containers, unitized pallets, or roll-on/roll-off trailers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "33",
+        "content": "Air Commodity and Special Handling Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An air commodity and its special handling requirements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "34",
+        "content": "Water Commodity and Special Handling Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A water commodity and its special handling requirements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "35",
+        "content": "Air Dimension Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A shipment has one or more outsized dimensions, or is consolidated, or both",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "36",
+        "content": "Air Terminal Identifier Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the name and location of air terminals worldwide",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "37",
+        "content": "Water Terminal Identifier Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies water ports worldwide",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "38",
+        "content": "Consolidation and Containerization Point Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Activities that consolidate cargo for overseas movement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "39",
+        "content": "Transportation Mode or Method Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The mode used for each segment of movement within the transportation system",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "40",
+        "content": "Type Pack Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The type of packaging, a conex container, who loaded it, and to what capacity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "41",
+        "content": "Date Shipped or Received Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Dates and times of a shipment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "42",
+        "content": "Estimated Time of Arrival Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of days a shipment will be in transit",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "43",
+        "content": "Military and Civilian Grade Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The grade of the owners of personal property shipments",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "44",
+        "content": "Seavan Ownership Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The owner of a seavan",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "45",
+        "content": "Ocean Carrier Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An ocean carrier",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "46",
+        "content": "Voyage Document Number Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the booking office and assigns an area subdivision serial number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "47",
+        "content": "Voyage Manifest Reference Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The sequence in which manifests were issued",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "48",
+        "content": "Vessel Status and Terms of Carriage Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Specifies the type of shipping and payment and who loads and unloads the vessel",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "49",
+        "content": "Vessel Sustaining Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The physical capability of the ship's gear to load and unload cargo",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "50",
+        "content": "Subrogation Action Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Billing Advice Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The nature of the request or problem",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "53",
+        "content": "Billing Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that reply to requests for billing adjustments",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "54",
+        "content": "Type of Bill Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The purpose of the billing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "55",
+        "content": "Recipient of Billing Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The organization to receive the billing reply and status",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "56",
+        "content": "Sales Price Condition Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The amount of the billing record does not equal the unit price extension",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "57",
+        "content": "Delivery Source Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that provide an audit trail between performance and pricing requirements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "58",
+        "content": "Transportation Bill Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Earnings for \"below-the-line\" transportation of material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "59",
+        "content": "Stock Fund or Non-stock Fund Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The financing appropriation or a stock fund",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "60",
+        "content": "General Services Administration (GSA) Customer Supply Center Number Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "GSA customer supply centers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "61",
+        "content": "Information Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that convey special information to offices receiving an interfund bill",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "62",
+        "content": "Communications Routing Identifier Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Organizations involved in the communications process",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "63",
+        "content": "Content Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The content of communication messages",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "65",
+        "content": "Health Care Claim Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Suffix or Limit Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Components that receive allocations under defense agency appropriations",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "67",
+        "content": "Type of Assistance Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that distinguish between types of military assistance transactions",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "68",
+        "content": "Healthcare Provider Taxonomy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Foreign Military Sales Country Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Foreign countries",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "71",
+        "content": "Service and Agency Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Military services, defense agencies, and certain civilian agencies of the United States Government",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "72",
+        "content": "Disbursement Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Aid Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "74",
+        "content": "Demand Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies whether or not a material demand is recurring",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "75",
+        "content": "Suffix Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Differentiates partial actions of the same transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "78",
+        "content": "Project Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that relate a transaction to special programs, exercises, projects, operations, or other purposes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "79",
+        "content": "Priority Designator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The priority of a transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "80",
+        "content": "Advice Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Instructions to transaction recipients when narratives cannot be transmitted",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "81",
+        "content": "Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Informs appropriate recipients about the status of a transaction or excess report",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "82",
+        "content": "Shipment Hold Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Explains why a shipping organization is delaying material after it has been picked, packed, marked, and prepared for shipment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "83",
+        "content": "Supply Condition Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Classifies material by readiness for issue and use, describes actions underway to change the status of material, or identifies material as excess or not serviceable",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "84",
+        "content": "Management Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Supplemental information not covered by the transaction coding structure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "85",
+        "content": "Country and Activity Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Countries, international organizations, and accounts that could receive material or services under the Foreign Military Sales System and through Military Assistance Program Grant Aid",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "87",
+        "content": "Subsistence Type of Pack Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A certain level of protection from the packing or outside shipping container for perishable and nonperishable subsistence items",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "88",
+        "content": "Disposal Authority Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Material being transferred to a Defense Reutilization and Marketing Office is authorized for disposal because of instructions from an item manager or inventory control point",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "89",
+        "content": "Cooperative Logistics Program Support Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates whether or not a Foreign Military Sales transaction is a programmed or unprogrammed requirement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "90",
+        "content": "Precious Metals Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Material containing precious metals and the content value of the metal",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "91",
+        "content": "Automated Data Processing Equipment Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Automated data processing equipment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "92",
+        "content": "Reason for Disposal Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Explains why material is being transferred for disposal",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "93",
+        "content": "Type of Storage Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The storage requirements for material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "94",
+        "content": "Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Parties or organizations not covered by other codes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "95",
+        "content": "Offer and Release Option Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Allows countries participating in the Foreign Military Sales Program to advise supply sources whether or not prior notice to country representatives or freight forwarders is required before shipment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "96",
+        "content": "Shipment Release Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Information about shipment release instructions",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "97",
+        "content": "Ultimate Recipient Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The ultimate receiver or buyer of material for reimbursement purposes",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "98",
+        "content": "Reason for Requisitioning Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Explains why material is needed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "99",
+        "content": "Purpose Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that inform the material owner why an inventory balance is being reserved",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "100",
+        "content": "Freddie Mac (Federal Home Loan Mortgage Corporation) Special Character Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "101",
+        "content": "Fannie Mae (Federal National Mortgage Association) Special Feature Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "102",
+        "content": "Mortgage Index Source Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "103",
+        "content": "Fannie Mae (Federal National Mortgage Association) Remittance Programs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "104",
+        "content": "Freddie Mac (Federal Home Loan Mortgage Corporation) Remittance Programs",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "105",
+        "content": "Freddie Mac (Federal Home Loan Mortgage Corporation) Mortgage Insurance Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "106",
+        "content": "Fannie Mae (Federal National Mortgage Association) Pool Feature Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "107",
+        "content": "Fannie Mae (Federal National Mortgage Association) Mortgage Insurance Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "108",
+        "content": "Testing Statistical Category Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "109",
+        "content": "Testing Demographic Category Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A",
+        "content": "American Society for Testing and Materials (ASTM)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A1",
+        "content": "Ownership Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Items included in the inventory records of an organization that is not the owner of the items",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A2",
+        "content": "Customer Within Country Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The receiving country and place of discharge within the country for Military Assistance Program Grant Aid or the country's mark-for or ship-to addresses in Foreign Military Sales transactions",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A3",
+        "content": "Delivery Term Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The delivery term for a Foreign Military Sales shipment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A4",
+        "content": "Case Designator Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The case that a Foreign Military Sales transaction supports",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A5",
+        "content": "Subcase Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The line item or subcase that a Foreign Military Sales transaction supports",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A6",
+        "content": "Freight Forwarder Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Representatives designated by a country to accomplish or control shipments of Foreign Military Sales material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A7",
+        "content": "Record Control Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A line item of the International Logistics Program",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A8",
+        "content": "Program Year Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Number defining the fiscal year in which the International Logistics Program Item is to be planned",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "A9",
+        "content": "Supplemental Data",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the originating organization's unique logistics information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AA",
+        "content": "Country Code (Finance and Acquisition)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Countries in international balance of payment transactions",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AAA",
+        "content": "SNOMED, Systematized Nomenclature of Medicine",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAD",
+        "content": "Asset Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAE",
+        "content": "Current Asset Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAF",
+        "content": "Current Liability Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAG",
+        "content": "Dun and Bradstreet Canada's 8 digit Standard Industrial Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAH",
+        "content": "Financial Item Allocation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAI",
+        "content": "Financial Item Attributed Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAJ",
+        "content": "Financial Item Reclassification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAK",
+        "content": "Functional Area",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAL",
+        "content": "Hobby Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAM",
+        "content": "Investment Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAN",
+        "content": "Liability Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAO",
+        "content": "Projection Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAP",
+        "content": "Trend Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAQ",
+        "content": "NACHA (National Automated Clearing House Association)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAR",
+        "content": "CPA (Canadian Payments Association)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAS",
+        "content": "Proprietary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAT",
+        "content": "Fannie Mae Adjustable Rate Mortgage Plan Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAU",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Diagnosis Encountered During Examination and Investigation of Individuals and Populations Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAV",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Vaccination, Innoculation or Isolation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAW",
+        "content": "Immunization Injection Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAX",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AAY",
+        "content": "Current Dental Terminology (CDT) Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Defense Priorities and Allocations System Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies and prioritizes defense orders",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ABF",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABJ",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Admitting Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABK",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Principal Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABN",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) External Cause of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABR",
+        "content": "Assigned by Receiver",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABS",
+        "content": "Assigned by Sender",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABU",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Diagnosis Encountered During Examination and Investigation of Individuals and Populations Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ABV",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Vaccination, Innoculation or Isolation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Account Characteristics Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies characteristics of an establishment that holds a license to sell or serve alcohol beverages",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ACR",
+        "content": "Academic Rank",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Acquisition Advice Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Denotes how and under what restrictions an item will be acquired",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ADD",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Primary Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ADJ",
+        "content": "Accounting Adjustment Method",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Beneficiary Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Class of Pitch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Grade of Difficulty",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Acquisition Method Suffix Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Supplements the acquisition method code description",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AI",
+        "content": "Acquisition Method Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Describes the method of acquisition used in obtaining material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AJ",
+        "content": "Utilization Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying the purpose of the transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AJT",
+        "content": "Adjustment Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AK",
+        "content": "Distribution Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying activities eligible to receive additional status",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AL",
+        "content": "Special Requirements Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies special requirements impacting the processing of the transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ALM",
+        "content": "Allocation Method",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ALP",
+        "content": "Alteration Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AM",
+        "content": "Locale of Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AN",
+        "content": "Nature of Event Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AO",
+        "content": "Settlement/Payout Options",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "APE",
+        "content": "Activite Principale Exercee (APE) Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Activity code from French Government",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "APR",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Patient's Reason for Visit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AQ",
+        "content": "Application Question Identifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AR",
+        "content": "Arrest Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ARI",
+        "content": "Allocation Rank Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Form Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ASD",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Secondary Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Allegation Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ATD",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-CM) Tertiary Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ATT",
+        "content": "Allocation Transaction Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AU",
+        "content": "All Patient Refined Diagnosis Related Groups (APR-DRG)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AV",
+        "content": "Subrogation Payment Options",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AW",
+        "content": "All Patient Diagnosis Related Groups (AP-DRG)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AX",
+        "content": "Ambulatory Patient Groups (APG)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AY",
+        "content": "Subrogation Response Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AZ",
+        "content": "Subrogation Request Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B",
+        "content": "Bank Administration Institute (BAI)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BA",
+        "content": "Vessel Stowage Location Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Specifies where cargo is stowed on the vessel",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BB",
+        "content": "Business Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BBQ",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-PCS) Other Procedure Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BBR",
+        "content": "International Classification of Diseases Clinical Modification (ICD-10-PCS) Principal Procedure Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BC",
+        "content": "Transportation Holding Delay Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the reason for a transportation delay",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BCC",
+        "content": "Business Change Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BCR",
+        "content": "Business Credit Rating",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Transportation Priority Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates the order of handling and the recommended method of material movement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "BE",
+        "content": "Value",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BF",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BG",
+        "content": "Condition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BH",
+        "content": "Occurrence",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BI",
+        "content": "Occurrence Span",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BJ",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Admitting Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BK",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Principal Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BL",
+        "content": "Application Fee Status Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BN",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) External Cause of Injury Code (E-codes)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BO",
+        "content": "Health Care Financing Administration Common Procedural Coding System",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Health Care Financing Administration Common Procedural Coding System Principal Procedure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BPL",
+        "content": "Board of Inspection and Survey Part Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BQ",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Other Procedure Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BR",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Principal Procedure Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BRL",
+        "content": "Board of Inspection and Survey Responsibility Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BS",
+        "content": "Current Procedural Terminology (CPT) Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BSL",
+        "content": "Board of Inspection and Survey Ship Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BSP",
+        "content": "Business Period",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BT",
+        "content": "Accident Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BTC",
+        "content": "Balance Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BU",
+        "content": "Part of Body Affected",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BUI",
+        "content": "Bid Up Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BV",
+        "content": "Education Institution Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BW",
+        "content": "Educational Areas Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BX",
+        "content": "Profession Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BY",
+        "content": "Share Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BZ",
+        "content": "Business Size Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C",
+        "content": "Canadian Inter*EDI",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C1",
+        "content": "Eye Color Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C2",
+        "content": "Hair Color Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C3",
+        "content": "Skin Tone Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CA",
+        "content": "Type of Inquiry Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The type of inquiry being requested",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CAH",
+        "content": "Advanced Billing Concepts (ABC) Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Billed Office Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates whether the summary billing record was submitted by a billed office",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CC",
+        "content": "Treasury Symbol Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Departments, accounts, fiscal year, and allocation holders or receivers",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CD",
+        "content": "Supplementary Accounting Classification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The budget activity, object class, and reimbursement data of the financial transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CE",
+        "content": "Reference and Station Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The transaction reference number, accountable station, paying station, and voucher number of the financial transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CF",
+        "content": "Major Force Program Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The source of funding for major programs",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CFI",
+        "content": "Contractual Flow Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CG",
+        "content": "Aircraft Mission Design Series Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Types of aircraft",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CH",
+        "content": "Type of Issue Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An issue, defueling, or service",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CHG",
+        "content": "Charge Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Criminal Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CIE",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Assignment Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CJ",
+        "content": "Criminal Charge Grade",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CK",
+        "content": "Coupon Adjustment Reason Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "County Designator Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CLP",
+        "content": "Cause Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CM",
+        "content": "Financial Management Service Cash-Link Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CML",
+        "content": "Customer Maintenance Level Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Cause of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CNC",
+        "content": "Change Notice Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Customized Notice Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "COG",
+        "content": "Cognizance Symbol",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Salvage Disposition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CPS",
+        "content": "Court Party Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CQ",
+        "content": "Capacity Type Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CR",
+        "content": "Federal Item Identification Guide Criticality (FIIG) Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CRC",
+        "content": "Complaint Request Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Clause Status Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CSD",
+        "content": "Customer Service Designator",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The military service designator of the customer",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CSF",
+        "content": "Corporate Statement Filing Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Compensation Type Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CU",
+        "content": "Cuisine Type Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the type of cuisine served in an establishment",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CV",
+        "content": "Coverage Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CW",
+        "content": "Controvert Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CZ",
+        "content": "Conviction Offense Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Court Document Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D1",
+        "content": "Driver's License Withdrawal Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D2",
+        "content": "Driver's License Withdrawal Extent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D3",
+        "content": "Driver's License Withdrawal Basis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D4",
+        "content": "Driver's License Withdrawal Due Process Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D5",
+        "content": "Driver's License Withdrawal Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DA",
+        "content": "Device Availability Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DAC",
+        "content": "Document Availability Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DB",
+        "content": "Debtor Business Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DBS",
+        "content": "DUN's Standard Industrial Classification (SIC) 2+2, Dun and Bradstreet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DC",
+        "content": "Report Distribution Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DD",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Primary Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DE",
+        "content": "Signal Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DF",
+        "content": "Media and Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Fund Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DGO",
+        "content": "Dynamic Generator Set Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DH",
+        "content": "Drug Detail Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DI",
+        "content": "Single Use Label Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DJ",
+        "content": "Remedial Action Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DK",
+        "content": "Program Originator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Enables the security assistance organization to determine the specific military department to which the requests are to be directed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DL",
+        "content": "Service Contract Act Operation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DLO",
+        "content": "Dynamic Locomotive Tag Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DLP",
+        "content": "Deferral Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Agent Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DN",
+        "content": "Nature of Debt Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DO",
+        "content": "Device Operator Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DOF",
+        "content": "Direction of Flow",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Producer Financial History Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DPE",
+        "content": "Association of American Railroads Deprescription Exception List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DPL",
+        "content": "Association of American Railroads Deprescription Distribution List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DQ",
+        "content": "Device Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DR",
+        "content": "Diagnosis Related Group (DRG)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DRL",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Detail Repair Lines Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DS",
+        "content": "Related Device Applicability Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DSR",
+        "content": "Data Sets Requested",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DSS",
+        "content": "Delivery Scheduling Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DT",
+        "content": "Debtor Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DU",
+        "content": "Device Usage Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DW",
+        "content": "Estimating Method Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DX",
+        "content": "Contact Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DY",
+        "content": "Type of Firm Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DZ",
+        "content": "Reportable Event Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Diagnostic Statistical Manual of Mental Disorders Code List (DSM)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EA",
+        "content": "Asset Status or Transaction Reporting Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Type of reporting required and whether a request is for commencement, change, or termination of reporting",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EAA",
+        "content": "Alabama Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAB",
+        "content": "Alaska Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAC",
+        "content": "American Samoa Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAD",
+        "content": "Arizona Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAE",
+        "content": "Arkansas Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAF",
+        "content": "California Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAG",
+        "content": "Colorado Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAH",
+        "content": "Connecticut Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAI",
+        "content": "Delaware Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAJ",
+        "content": "District of Columbia Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAK",
+        "content": "Florida Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAL",
+        "content": "Georgia Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAM",
+        "content": "Guam Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAN",
+        "content": "Hawaii Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAO",
+        "content": "Idaho Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAP",
+        "content": "Illinois Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAQ",
+        "content": "Indiana Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAR",
+        "content": "Iowa Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAS",
+        "content": "Kansas Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAT",
+        "content": "Kentucky Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAU",
+        "content": "Louisiana Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAV",
+        "content": "Maine Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAW",
+        "content": "Maryland Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAX",
+        "content": "Massachusetts Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAY",
+        "content": "Michigan Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EAZ",
+        "content": "Minnesota Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Asset Transfer Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Responds to a follow-up request for asset data, also used for follow-up and reconciliation requests for due-in information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EBA",
+        "content": "Mississippi Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBB",
+        "content": "Missouri Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBC",
+        "content": "Montana Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBD",
+        "content": "Nebraska Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBE",
+        "content": "Nevada Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBF",
+        "content": "New Hampshire Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBG",
+        "content": "New Jersey Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBH",
+        "content": "New Mexico Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBI",
+        "content": "New York Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBJ",
+        "content": "North Carolina Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBK",
+        "content": "North Dakota Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBL",
+        "content": "Ohio Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBM",
+        "content": "Oklahoma Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBN",
+        "content": "Oregon Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBO",
+        "content": "Pennsylvania Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBP",
+        "content": "Puerto Rico Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBQ",
+        "content": "Rhode Island Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBR",
+        "content": "South Carolina Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBS",
+        "content": "South Dakota Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBT",
+        "content": "Tennessee Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBU",
+        "content": "Texas Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBV",
+        "content": "Utah Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBW",
+        "content": "Vermont Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBX",
+        "content": "Virginia Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBY",
+        "content": "Virgin Islands Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EBZ",
+        "content": "Washington Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Certification Requirements Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Contract certification requirements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ECA",
+        "content": "West Virginia Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECB",
+        "content": "Wisconsin Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECC",
+        "content": "Wyoming Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECD",
+        "content": "Alberta Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECE",
+        "content": "British Columbia Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECF",
+        "content": "Manitoba Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECG",
+        "content": "New Brunswick Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECH",
+        "content": "Newfoundland Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECI",
+        "content": "Northwest Territories Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECJ",
+        "content": "Nova Scotia Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECK",
+        "content": "Ontario Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECL",
+        "content": "Prince Edward Island Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECM",
+        "content": "Quebec Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECN",
+        "content": "Saskatchewan Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECO",
+        "content": "Yukon Territory Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECP",
+        "content": "Federal Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECQ",
+        "content": "Alabama Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECR",
+        "content": "Alaska Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECS",
+        "content": "Arizona Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECT",
+        "content": "Arkansas Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECU",
+        "content": "California Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECV",
+        "content": "Colorado Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECW",
+        "content": "Connecticut Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECX",
+        "content": "Delaware Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECY",
+        "content": "District of Columbia Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ECZ",
+        "content": "Florida Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Coast Designation Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The location of the consignee",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EDA",
+        "content": "Georgia Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDB",
+        "content": "Hawaii Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDC",
+        "content": "Idaho Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDD",
+        "content": "Illinois Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDE",
+        "content": "Indiana Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDF",
+        "content": "Iowa Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDG",
+        "content": "Kansas Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDH",
+        "content": "Kentucky Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDI",
+        "content": "Louisiana Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDJ",
+        "content": "Maine Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDK",
+        "content": "Maryland Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDL",
+        "content": "Massachusetts Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDM",
+        "content": "Michigan Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDN",
+        "content": "Minnesota Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDO",
+        "content": "Mississippi Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDP",
+        "content": "Missouri Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDQ",
+        "content": "Montana Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDR",
+        "content": "Nebraska Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDS",
+        "content": "Nevada Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDT",
+        "content": "New Hampshire Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDU",
+        "content": "New Jersey Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDV",
+        "content": "New Mexico Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDW",
+        "content": "New York Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDX",
+        "content": "North Carolina Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDY",
+        "content": "North Dakota Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EDZ",
+        "content": "Ohio Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EE",
+        "content": "Competitive Characteristics Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Describes the basis for competitiveness or noncompetitiveness",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EEA",
+        "content": "Oklahoma Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEB",
+        "content": "Oregon Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEC",
+        "content": "Pennsylvania Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EED",
+        "content": "Puerto Rico Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEE",
+        "content": "Rhode Island Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEF",
+        "content": "South Carolina Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEG",
+        "content": "South Dakota Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEH",
+        "content": "Tennessee Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEI",
+        "content": "Texas Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEJ",
+        "content": "Utah Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEK",
+        "content": "Vermont Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEL",
+        "content": "Virginia Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEM",
+        "content": "Washington Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEN",
+        "content": "West Virginia Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEO",
+        "content": "Wisconsin Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEP",
+        "content": "Wyoming Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EEQ",
+        "content": "New York City Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EER",
+        "content": "Seattle Campaign Disclosure Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EES",
+        "content": "New York City Lobbyist Report Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EF",
+        "content": "Correction or Change for Storage Item Records Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates the nature of the change actions to be taken and the affected data fields",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EG",
+        "content": "Excavation Information Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Type Due-In Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EI",
+        "content": "Discrepancy Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that a supply or transportation discrepancy or product quality deficiency affects receipt posting",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EJ",
+        "content": "Disposal Condition Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies action to change status, classifies readiness for issue, and describes the physical condition of material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EK",
+        "content": "Event or Exposure Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EL",
+        "content": "Error Classification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Classifies the causes of actual or potential adjustments",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EM",
+        "content": "Inventory Category Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The inventory category of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EMC",
+        "content": "Automotive Aftermarket Industry Association (AAIA) Emission Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EN",
+        "content": "Local Source Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Defines the method or source for satisfying the material requirement at the local level",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EO",
+        "content": "Adverse Event Outcome Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EQ",
+        "content": "Controlled Inventory Item Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Categorizes pilferable items",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EQR",
+        "content": "Equipment Request Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ER",
+        "content": "Department of Defense Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Commodities in Federal Supply Groups 13 and 14",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ES",
+        "content": "Extension Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ESC",
+        "content": "Electrostatic Discharge Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ESL",
+        "content": "Equipment Status Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ET",
+        "content": "Reject Advice Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates the reason a transaction was rejected",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ETL",
+        "content": "Estimate Type Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EU",
+        "content": "Request Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The type of data requested and furnished on an asset support request",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EV",
+        "content": "Review Period Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Review period relative to decapitalization date",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EW",
+        "content": "Small Arms Error Transaction Reject Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The type of small-arms transaction error",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EWC",
+        "content": "Evaluate Work Candidate Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EWR",
+        "content": "Evaluate Work Candidate Reason Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Small Arms Transaction Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Changes in small-arms status in the master file",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EXD",
+        "content": "Export Declaration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EY",
+        "content": "Special Program Requirement Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Informs of forecasting activities of action taken",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EZ",
+        "content": "Type Inspection Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The level of quality control",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "F",
+        "content": "Financial Rating",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FA",
+        "content": "Type of Contractor Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The type of contractor",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FAP",
+        "content": "Fannie Mae Refinance Plan Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FB",
+        "content": "Type of Media Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The media for transmittal of transaction history",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FC",
+        "content": "Type Physical Inventory or Transaction History Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the type of inventory being conducted or requested, or identifies requests for transmission of custodial balances and history",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FC1",
+        "content": "Federal Communication, Control and Security Code List 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FD",
+        "content": "Demilitarization Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the action necessary to prevent the further use of equipment and material for its originally intended purpose",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FE",
+        "content": "Shelf Life Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The storage time period or perishability of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FF",
+        "content": "Essentiality Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The essentiality of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FF1",
+        "content": "Federal Finance Code List 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FG",
+        "content": "Source Maintenance and Recoverability Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that provide source, maintenance, and recoverability data for material that can be repaired",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FH",
+        "content": "Type of Location Reconciliation Request",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FH1",
+        "content": "Federal Health Care Code List 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Applicant Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FIR",
+        "content": "Financial Inventory Report Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FJ",
+        "content": "Antenna Structure Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FK",
+        "content": "Station Classification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Radio Frequency Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL1",
+        "content": "Federal Logistics Code List 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FM",
+        "content": "Station Classification Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FMO",
+        "content": "Former Major Organizational Entity Rule Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FMS",
+        "content": "Foreign Military Sales and Military Assistance Program Grant Aid Type of Assistance/Financing Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FN",
+        "content": "Class of Operation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FO",
+        "content": "Antenna Polarization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FP",
+        "content": "Fund Purpose",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FP1",
+        "content": "Federal Procurement Code List 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FQ",
+        "content": "Radio System Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Frequency Band",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FRP",
+        "content": "Freddie Mac Refinance Plan Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FS",
+        "content": "Area of Operation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT",
+        "content": "Application Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FT1",
+        "content": "Federal Transportation Code List 1",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FU",
+        "content": "Authorization Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FV",
+        "content": "Radio Service Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FW",
+        "content": "Applicant Classification Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FX",
+        "content": "Frequency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FZ",
+        "content": "Edit Error Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Risk Class",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G1",
+        "content": "Uniform Residential Appraisal Attributes Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Defines the attributes of a residential property",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GA",
+        "content": "Action Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The type of action being processed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GB",
+        "content": "Medium of Transmission Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Method by which transactions are received",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GC",
+        "content": "Management Indicator Code (Petroleum)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Supplemental data not indicated through the transaction coding structure",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GD",
+        "content": "Gain or Loss Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies an inventory adjustment as a gain or loss",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GE",
+        "content": "Type Adjustment Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The reasons for gain or loss adjustment of a fuel inventory",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GF",
+        "content": "Type Identity Change Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Changes in the grade of petroleum products",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GG",
+        "content": "Transportation Mode Reason Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Excess transportation costs resulting from use of other than the lowest cost route or mode",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GI",
+        "content": "Notification Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that a transaction creates a condition requiring review",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GJ",
+        "content": "Reject Indicator Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Indicates that a transaction cannot be processed due to erroneous or conflicting data",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GK",
+        "content": "Investigation Status Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The status of the investigation of a shortage",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GQ",
+        "content": "Group Qualifier Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GR",
+        "content": "National Council on Compensation Insurance (NCCI) Nature of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GS",
+        "content": "Occupational Safety and Health Administration (OSHA) Nature of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GT",
+        "content": "National Council on Compensation Insurance (NCCI) Part of Body Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GU",
+        "content": "Occupational Safety and Health Administration (OSHA) Part of Body Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GV",
+        "content": "National Council on Compensation Insurance (NCCI) Source of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GW",
+        "content": "Occupational Safety and Health Administration (OSHA) Source of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GX",
+        "content": "Glass Action Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GY",
+        "content": "Cause of Loss Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GZ",
+        "content": "Loss Description Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H",
+        "content": "Life/Annuity Status Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HA",
+        "content": "Discrepancy Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Describes a material discrepancy",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HB",
+        "content": "Discrepancy Advice Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Describes the type of action taken or requested for a supply discrepancy report",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HC",
+        "content": "Institutional Sector or Level Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Discrepancy Status or Disposition Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Provides advice to the reporting activity regarding disposition of the discrepant material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "HE",
+        "content": "Claim Payment Remark Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HF",
+        "content": "Education Staff Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HG",
+        "content": "Education Fee Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HI",
+        "content": "Health Industry Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HJ",
+        "content": "Institutional Fee Basis Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HK",
+        "content": "National Center for Education Statistics Integrated Postsecondary Education Data System Institutional Characteristics Survey Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HL",
+        "content": "Accreditation, Affiliation, or Licensing Level Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HM",
+        "content": "National Center for Education Statistics Accreditation or Licensing Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HO",
+        "content": "Home Infusion EDI Coalition (HIEC) Product/Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HRC",
+        "content": "Hazardous Response Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HS",
+        "content": "Service Contract Act Occupation Category Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HZR",
+        "content": "Association of American Railroads Standard Transportation Commodity Code Description Qualifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Identifying Characteristics",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IBP",
+        "content": "Insurance Business Process Application Error Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IC",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Inspection",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ID",
+        "content": "Identity Disclosure Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IF",
+        "content": "Investment Fund Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IMC",
+        "content": "Item Management Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IMP",
+        "content": "Impact Recorder Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IND",
+        "content": "Intra-Navy Disposal Release Order Reject Advice Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IPA",
+        "content": "Impact Axis or Analog Port Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IQ",
+        "content": "IRS Qualification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IRR",
+        "content": "Issue, Repair and Requisition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IRT",
+        "content": "Imbalance Reporting Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Initial Treatment Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J",
+        "content": "Trade Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J0",
+        "content": "Summons Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J1",
+        "content": "Judicial Hearing Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J2",
+        "content": "Judicial Order Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J3",
+        "content": "Judicial Sentence Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J4",
+        "content": "Court Disposition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J5",
+        "content": "Court Appearance Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J6",
+        "content": "Court Pleading Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J7",
+        "content": "Defendant Plea Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J8",
+        "content": "Trial Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J9",
+        "content": "Court Case Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JA",
+        "content": "Physical Characteristics Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the physical characteristics of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JB",
+        "content": "Weight or Fragility Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The weight or fragility of an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JC",
+        "content": "Preservation Material Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes that identify the material needed to preserve an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JCL",
+        "content": "Job Characteristics Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JD",
+        "content": "Quantity per Unit Pack Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the number of units to be contained in a package",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JE",
+        "content": "Preservation Data Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the preservation data requirements for an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JF",
+        "content": "Packing Requirement Level A Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The Level A packing requirements for an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JG",
+        "content": "Packing Requirement Level B Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The Level B packing requirements for an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JH",
+        "content": "Packing Requirement Level C Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The Level C packing requirements for an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JI",
+        "content": "Intermediate Container Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The intermediate container requirements for an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JK",
+        "content": "Intermediate Container Quantity Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The number of units to be packed within each intermediate container",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JL",
+        "content": "Special Marking Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The special marking requirements for an item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "JM",
+        "content": "Type and Cause Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JN",
+        "content": "Mission Impact Statement Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JO",
+        "content": "International Standard Designation System for Teeth and Areas of the Oral Cavity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JOL",
+        "content": "Job Originator Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JP",
+        "content": "Universal National Tooth Designation System",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "Property Underwriting Condition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KA",
+        "content": "Deficiency Cause",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KB",
+        "content": "Discrepancy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KC",
+        "content": "Preventive Measure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KD",
+        "content": "Contractor Alert List Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Quality Alert List Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KF",
+        "content": "Contractor Alert List Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KG",
+        "content": "Nature of Buy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KH",
+        "content": "Type of Procurement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Representative Buy Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KJ",
+        "content": "Assured Delivery Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KK",
+        "content": "Award Source",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Termination",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Patient Event Problem Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KO",
+        "content": "Method Evaluation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KP",
+        "content": "Result Evaluation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KQ",
+        "content": "Conclusion Evaluation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KS",
+        "content": "Device Event Problem Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KT",
+        "content": "Dose Form Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KU",
+        "content": "Route Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KW",
+        "content": "Report Source Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KYL",
+        "content": "Key Event Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KZ",
+        "content": "Adverse Event Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L",
+        "content": "Line Item Condition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LA",
+        "content": "Contract",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LB",
+        "content": "Contractor Review List Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LC",
+        "content": "Laboratory Test Condition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LD",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Loss Category",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LE",
+        "content": "Life/Annuity Service Features",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LF",
+        "content": "Life/Annuity Product Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LG",
+        "content": "Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LH",
+        "content": "Basis of Jurisdiction Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LIN",
+        "content": "Line of Authority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LJ",
+        "content": "Principal Party Citizenship Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LK",
+        "content": "Nature of Suit Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LM",
+        "content": "Case Origin Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Line of business code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LO",
+        "content": "Letter of Recommendation Rating Category",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LOC",
+        "content": "Location Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LOI",
+        "content": "Logical Observation Identifier Names and Codes (LOINC) Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Deficiency Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LQ",
+        "content": "Delinquency Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LR",
+        "content": "Test Results Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Report nonquantifiable test results",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LS",
+        "content": "Loss Severity Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the extent of the loss",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LSC",
+        "content": "Legal Structure Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Laboratory Results Identification Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the test being reported",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "LZ",
+        "content": "War Reserve Material Requirement Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M",
+        "content": "Policy Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MA",
+        "content": "Multi-Media Object",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MAC",
+        "content": "Material Management Aggregation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MB",
+        "content": "Service Contract Act Occupation Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MC",
+        "content": "Manual Class Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MCC",
+        "content": "Material Control Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MCD",
+        "content": "Generator Set Mounting Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ME",
+        "content": "Device Evaluation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MEC",
+        "content": "Method of Completion Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MI",
+        "content": "Minority Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MJ",
+        "content": "Drug Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MK",
+        "content": "Drug Status Adverse Event Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Lot Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MN",
+        "content": "Post Market Study Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MOC",
+        "content": "Mechanization of Contract Administration Services (MOCAS) System Error Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MOE",
+        "content": "Major Organizational Entity Rule Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MRI",
+        "content": "Maximum Rate Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Meter Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MT",
+        "content": "Meter Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "N",
+        "content": "Valuation Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NA",
+        "content": "Plant Clearance Office Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code to indicate the disposition of excess material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NAC",
+        "content": "Nomenclature Activity Classification Economy (NACE) Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Activity code from Belgian and Italian Governments",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NAF",
+        "content": "Norme Activite Francaise (NAF) Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Activity Norm code from French Government",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NAN",
+        "content": "Non-Approved Item Name",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NAS",
+        "content": "Nature of Suit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NB",
+        "content": "Inventory Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NC",
+        "content": "Property Record Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "Control Unit Design Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NDC",
+        "content": "National Drug Code (NDC)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NE",
+        "content": "Direct Numerical Control System Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NF",
+        "content": "Type Numerical Control System Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NH",
+        "content": "Property Source Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NI",
+        "content": "Nature of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NIR",
+        "content": "Non-Induction Reason Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NJ",
+        "content": "Uniform Freight Classification (UFC) Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NK",
+        "content": "National Motor Freight Classification (NMFC) Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NP",
+        "content": "Special Category Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code to indicate material with special properties",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NPC",
+        "content": "Automotive Aftermarket Industry Association (AAIA) National Popularity Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NR",
+        "content": "Excess Material Disposition Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Codes to indicate means of disposing unwanted excess material",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "NS",
+        "content": "Hazardous Material Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NT",
+        "content": "Type of Cargo Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NUB",
+        "content": "National Uniform Billing Committee (NUBC) Revenue Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O",
+        "content": "Source of Loss Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O1",
+        "content": "Office of Worker's Compensation Programs (OWCP) Source of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O2",
+        "content": "Office of Worker's Compensation Programs (OWCP) Nature of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O3",
+        "content": "Office of Worker's Compensation Programs (OWCP) Part of Body Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O4",
+        "content": "Office of Worker's Compensation Programs (OWCP) Occupation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OC",
+        "content": "Occupation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P",
+        "content": "Ceiling Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Prior Damage Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Part of Body Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Profile",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PCR",
+        "content": "Pseudo Closure Reason Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Professional Designation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PDA",
+        "content": "Pre-determined Allocation (PDA) Transaction Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PGS",
+        "content": "Petroleum United States Geological Survey (USGS) Formation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PHC",
+        "content": "Phrase Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Points of Impact",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PIT",
+        "content": "Petroleum Bill Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Priority Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PLC",
+        "content": "Petroleum Land Category",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PLS",
+        "content": "Petroleum Lease Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "POB",
+        "content": "Part of Body and Nature of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PPD",
+        "content": "Petroleum Product Disposition",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PPP",
+        "content": "Petroleum Product Point-of-Sale",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PPS",
+        "content": "Petroleum Product Selling Arrangement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PPV",
+        "content": "Petroleum Product Value Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PQA",
+        "content": "Petroleum Quantity Allocations Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Patient's Reason for Visit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRA",
+        "content": "Petroleum Royalty Adjustment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRC",
+        "content": "Petroleum Royalty Calculation Method",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRI",
+        "content": "Processing Rights Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRR",
+        "content": "Petroleum Regulatory Report",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PRT",
+        "content": "Petroleum Royalty Transaction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Professional Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Price Tier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PWA",
+        "content": "Petroleum Well Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PWI",
+        "content": "Petroleum Well Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PWR",
+        "content": "Petroleum Well Shut-In Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PWS",
+        "content": "Petroleum Well Classification Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PWT",
+        "content": "Petroleum Well Test Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q",
+        "content": "Surface Descriptor Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QA",
+        "content": "Response Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QB",
+        "content": "Business Entity Filing Report Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QC",
+        "content": "Business Entity Filing Detail Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QDR",
+        "content": "Product Quality Deficiency Report Summary Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Information concerning responsibility, severity, cause, preventive action, and material disposition",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "QE",
+        "content": "Domestic Line of Business Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QF",
+        "content": "Foreign Line of Business Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QG",
+        "content": "Business Entity Filing Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QH",
+        "content": "Business Entity Filing Securities Information Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QI",
+        "content": "Business Entity Financial Information Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QJ",
+        "content": "Business Entity Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QK",
+        "content": "Business Entity Filing Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QS",
+        "content": "Query Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "QT",
+        "content": "Quantity Type Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R",
+        "content": "Coverage Modifier",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R1",
+        "content": "Upstream Rank (Priority)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R2",
+        "content": "Receipt Rank (Priority)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R3",
+        "content": "Delivery Rank (Priority)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R4",
+        "content": "Downstream Rank (Priority)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Religious Affiliation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RAS",
+        "content": "Receipt Acceptance Site Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Requirement Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RCA",
+        "content": "Registered Contractor Activity Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Activity code from Belgian Government for contractors",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "RD",
+        "content": "Property Ownership Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Property Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "REC",
+        "content": "Race or Ethnicity Collection Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RED",
+        "content": "Reduction Reason Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "REN",
+        "content": "Association of American Railroads Rate EDI Network Error Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RET",
+        "content": "Classification of Race or Ethnicity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RFC",
+        "content": "Reference Number Format Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RI",
+        "content": "Residency Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RJC",
+        "content": "Reference Number Justification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RQ",
+        "content": "Testing Service Question Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RSS",
+        "content": "Receipt Scheduling Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RT",
+        "content": "Request Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RTC",
+        "content": "Registration Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RUM",
+        "content": "Refrigeration Unit Operating Mode Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RVC",
+        "content": "Reference Number Variation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RX",
+        "content": "National Council for Prescription Drug Programs Reject/Payment Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S",
+        "content": "Society for Worldwide Interbank Financial Telecommunications (SWIFT)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Student Activity Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SAT",
+        "content": "Stock Action/Technical Information Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Student Award Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SBA",
+        "content": "Statistic Bundes Amt (SBA) Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Activity code from German Government",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SC",
+        "content": "Source",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SCI",
+        "content": "Subsequent Cycle Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SD",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Secondary Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Sound Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SEC",
+        "content": "Stock Exchange Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SET",
+        "content": "Settlement Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SF",
+        "content": "Run Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Source of Deposit Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Source of Lead Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHL",
+        "content": "Safety Hazard Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHM",
+        "content": "Accident Resulting Change Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHN",
+        "content": "Active Mitigation Consideration Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHO",
+        "content": "Activity Methods Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHP",
+        "content": "Analytical Method Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHQ",
+        "content": "Atmospheric Stability Class Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHR",
+        "content": "Basis of Estimate Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHS",
+        "content": "Certification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHT",
+        "content": "Contributing Factor Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHU",
+        "content": "Control Device Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHV",
+        "content": "Design/Standard Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHW",
+        "content": "Device Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHX",
+        "content": "Discharge Indicator Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHY",
+        "content": "Discharge Quantity Range Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SHZ",
+        "content": "Non-Reportable Discharge Indicator Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "SIC (Standard Industrial Classification)",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies establishments by type of economic activity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SIA",
+        "content": "Emergency Response Regulation/Statute Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIB",
+        "content": "Emission Factor Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIC",
+        "content": "Emission Release Point Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SID",
+        "content": "Emission Source Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIE",
+        "content": "Emission Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIF",
+        "content": "Emission Unit Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIG",
+        "content": "Endpoint Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIH",
+        "content": "Environment Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SII",
+        "content": "Environmental Program Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIJ",
+        "content": "Environmental Receptor Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIK",
+        "content": "Facility Category Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIL",
+        "content": "Facility Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIM",
+        "content": "Factor Calculation Method Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIN",
+        "content": "Frequency of Analysis Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIO",
+        "content": "Generator Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIP",
+        "content": "Geometric Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIQ",
+        "content": "Hazardous Waste Form Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIR",
+        "content": "Horizontal Datum Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIS",
+        "content": "Information System Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIT",
+        "content": "Initiating Event Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIU",
+        "content": "Inventory Quantity Range Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIV",
+        "content": "Latitude/Longitude Source Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIW",
+        "content": "Latitude/Longitude Verification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIX",
+        "content": "Location Description Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIY",
+        "content": "Major Hazard Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SIZ",
+        "content": "Manufacturing Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJ",
+        "content": "Source of Injury Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJA",
+        "content": "Material Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJB",
+        "content": "Material Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJC",
+        "content": "Maximum Achievable Control Technology Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJD",
+        "content": "Method of Collection Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJE",
+        "content": "Mitigation System Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJF",
+        "content": "Model Used Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJG",
+        "content": "Monitoring/Detection System Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJH",
+        "content": "Monitoring Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJI",
+        "content": "Non-Generating Waste Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJJ",
+        "content": "Off-Site Availability Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJK",
+        "content": "Off-Site Impact Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJL",
+        "content": "On-Site Impact Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJM",
+        "content": "On-Site Process System Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJN",
+        "content": "Origin Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJO",
+        "content": "Parameter Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJP",
+        "content": "Passive Mitigation Consideration Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJQ",
+        "content": "Permit Compliance Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJR",
+        "content": "Physical State Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJS",
+        "content": "Point of Measurement Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJT",
+        "content": "Preservative Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJU",
+        "content": "Process Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJV",
+        "content": "Process Control Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJW",
+        "content": "Process Hazard Analysis Update Resulting Change Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJX",
+        "content": "Process Hazards Analysis Technique Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJY",
+        "content": "Public Receptor Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SJZ",
+        "content": "Range of Concentration Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKA",
+        "content": "Recovery Method Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKB",
+        "content": "Recycling Method Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKC",
+        "content": "Release Event Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKD",
+        "content": "Release Source Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKE",
+        "content": "Reliability Indicator Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKF",
+        "content": "Rule Effectiveness Method Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKG",
+        "content": "Sample Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKH",
+        "content": "Scenario Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKI",
+        "content": "Site Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKJ",
+        "content": "Source Category Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKK",
+        "content": "Source of Waste Generation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKL",
+        "content": "Source Reduction Activity Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKM",
+        "content": "System Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKN",
+        "content": "Time Period Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKO",
+        "content": "Topography Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKP",
+        "content": "Transfer Quantity Range Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKQ",
+        "content": "Type of Competency Testing Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKR",
+        "content": "Type of Training Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKS",
+        "content": "Type of Waste Management Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKT",
+        "content": "Use Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKU",
+        "content": "Waste Emanation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKV",
+        "content": "Waste Management Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKW",
+        "content": "Waste Stream Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKX",
+        "content": "Waste Treatment Method Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKY",
+        "content": "Wind Direction Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SKZ",
+        "content": "Unit of Measure Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Secondary Source of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLA",
+        "content": "Shelf-Life Action Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SLS",
+        "content": "Scheduling Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SMB",
+        "content": "Statement Basis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SMC",
+        "content": "Special Material Content Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SMD",
+        "content": "Sample Device",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SMI",
+        "content": "Special Material Identification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SMT",
+        "content": "Sample Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SO",
+        "content": "Solicitation Cancellation Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Standard Occupation Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SPE",
+        "content": "Special Dating",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Statistical Administrative Information Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SRL",
+        "content": "Special Requirement Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SRR",
+        "content": "Supplemental Reduction Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SRT",
+        "content": "Storage Report Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "System Status",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SSC",
+        "content": "Supply Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "Special Marketing Type Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies a special or one time only marketing program or method",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "STC",
+        "content": "Association of American Railroads Standard Transportation Commodity Code Master Description Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "STF",
+        "content": "Forward and Store Application Error Edit Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SUI",
+        "content": "Solicited/Unsolicited Indicator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SVC",
+        "content": "Service Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SWR",
+        "content": "Association of American Railroads Switch Release Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T",
+        "content": "Personal Property and Contents Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T00",
+        "content": "Commercial Vehicle Operations Safety Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T01",
+        "content": "Data Categories",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T02",
+        "content": "Event Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T03",
+        "content": "Operation Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T04",
+        "content": "Accident Parameters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T05",
+        "content": "Inspection Parameters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T06",
+        "content": "Driver Parameters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T07",
+        "content": "View Parameters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T08",
+        "content": "Vehicle Parameters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T09",
+        "content": "Fleet Parameters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T10",
+        "content": "Query Options",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T11",
+        "content": "Jurisdiction Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T12",
+        "content": "Single State Registration System and Operating Authority Credential",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T13",
+        "content": "Commercial Vehicle Operations Insurance",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T14",
+        "content": "Commercial Vehicle Registration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T15",
+        "content": "Hazardous Materials Credential",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T16",
+        "content": "Oversize/Overweight Credential",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T17",
+        "content": "Commercial Vehicle Tax",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T18",
+        "content": "Commercial Vehicle Title",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T19",
+        "content": "Commercial Driver's License",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T20",
+        "content": "Commercial Vehicle Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T21",
+        "content": "Commercial Vehicle Operations Status Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T22",
+        "content": "Safety and Fitness Electronic Record Systems Subscription Option",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T23",
+        "content": "Commercial Vehicle Operations Commodity Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T24",
+        "content": "Commercial Vehicle Operations Hazardous Material Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T25",
+        "content": "Safety and Fitness Electronic Record Systems Error Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T26",
+        "content": "Commercial Vehicle Operations Jurisdiction Identifier Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T27",
+        "content": "Compliance Review Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T28",
+        "content": "Incident Condition Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T29",
+        "content": "Incident Related Action Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T30",
+        "content": "Incident Location Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T31",
+        "content": "Incident Consequence Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T32",
+        "content": "Road Characteristic Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T33",
+        "content": "Vehicle Occupant Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T34",
+        "content": "Package Failure Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T35",
+        "content": "Pedestrian Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TB",
+        "content": "Association for Financial Professionals Service Code and Bank Service Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Six-digit Association for Financial Professionals (AFP) Service Code and a proprietary code assigned by the vendor",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TC",
+        "content": "Treatment Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TCD",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Totals Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TCL",
+        "content": "Template Characteristic Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "International Classification of Diseases Clinical Modification (ICD-9-CM) Tertiary Diagnosis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TE",
+        "content": "Association for Financial Professionals Service Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Six-digit Association for Financial Professionals (AFP) Service Code",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "TF",
+        "content": "Title Exception and Requirement Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TFR",
+        "content": "Tax or Fee Exemption Reason Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TG",
+        "content": "Title Document Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TL",
+        "content": "Tap Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TOL",
+        "content": "Template Owner Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TP",
+        "content": "Tap Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TQ",
+        "content": "Systemized Nomenclature of Dentistry (SNODENT)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TR",
+        "content": "Report Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Natural Gas Transaction Type",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TTL",
+        "content": "Template Type Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Follow-up Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TY",
+        "content": "Reportable Event Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Residential and Commercial Room Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UER",
+        "content": "Unique Item Tracking Error Reject Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UJC",
+        "content": "Urgency Justification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UNP",
+        "content": "(UN/SPSC) United Nations Products and Services Classification Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UPC",
+        "content": "Unclaimed Property Additions, Deletions, and Deductions Codes",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UPT",
+        "content": "Unclaimed Property Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UR",
+        "content": "Event Reappearance Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "US",
+        "content": "Event Abatement Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Centers for Medicare and Medicaid Services (CMS) Durable Medical Equipment Regional Carrier (DMERC) Certificate of Medical Necessity (CMN) Forms",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UTC",
+        "content": "Unique Item Tracking Transaction Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UU",
+        "content": "Unit Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V",
+        "content": "Violation Type Code List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VAL",
+        "content": "Validation Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "VP",
+        "content": "Collision Industry Electronic Commerce Association (CIECA) - Vehicle Line Item Category Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W",
+        "content": "Court Issued Warrant Type Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WDL",
+        "content": "When Discovered Lookup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WRC",
+        "content": "Automotive Aftermarket Industry Association (AAIA) Warranty Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WSD",
+        "content": "Weapon System Designator Code",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X",
+        "content": "Vehicle Class",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "XD",
+        "content": "Export Declaration",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Y",
+        "content": "Rental Charge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Z",
+        "content": "Cancellation Reason",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 948
+  },
+  "appearsInSegments": [
+    {
+      "id": "ATV",
+      "name": "Student Activities and Awards"
+    },
+    {
+      "id": "BLN",
+      "name": "Balance Information"
+    },
+    {
+      "id": "BSF",
+      "name": "Business Function"
+    },
+    {
+      "id": "CAT",
+      "name": "Category of Patient Information Service"
+    },
+    {
+      "id": "DD",
+      "name": "Demand Detail"
+    },
+    {
+      "id": "DEX",
+      "name": "Delivery Execution Information"
+    },
+    {
+      "id": "DMG",
+      "name": "Demographic Information"
+    },
+    {
+      "id": "DN2",
+      "name": "Tooth Summary"
+    },
+    {
+      "id": "EDF",
+      "name": "Educational Fee Information"
+    },
+    {
+      "id": "EMT",
+      "name": "Employment"
+    },
+    {
+      "id": "FIR",
+      "name": "Financial Information"
+    },
+    {
+      "id": "HAD",
+      "name": "Hospital Affiliation Detail"
+    },
+    {
+      "id": "HC",
+      "name": "Health Condition"
+    },
+    {
+      "id": "HS",
+      "name": "Health Screening"
+    },
+    {
+      "id": "IGI",
+      "name": "Insurer or Guarantor Information"
+    },
+    {
+      "id": "III",
+      "name": "Information"
+    },
+    {
+      "id": "IMM",
+      "name": "Immunization Status"
+    },
+    {
+      "id": "ISI",
+      "name": "Institutional Staff Information"
+    },
+    {
+      "id": "LQ",
+      "name": "Industry Code Identification"
+    },
+    {
+      "id": "LTE",
+      "name": "Letter of Recommendation Evaluation"
+    },
+    {
+      "id": "LTR",
+      "name": "Laboratory Test Results"
+    },
+    {
+      "id": "MEA",
+      "name": "Measurements"
+    },
+    {
+      "id": "PDR",
+      "name": "Property Description - Real"
+    },
+    {
+      "id": "RED",
+      "name": "Related Data"
+    },
+    {
+      "id": "RIC",
+      "name": "Financial Return"
+    },
+    {
+      "id": "RQS",
+      "name": "Request for Information"
+    },
+    {
+      "id": "RSD",
+      "name": "Residency Information"
+    },
+    {
+      "id": "SAD",
+      "name": "Student Award Detail"
+    },
+    {
+      "id": "SCA",
+      "name": "Statistical Category Analysis"
+    },
+    {
+      "id": "SCT",
+      "name": "School Type"
+    },
+    {
+      "id": "SLA",
+      "name": "School Accreditation and Licensing"
+    },
+    {
+      "id": "TOO",
+      "name": "Tooth Identification"
+    },
+    {
+      "id": "TSU",
+      "name": "Transaction Summary"
+    },
+    {
+      "id": "YNQ",
+      "name": "Yes/No Question"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "1270",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=1270&title=Code+List+Qualifier+Code&signature=908dbec0289b74bc595ae8dc117d181e9952d20e96f74505e8fa591eb7ae4af6",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

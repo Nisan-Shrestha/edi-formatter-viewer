@@ -1,0 +1,261 @@
+{
+  "seg": {
+    "segment_id": "BHT",
+    "segment_name": "Beginning of Hierarchical Transaction",
+    "purpose": "To define the business hierarchical structure of the transaction set and identify the business application purpose and reference data, i.e., number, date, and time",
+    "elements": [
+      {
+        "data_element_number": "1005",
+        "requirement": "M",
+        "sequence": "01",
+        "repetition_count": "1",
+        "data_element_name": "Hierarchical Structure Code",
+        "data_element_type": "ID",
+        "definition": "Code indicating the hierarchical application structure of a transaction set that utilizes the HL segment to define the structure of the transaction set",
+        "maximum_length": 4,
+        "minimum_length": 4,
+        "codeCount": 81
+      },
+      {
+        "data_element_number": "353",
+        "requirement": "M",
+        "sequence": "02",
+        "repetition_count": "1",
+        "data_element_name": "Transaction Set Purpose Code",
+        "data_element_type": "ID",
+        "definition": "Code identifying purpose of transaction set",
+        "maximum_length": 2,
+        "minimum_length": 2,
+        "codeCount": 66
+      },
+      {
+        "data_element_number": "127",
+        "requirement": "O",
+        "sequence": "03",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BHT03 is the number assigned by the originator to identify the transaction within the originator's business application system.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Reference Identification",
+        "data_element_type": "AN",
+        "definition": "Reference information as defined for a particular Transaction Set or as specified by the Reference Identification Qualifier",
+        "maximum_length": 50,
+        "minimum_length": 1,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "373",
+        "requirement": "O",
+        "sequence": "04",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BHT04 is the date the transaction was created within the business application system.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Date",
+        "data_element_type": "DT",
+        "definition": "Date expressed as CCYYMMDD where CC represents the first two digits of the calendar year",
+        "maximum_length": 8,
+        "minimum_length": 8,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "337",
+        "requirement": "O",
+        "sequence": "05",
+        "repetition_count": "1",
+        "notes": [
+          {
+            "content": "BHT05 is the time the transaction was created within the business application system.",
+            "paragraph_number": "1",
+            "note_type": "S"
+          }
+        ],
+        "data_element_name": "Time",
+        "data_element_type": "TM",
+        "definition": "Time expressed in 24-hour clock time as follows: HHMM, or HHMMSS, or HHMMSSD, or HHMMSSDD, where H = hours (00-23), M = minutes (00-59), S = integer seconds (00-59) and DD = decimal seconds; decimal seconds are expressed as follows: D = tenths (0-9) and DD = hundredths (00-99)",
+        "maximum_length": 8,
+        "minimum_length": 4,
+        "codeCount": 0
+      },
+      {
+        "data_element_number": "640",
+        "requirement": "O",
+        "sequence": "06",
+        "repetition_count": "1",
+        "data_element_name": "Transaction Type Code",
+        "data_element_type": "ID",
+        "definition": "Code specifying the type of transaction",
+        "maximum_length": 2,
+        "minimum_length": 2,
+        "codeCount": 534
+      }
+    ]
+  },
+  "appearsInTransactions": [
+    {
+      "id": "111",
+      "name": "Individual Insurance Policy and Client Information"
+    },
+    {
+      "id": "148",
+      "name": "Report of Injury, Illness or Incident"
+    },
+    {
+      "id": "248",
+      "name": "Account Assignment/Inquiry and Service/Status"
+    },
+    {
+      "id": "270",
+      "name": "Eligibility, Coverage or Benefit Inquiry"
+    },
+    {
+      "id": "271",
+      "name": "Eligibility, Coverage or Benefit Information"
+    },
+    {
+      "id": "274",
+      "name": "Healthcare Provider Information"
+    },
+    {
+      "id": "276",
+      "name": "Health Care Claim Status Request"
+    },
+    {
+      "id": "277",
+      "name": "Health Care Information Status Notification"
+    },
+    {
+      "id": "278",
+      "name": "Health Care Services Review Information"
+    },
+    {
+      "id": "816",
+      "name": "Organizational Relationships"
+    },
+    {
+      "id": "837",
+      "name": "Health Care Claim"
+    },
+    {
+      "id": "847",
+      "name": "Material Claim"
+    },
+    {
+      "id": "857",
+      "name": "Shipment and Billing Notice"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "segment": "BHT",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=segment&release=x12-005010&id=BHT&title=Beginning+of+Hierarchical+Transaction&signature=9a9599bf6f20f065fd5d6d17f62503deee8f128d37535986f138711c89db4a58",
+    "alt": "Segment"
+  },
+  "segmentInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

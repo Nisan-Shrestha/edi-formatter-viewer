@@ -1,0 +1,371 @@
+{
+  "elt": {
+    "data_element_number": "156",
+    "data_element_name": "State or Province Code",
+    "data_element_type": "ID",
+    "definition": "Code (Standard State/Province) as defined by appropriate government agency",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "AP1",
+      "name": "Alternate Parts"
+    },
+    {
+      "id": "BA1",
+      "name": "Export Shipment Identifying Information"
+    },
+    {
+      "id": "BCI",
+      "name": "Basic Claim Information"
+    },
+    {
+      "id": "BIX",
+      "name": "Beginning Segment for Automotive Inspection"
+    },
+    {
+      "id": "BJF",
+      "name": "Beginning Segment Railroad Junctions and Interchanges Update Activity"
+    },
+    {
+      "id": "BL",
+      "name": "Billing Information"
+    },
+    {
+      "id": "BMS",
+      "name": "Beginning Segment For Material Safety Data Sheet"
+    },
+    {
+      "id": "CIV",
+      "name": "Civil Action Liability"
+    },
+    {
+      "id": "CM",
+      "name": "Cargo Manifest"
+    },
+    {
+      "id": "CQ",
+      "name": "Credentials and Qualifications"
+    },
+    {
+      "id": "D9",
+      "name": "Destination Station"
+    },
+    {
+      "id": "DMA",
+      "name": "Additional Demographic Information"
+    },
+    {
+      "id": "DMI",
+      "name": "Data Maintenance Information"
+    },
+    {
+      "id": "DVI",
+      "name": "Dynamic Vehicle Information"
+    },
+    {
+      "id": "E4",
+      "name": "Empty Car Disposition - Pended Destination City"
+    },
+    {
+      "id": "EMT",
+      "name": "Employment"
+    },
+    {
+      "id": "F9",
+      "name": "Origin Station"
+    },
+    {
+      "id": "FK",
+      "name": "Factor"
+    },
+    {
+      "id": "G4",
+      "name": "Scale Identification"
+    },
+    {
+      "id": "GA",
+      "name": "Canadian Grain Information"
+    },
+    {
+      "id": "GR2",
+      "name": "Train Data"
+    },
+    {
+      "id": "GR4",
+      "name": "Loading Cluster"
+    },
+    {
+      "id": "GY",
+      "name": "Geography"
+    },
+    {
+      "id": "H5",
+      "name": "Car Service Order"
+    },
+    {
+      "id": "HPL",
+      "name": "Health Care Provider License"
+    },
+    {
+      "id": "ICH",
+      "name": "Individual Characteristics"
+    },
+    {
+      "id": "IND",
+      "name": "Additional Individual Demographic Information"
+    },
+    {
+      "id": "INI",
+      "name": "Incorporation Information"
+    },
+    {
+      "id": "INS",
+      "name": "Insured Benefit"
+    },
+    {
+      "id": "INV",
+      "name": "Investment Vehicle Selection"
+    },
+    {
+      "id": "IS2",
+      "name": "Scheduled Events"
+    },
+    {
+      "id": "L7",
+      "name": "Tariff Reference"
+    },
+    {
+      "id": "LEP",
+      "name": "EPA Required Data"
+    },
+    {
+      "id": "LIC",
+      "name": "License Information"
+    },
+    {
+      "id": "M15",
+      "name": "Customs Events Advisory Details"
+    },
+    {
+      "id": "MS1",
+      "name": "Equipment, Shipment, or Real Property Location"
+    },
+    {
+      "id": "MS3",
+      "name": "Interline Information"
+    },
+    {
+      "id": "MSS",
+      "name": "Material Safety Data Sheet Section Information"
+    },
+    {
+      "id": "N4",
+      "name": "Geographic Location"
+    },
+    {
+      "id": "N8",
+      "name": "Waybill Reference"
+    },
+    {
+      "id": "N8A",
+      "name": "Additional Reference Information"
+    },
+    {
+      "id": "PR1",
+      "name": "Price Request Parameter List 1"
+    },
+    {
+      "id": "PRV",
+      "name": "Provider Information"
+    },
+    {
+      "id": "PS",
+      "name": "Protective Service Instructions"
+    },
+    {
+      "id": "PS1",
+      "name": "Purchase Service"
+    },
+    {
+      "id": "Q5",
+      "name": "Status Details"
+    },
+    {
+      "id": "R4",
+      "name": "Port or Terminal"
+    },
+    {
+      "id": "RE",
+      "name": "Rebill At Interchange"
+    },
+    {
+      "id": "RT",
+      "name": "Rate Destination"
+    },
+    {
+      "id": "S9",
+      "name": "Stop-off Station"
+    },
+    {
+      "id": "SCL",
+      "name": "Rate Basis/Scales"
+    },
+    {
+      "id": "SD1",
+      "name": "Safety Data"
+    },
+    {
+      "id": "SLA",
+      "name": "School Accreditation and Licensing"
+    },
+    {
+      "id": "SMA",
+      "name": "Station Address"
+    },
+    {
+      "id": "SMR",
+      "name": "Cross Reference"
+    },
+    {
+      "id": "T1",
+      "name": "Transit Inbound Origin"
+    },
+    {
+      "id": "TCD",
+      "name": "Itemized Call Detail"
+    },
+    {
+      "id": "UD",
+      "name": "Underwriting Status"
+    },
+    {
+      "id": "V9",
+      "name": "Event Detail"
+    },
+    {
+      "id": "VEH",
+      "name": "Vehicle Information"
+    },
+    {
+      "id": "W3",
+      "name": "Consignee Information"
+    },
+    {
+      "id": "W4",
+      "name": "Consignor Information"
+    },
+    {
+      "id": "Y1",
+      "name": "Space Reservation Request"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "156",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=156&title=State+or+Province+Code&signature=604b062dcf66b42433a20376c742e4e9463db8a5737f8d6295db59f92234ad34",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

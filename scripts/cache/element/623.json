@@ -1,0 +1,459 @@
+{
+  "elt": {
+    "data_element_number": "623",
+    "data_element_name": "Time Code",
+    "data_element_type": "ID",
+    "definition": "Code identifying the time. In accordance with International Standards Organization standard 8601, time can be specified by a + or - and an indication in hours in relation to Universal Time Coordinate (UTC) time; since + is a restricted character, + and - are substituted by P and M in the codes that follow",
+    "maximum_length": 2,
+    "minimum_length": 2,
+    "codes": [
+      {
+        "code_value": "01",
+        "content": "Equivalent to ISO P01",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "02",
+        "content": "Equivalent to ISO P02",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "03",
+        "content": "Equivalent to ISO P03",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "04",
+        "content": "Equivalent to ISO P04",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "05",
+        "content": "Equivalent to ISO P05",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "06",
+        "content": "Equivalent to ISO P06",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "07",
+        "content": "Equivalent to ISO P07",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "08",
+        "content": "Equivalent to ISO P08",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "09",
+        "content": "Equivalent to ISO P09",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "10",
+        "content": "Equivalent to ISO P10",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "11",
+        "content": "Equivalent to ISO P11",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "12",
+        "content": "Equivalent to ISO P12",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "13",
+        "content": "Equivalent to ISO M12",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "14",
+        "content": "Equivalent to ISO M11",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "15",
+        "content": "Equivalent to ISO M10",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "16",
+        "content": "Equivalent to ISO M09",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "17",
+        "content": "Equivalent to ISO M08",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "18",
+        "content": "Equivalent to ISO M07",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "19",
+        "content": "Equivalent to ISO M06",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Equivalent to ISO M05",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "21",
+        "content": "Equivalent to ISO M04",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "22",
+        "content": "Equivalent to ISO M03",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "23",
+        "content": "Equivalent to ISO M02",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "24",
+        "content": "Equivalent to ISO M01",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Alaska Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Alaska Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Alaska Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CD",
+        "content": "Central Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CS",
+        "content": "Central Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Central Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Eastern Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ES",
+        "content": "Eastern Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ET",
+        "content": "Eastern Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GM",
+        "content": "Greenwich Mean Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HD",
+        "content": "Hawaii-Aleutian Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HS",
+        "content": "Hawaii-Aleutian Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "HT",
+        "content": "Hawaii-Aleutian Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LT",
+        "content": "Local Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MD",
+        "content": "Mountain Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MS",
+        "content": "Mountain Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "MT",
+        "content": "Mountain Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ND",
+        "content": "Newfoundland Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NS",
+        "content": "Newfoundland Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NT",
+        "content": "Newfoundland Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PD",
+        "content": "Pacific Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PS",
+        "content": "Pacific Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Pacific Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Atlantic Daylight Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Atlantic Standard Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TT",
+        "content": "Atlantic Time",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Universal Time Coordinate",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 51
+  },
+  "appearsInSegments": [
+    {
+      "id": "AT7",
+      "name": "Shipment Status Details"
+    },
+    {
+      "id": "BAX",
+      "name": "Beginning Segment for Advance Consist and Transportation Automatic Equipment ID"
+    },
+    {
+      "id": "BGN",
+      "name": "Beginning Segment"
+    },
+    {
+      "id": "BLN",
+      "name": "Balance Information"
+    },
+    {
+      "id": "CAL",
+      "name": "Calendar"
+    },
+    {
+      "id": "CSD",
+      "name": "Consolidated Shipment Invoice Data"
+    },
+    {
+      "id": "DTM",
+      "name": "Date/Time Reference"
+    },
+    {
+      "id": "FIR",
+      "name": "Financial Information"
+    },
+    {
+      "id": "G62",
+      "name": "Date/Time"
+    },
+    {
+      "id": "IS2",
+      "name": "Scheduled Events"
+    },
+    {
+      "id": "M3",
+      "name": "Release"
+    },
+    {
+      "id": "N9",
+      "name": "Extended Reference Information"
+    },
+    {
+      "id": "Q5",
+      "name": "Status Details"
+    },
+    {
+      "id": "RDT",
+      "name": "Revision Date/Time"
+    },
+    {
+      "id": "SG",
+      "name": "Shipment Status"
+    },
+    {
+      "id": "SMS",
+      "name": "Station Codes Segment"
+    },
+    {
+      "id": "STS",
+      "name": "Interchange Status Segment"
+    },
+    {
+      "id": "TSU",
+      "name": "Transaction Summary"
+    },
+    {
+      "id": "V9",
+      "name": "Event Detail"
+    },
+    {
+      "id": "X4",
+      "name": "Customs Release Information"
+    },
+    {
+      "id": "Y3",
+      "name": "Space Confirmation"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "623",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=623&title=Time+Code&signature=3d04b4594f207e3a55c3f87d27928416cab7e6305f121f11a008f947290f5bca",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

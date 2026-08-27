@@ -1,0 +1,683 @@
+{
+  "elt": {
+    "data_element_number": "352",
+    "data_element_name": "Description",
+    "data_element_type": "AN",
+    "definition": "A free-form description to clarify the related data elements and their content",
+    "maximum_length": 80,
+    "minimum_length": 1,
+    "codes": [],
+    "codeCount": 0
+  },
+  "appearsInSegments": [
+    {
+      "id": "ACS",
+      "name": "Ancillary Charges"
+    },
+    {
+      "id": "ACT",
+      "name": "Account Identification"
+    },
+    {
+      "id": "ADJ",
+      "name": "Adjustments to Balances or Services"
+    },
+    {
+      "id": "AIN",
+      "name": "Income"
+    },
+    {
+      "id": "AOL",
+      "name": "Animal Observation Location"
+    },
+    {
+      "id": "AP1",
+      "name": "Alternate Parts"
+    },
+    {
+      "id": "ATN",
+      "name": "Attendance"
+    },
+    {
+      "id": "ATR",
+      "name": "Animal Test Result"
+    },
+    {
+      "id": "B11",
+      "name": "Beginning Segment for Shipment Status Inquiry"
+    },
+    {
+      "id": "BBC",
+      "name": "Legal Claims"
+    },
+    {
+      "id": "BCP",
+      "name": "Beginning Segment for Contract Pricing Proposal"
+    },
+    {
+      "id": "BCS",
+      "name": "Beginning Segment for Project Cost Reporting"
+    },
+    {
+      "id": "BCT",
+      "name": "Beginning Segment for Price/Sales Catalog"
+    },
+    {
+      "id": "BMA",
+      "name": "Beginning Segment for Market Development Fund Allocation"
+    },
+    {
+      "id": "BMG",
+      "name": "Beginning Segment For Text Message"
+    },
+    {
+      "id": "BPP",
+      "name": "Beginning Segment for Project Schedule Reporting"
+    },
+    {
+      "id": "BSD",
+      "name": "Breakdown Structure Description"
+    },
+    {
+      "id": "CDA",
+      "name": "Consumer Credit Account"
+    },
+    {
+      "id": "CDI",
+      "name": "Change Detail Information"
+    },
+    {
+      "id": "CDS",
+      "name": "Case Description"
+    },
+    {
+      "id": "CED",
+      "name": "Administration of Justice Event Description"
+    },
+    {
+      "id": "CFT",
+      "name": "Cost Reporting Format Type"
+    },
+    {
+      "id": "CID",
+      "name": "Characteristic/Class ID"
+    },
+    {
+      "id": "CIV",
+      "name": "Civil Action Liability"
+    },
+    {
+      "id": "CR1",
+      "name": "Ambulance Certification"
+    },
+    {
+      "id": "CR2",
+      "name": "Chiropractic Certification"
+    },
+    {
+      "id": "CR3",
+      "name": "Durable Medical Equipment Certification"
+    },
+    {
+      "id": "CR4",
+      "name": "Enteral or Parenteral Therapy Certification"
+    },
+    {
+      "id": "CR5",
+      "name": "Oxygen Therapy Certification"
+    },
+    {
+      "id": "CTB",
+      "name": "Restrictions/Conditions"
+    },
+    {
+      "id": "CTT",
+      "name": "Transaction Totals"
+    },
+    {
+      "id": "DDI",
+      "name": "Explanation"
+    },
+    {
+      "id": "DEG",
+      "name": "Degree Record"
+    },
+    {
+      "id": "DLV",
+      "name": "Deliverable Information"
+    },
+    {
+      "id": "DMA",
+      "name": "Additional Demographic Information"
+    },
+    {
+      "id": "DN1",
+      "name": "Orthodontic Information"
+    },
+    {
+      "id": "DOS",
+      "name": "Definition of Share"
+    },
+    {
+      "id": "E10",
+      "name": "Transaction Set Grouping"
+    },
+    {
+      "id": "E20",
+      "name": "Segment Header Information"
+    },
+    {
+      "id": "E30",
+      "name": "Data Element Attributes"
+    },
+    {
+      "id": "E34",
+      "name": "Code List Values for a Data Element"
+    },
+    {
+      "id": "E41",
+      "name": "Composite Header Information"
+    },
+    {
+      "id": "EDF",
+      "name": "Educational Fee Information"
+    },
+    {
+      "id": "EMP",
+      "name": "Employer"
+    },
+    {
+      "id": "EMS",
+      "name": "Employment Position"
+    },
+    {
+      "id": "EMT",
+      "name": "Employment"
+    },
+    {
+      "id": "EXI",
+      "name": "Excavation Ticket Information"
+    },
+    {
+      "id": "F09",
+      "name": "Detail - Supporting Evidence for Claim"
+    },
+    {
+      "id": "FDA",
+      "name": "Facility Description"
+    },
+    {
+      "id": "FOB",
+      "name": "F.O.B. Related Instructions"
+    },
+    {
+      "id": "FOS",
+      "name": "Field of Study"
+    },
+    {
+      "id": "FST",
+      "name": "Forecast Schedule"
+    },
+    {
+      "id": "G2",
+      "name": "Beyond Routing"
+    },
+    {
+      "id": "G15",
+      "name": "Coupon Distribution"
+    },
+    {
+      "id": "G32",
+      "name": "Survey Question Response"
+    },
+    {
+      "id": "G43",
+      "name": "Promotion/Price List Area"
+    },
+    {
+      "id": "G46",
+      "name": "Promotion Allowance/Charge"
+    },
+    {
+      "id": "G63",
+      "name": "Period"
+    },
+    {
+      "id": "G95",
+      "name": "Performance Requirements"
+    },
+    {
+      "id": "GRI",
+      "name": "Statistical Government Information"
+    },
+    {
+      "id": "HLH",
+      "name": "Health Information"
+    },
+    {
+      "id": "HPL",
+      "name": "Health Care Provider License"
+    },
+    {
+      "id": "ICH",
+      "name": "Individual Characteristics"
+    },
+    {
+      "id": "INV",
+      "name": "Investment Vehicle Selection"
+    },
+    {
+      "id": "ITA",
+      "name": "Allowance, Charge or Service"
+    },
+    {
+      "id": "ITC",
+      "name": "Information Type and Comment Results"
+    },
+    {
+      "id": "ITD",
+      "name": "Terms of Sale/Deferred Terms of Sale"
+    },
+    {
+      "id": "K2",
+      "name": "Administrative Message"
+    },
+    {
+      "id": "L11",
+      "name": "Business Instructions and Reference Number"
+    },
+    {
+      "id": "L12",
+      "name": "Alternate Lading Description"
+    },
+    {
+      "id": "LCT",
+      "name": "Logistics Container Tracking Information"
+    },
+    {
+      "id": "LFG",
+      "name": "Hazardous Information, Finished Goods"
+    },
+    {
+      "id": "LID",
+      "name": "Loss Information Description"
+    },
+    {
+      "id": "LIE",
+      "name": "Individual or Event Location"
+    },
+    {
+      "id": "LOC",
+      "name": "Location"
+    },
+    {
+      "id": "LRQ",
+      "name": "Mortgage Characteristics Requested"
+    },
+    {
+      "id": "LT",
+      "name": "Letter of Recommendation"
+    },
+    {
+      "id": "LTE",
+      "name": "Letter of Recommendation Evaluation"
+    },
+    {
+      "id": "LUI",
+      "name": "Language Use"
+    },
+    {
+      "id": "M7A",
+      "name": "Seal Number Replacement"
+    },
+    {
+      "id": "MI",
+      "name": "Media Information"
+    },
+    {
+      "id": "MIT",
+      "name": "Message Identification"
+    },
+    {
+      "id": "MLS",
+      "name": "Milestone"
+    },
+    {
+      "id": "MPI",
+      "name": "Military Personnel Information"
+    },
+    {
+      "id": "MSS",
+      "name": "Material Safety Data Sheet Section Information"
+    },
+    {
+      "id": "NCA",
+      "name": "Nonconformance Action"
+    },
+    {
+      "id": "NCD",
+      "name": "Nonconformance Description"
+    },
+    {
+      "id": "NTE",
+      "name": "Note/Special Instruction"
+    },
+    {
+      "id": "PCL",
+      "name": "Previous College"
+    },
+    {
+      "id": "PCS",
+      "name": "Product Claim Status"
+    },
+    {
+      "id": "PD",
+      "name": "Pricing Data"
+    },
+    {
+      "id": "PID",
+      "name": "Product/Item Description"
+    },
+    {
+      "id": "PKG",
+      "name": "Marking, Packaging, Loading"
+    },
+    {
+      "id": "PL",
+      "name": "Proposal Cost Logic"
+    },
+    {
+      "id": "PO3",
+      "name": "Additional Item Detail"
+    },
+    {
+      "id": "PPL",
+      "name": "Price Support Data"
+    },
+    {
+      "id": "PPY",
+      "name": "Personal Property Description"
+    },
+    {
+      "id": "PRR",
+      "name": "Problem Report"
+    },
+    {
+      "id": "PRS",
+      "name": "Part Release Status"
+    },
+    {
+      "id": "PSC",
+      "name": "Product Service Contract"
+    },
+    {
+      "id": "PSD",
+      "name": "Physical Sample Description"
+    },
+    {
+      "id": "PTS",
+      "name": "Property Tax Status"
+    },
+    {
+      "id": "PWK",
+      "name": "Paperwork"
+    },
+    {
+      "id": "PYD",
+      "name": "Payroll Deduction"
+    },
+    {
+      "id": "Q8",
+      "name": "Detail Delivery Exception Information"
+    },
+    {
+      "id": "R13",
+      "name": "Line Item Repair"
+    },
+    {
+      "id": "RC",
+      "name": "Root Cause"
+    },
+    {
+      "id": "RDI",
+      "name": "Retail Account Demographic Information"
+    },
+    {
+      "id": "RDR",
+      "name": "Return Disposition Reason"
+    },
+    {
+      "id": "RED",
+      "name": "Related Data"
+    },
+    {
+      "id": "REF",
+      "name": "Reference Information"
+    },
+    {
+      "id": "REN",
+      "name": "Rate Request Information"
+    },
+    {
+      "id": "REP",
+      "name": "Repair Action"
+    },
+    {
+      "id": "RES",
+      "name": "Real Estate Sales Price Change"
+    },
+    {
+      "id": "RLD",
+      "name": "Down Payment Data"
+    },
+    {
+      "id": "RMT",
+      "name": "Remittance Advice"
+    },
+    {
+      "id": "RP",
+      "name": "Retirement Product"
+    },
+    {
+      "id": "RQS",
+      "name": "Request for Information"
+    },
+    {
+      "id": "RSC",
+      "name": "Resource"
+    },
+    {
+      "id": "RST",
+      "name": "Carrier Restriction"
+    },
+    {
+      "id": "S5",
+      "name": "Stop-off Details"
+    },
+    {
+      "id": "SAC",
+      "name": "Service, Promotion, Allowance, or Charge Information"
+    },
+    {
+      "id": "SD1",
+      "name": "Safety Data"
+    },
+    {
+      "id": "SER",
+      "name": "Service Charges"
+    },
+    {
+      "id": "SPR",
+      "name": "Supplier Rating"
+    },
+    {
+      "id": "SPY",
+      "name": "Scope of Power of Attorney"
+    },
+    {
+      "id": "SRE",
+      "name": "Test Scores"
+    },
+    {
+      "id": "SSS",
+      "name": "Product Special Services"
+    },
+    {
+      "id": "SV3",
+      "name": "Dental Service"
+    },
+    {
+      "id": "SV4",
+      "name": "Drug Service"
+    },
+    {
+      "id": "TA",
+      "name": "Tax Authority"
+    },
+    {
+      "id": "TD4",
+      "name": "Carrier Details (Special Handling, or Hazardous Materials, or Both)"
+    },
+    {
+      "id": "TID",
+      "name": "Task Identification"
+    },
+    {
+      "id": "TLN",
+      "name": "Tradeline"
+    },
+    {
+      "id": "TMD",
+      "name": "Test Method"
+    },
+    {
+      "id": "TPD",
+      "name": "Trading Partner Detail"
+    },
+    {
+      "id": "TS",
+      "name": "Tariff Section"
+    },
+    {
+      "id": "UCS",
+      "name": "Underwriting Considerations"
+    },
+    {
+      "id": "UD",
+      "name": "Underwriting Status"
+    },
+    {
+      "id": "UDA",
+      "name": "Underwriting Condition"
+    },
+    {
+      "id": "VAT",
+      "name": "Vehicle Attribute"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "352",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=352&title=Description&signature=1b18ecb3ac32ad40c5dacb071d3846059f2feab35ef28307a0cce9ed6c643513",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}

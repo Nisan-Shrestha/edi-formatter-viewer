@@ -1,0 +1,1638 @@
+{
+  "elt": {
+    "data_element_number": "735",
+    "data_element_name": "Hierarchical Level Code",
+    "data_element_type": "ID",
+    "definition": "Code defining the characteristic of a level in a hierarchical structure",
+    "maximum_length": 2,
+    "minimum_length": 1,
+    "codes": [
+      {
+        "code_value": "0",
+        "content": "Region",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "1",
+        "content": "Service/Billing Provider",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying the telecommunications company providing service/billing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2",
+        "content": "Billing Arrangement",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying a specified billing arrangement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2A",
+        "content": "Branch",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2B",
+        "content": "Direct Affiliate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Company in which a business owns a minority share",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2C",
+        "content": "Director",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2D",
+        "content": "Headquarters",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2E",
+        "content": "Indirect Affiliate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Company where relationship is through management and/or stockholders",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2F",
+        "content": "Management Antecedents",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2G",
+        "content": "Management or Principal",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2H",
+        "content": "Parent Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2I",
+        "content": "Stockholder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2J",
+        "content": "Subsidiary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "2K",
+        "content": "Ultimate Domestic Parent Company",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Top parent in the family tree located in the country",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "2L",
+        "content": "Ultimate Parent Company",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Top parent in the family tree",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "3",
+        "content": "Sub-Billing Arrangement",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying a more detailed billing arrangement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "4",
+        "content": "Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "5",
+        "content": "Category",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying the sub-division of the group",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "6",
+        "content": "Sub-Category",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying a further breakdown of the category",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "7",
+        "content": "Type",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying a further breakdown of the sub-category",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "8",
+        "content": "Charge Detail",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying the lowest level of charges within a billing arrangement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "9",
+        "content": "Line Detail",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Code identifying the supporting detail associated with the charge or group",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "19",
+        "content": "Provider of Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "20",
+        "content": "Information Source",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the payor, maintainer, or source of the information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "21",
+        "content": "Information Receiver",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the provider or party(ies) who are the recipient(s) of the information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "22",
+        "content": "Subscriber",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the employee or group member who is covered for insurance and to whom, or on behalf of whom, the insurer agrees to pay benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "23",
+        "content": "Dependent",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies the individual who is affiliated with the subscriber, such as spouse, child, etc., and therefore may be entitled to benefits",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "24",
+        "content": "Supergroup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "25",
+        "content": "Subgroup",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "26",
+        "content": "Member",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "27",
+        "content": "Ancillary Facility or Department",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "28",
+        "content": "Hospital",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "29",
+        "content": "Franchisor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "30",
+        "content": "Franchisee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "31",
+        "content": "Franchisee Association",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "32",
+        "content": "Health Industry Business Communications Council (HIBCC) Health Industry Number (HIN) Database",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "33",
+        "content": "Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "34",
+        "content": "Location Record",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "35",
+        "content": "Company/Corporation",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Any company or business",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "36",
+        "content": "Operating Unit",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Any operating business unit within a company or corporation",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "37",
+        "content": "Property",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Any, building, structure, or body of land that is considered a single thing",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "38",
+        "content": "Tradename",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A name by which the public identifies a business or product that is owned by a company or business",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "39",
+        "content": "Accountant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "40",
+        "content": "Financial Institution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "41",
+        "content": "Product Level",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "42",
+        "content": "Activity Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "43",
+        "content": "Payment Summary Score",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "44",
+        "content": "Corporate Registration Filings",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "45",
+        "content": "Bankruptcy Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "46",
+        "content": "Company History",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "47",
+        "content": "Complete Financial History",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "48",
+        "content": "Balance Sheet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "49",
+        "content": "Comparative Figures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "50",
+        "content": "Payment Analysis",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "51",
+        "content": "Special Notification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "52",
+        "content": "Public Record Financing Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "53",
+        "content": "Public Record Financing Summary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "54",
+        "content": "Public Record Claim Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "55",
+        "content": "Public Record Claim Summary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "56",
+        "content": "Statement of Work",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A part of a description of what work needs to be performed under a contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "57",
+        "content": "Legal Action Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "58",
+        "content": "Legal Action Summary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "59",
+        "content": "Company Evaluation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "60",
+        "content": "Company Summary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "61",
+        "content": "Credit Scores",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "62",
+        "content": "Industry Averages",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "63",
+        "content": "Referring Provider",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "64",
+        "content": "Employee",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "65",
+        "content": "Insurance Policy",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "66",
+        "content": "Vehicle",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "67",
+        "content": "Key Contributor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "68",
+        "content": "Public Record Summary",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "69",
+        "content": "Delinquency Projections",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "70",
+        "content": "Temporary Services Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "71",
+        "content": "Overnight Shipping Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "72",
+        "content": "Medical Supply Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "73",
+        "content": "Equipment Leasing Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "A",
+        "content": "Assembly",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AA",
+        "content": "Insurer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AB",
+        "content": "Claim Administrator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AC",
+        "content": "Insured",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AD",
+        "content": "Administrative Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AE",
+        "content": "Car Rental Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AF",
+        "content": "Lodging Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AG",
+        "content": "Agent",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AH",
+        "content": "Transportation Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AI",
+        "content": "Purchase Card Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AJ",
+        "content": "Alternate Taxing Authority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AL",
+        "content": "Alternate Specification - Lift Level",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Designates the hierarchical level detail specifications of the largest warehouse/shop floor applications; alternate specification to be used as an option when the primary can not be provided",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "AM",
+        "content": "Amount Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AP",
+        "content": "Credential Action",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AS",
+        "content": "Animal Subject Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "AT",
+        "content": "Account",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "B",
+        "content": "Buyer's Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BD",
+        "content": "Building",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BE",
+        "content": "Business Entity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "BP",
+        "content": "Body Part",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "C",
+        "content": "Date",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CB",
+        "content": "Contractholder Branch Office",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CC",
+        "content": "Cost Center",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A location to which incurred costs accrue",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CE",
+        "content": "Cost Element",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A element of cost within a total proposed price",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CH",
+        "content": "Contractholder",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CI",
+        "content": "Cause of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CL",
+        "content": "Claimant",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CN",
+        "content": "Container",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CO",
+        "content": "Consortium",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CP",
+        "content": "Client or Party",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "CT",
+        "content": "Cost Type",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A breakdown of the type of cost being incurred",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "CV",
+        "content": "Coverage, Rider, or Supplementary Benefit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "D",
+        "content": "Product Description",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DG",
+        "content": "Drawing",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DM",
+        "content": "Damage",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "DP",
+        "content": "Department",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An organization entity within a larger business entity",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "DS",
+        "content": "District",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "E",
+        "content": "Transportation Equipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EB",
+        "content": "Filer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EC",
+        "content": "Receipts",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ED",
+        "content": "Engineering Data List",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EF",
+        "content": "Expenditures",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EG",
+        "content": "Receivables",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EH",
+        "content": "Payables",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EI",
+        "content": "Organizational Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EL",
+        "content": "Exhibit Line Item",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A number for a document referenced in and appended to a procurement instrument that establishes a delivery requirement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "EM",
+        "content": "Employer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EN",
+        "content": "End Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EV",
+        "content": "Event",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "EX",
+        "content": "Exception",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "F",
+        "content": "Component",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FC",
+        "content": "Function Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A function within a larger set describing the total work to be performed",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "FG",
+        "content": "Functional Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FI",
+        "content": "Financial Information",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FL",
+        "content": "Fleet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "FR",
+        "content": "Frame",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "G",
+        "content": "Quality Characteristics",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A historical record of product quality characteristics and or discrepancies for a given item of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "GC",
+        "content": "Group Coverage Options",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GP",
+        "content": "Group Purchasing Organization",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "GW",
+        "content": "Group Work Candidate",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "H",
+        "content": "Bill of Materials",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "I",
+        "content": "Item",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IA",
+        "content": "Subline Item",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A subdivision of the line item, typically used to describe a separate point of delivery",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IB",
+        "content": "Contract",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An agreement between partners",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "IC",
+        "content": "Contract Data Requirements List (CDRL)",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IN",
+        "content": "Interchange",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IS",
+        "content": "Installments",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IT",
+        "content": "Institution",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "IV",
+        "content": "Individual",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "J",
+        "content": "Part Characteristic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "JU",
+        "content": "Jurisdiction",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "K",
+        "content": "Kit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KA",
+        "content": "Accident History",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KB",
+        "content": "Chemical",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KC",
+        "content": "Control Device",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KD",
+        "content": "Discharge",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KE",
+        "content": "Emergency Response Plan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KF",
+        "content": "Emission",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KG",
+        "content": "Emission Activity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KH",
+        "content": "Emission Release Point",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KI",
+        "content": "Emission Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KJ",
+        "content": "Flammable Mixture",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KK",
+        "content": "Flammables Alternate Release",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KL",
+        "content": "Flammables Worst Case",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KM",
+        "content": "Hazardous Waste Generation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KN",
+        "content": "Hazardous Waste Received",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KO",
+        "content": "Off-Site Process",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KP",
+        "content": "On-Site Process",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KQ",
+        "content": "Parameter",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KR",
+        "content": "Prevention Program",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KS",
+        "content": "Process",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KT",
+        "content": "Reduction and Recycling",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KV",
+        "content": "Toxics Alternate Release",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KW",
+        "content": "Toxics Worst Case",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "KX",
+        "content": "Transfer",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "L",
+        "content": "Supplier's Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LD",
+        "content": "Lender or Mortgage Company",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LN",
+        "content": "Loan Data",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "LP",
+        "content": "Party to the Loan",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "M",
+        "content": "Measurement",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ML",
+        "content": "Manufacturing Level",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Nesting category for use in the HL segment that defines manufacturing or processing stages associated with specification, characteristics, controls, activities, or measurements",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "N",
+        "content": "Site of Service",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NI",
+        "content": "Nature of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "NS",
+        "content": "National Stock Number",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "O",
+        "content": "Order",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "OS",
+        "content": "Support",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "P",
+        "content": "Pack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PA",
+        "content": "Primary Administrator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PB",
+        "content": "Personal Property",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PC",
+        "content": "Project Code",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A part of a larger effort",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PD",
+        "content": "Procedure",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PE",
+        "content": "Person",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PH",
+        "content": "Product Characteristic",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PI",
+        "content": "Property Identification",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PK",
+        "content": "Property Tax",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PL",
+        "content": "Primary Specification - Lift Level",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Designates the hierarchical level detailing specifications of the largest unitized configuration to be handled mechanically in warehouse/shop floor applications; \"primary\" indicates preferred or mandatory, and all subsequent \"HL\" segments contain specifications of upper or interior levels of the lift level as required",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PP",
+        "content": "Related Parties",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PR",
+        "content": "Principal",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An entity granting authority to another to act in its behalf, such as a lobbyist's principal or an entity granting power of attorney.",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "PS",
+        "content": "Property Segment Group",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PT",
+        "content": "Patient",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "PY",
+        "content": "Payment Detail",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "Q",
+        "content": "Subpack",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "R",
+        "content": "Quantity",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RA",
+        "content": "Reporting Agency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RB",
+        "content": "Response",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RC",
+        "content": "Response Details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RD",
+        "content": "Response Sub-details",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RE",
+        "content": "Response Particular",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RF",
+        "content": "Medication",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RG",
+        "content": "Recommendation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RH",
+        "content": "Review History",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RL",
+        "content": "Reference Location",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RM",
+        "content": "Room",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "RP",
+        "content": "Report",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The level of the hierarchical structure used to identify basic report information",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "S",
+        "content": "Shipment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S1",
+        "content": "Site",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S2",
+        "content": "Sample",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "S3",
+        "content": "Test",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SA",
+        "content": "Secondary Administrator",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SB",
+        "content": "Substitute",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SC",
+        "content": "Subcontract Line Item",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A further subdivision of a contract line item number, used for information or when a separate delivery is involved",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SD",
+        "content": "Support Document",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SE",
+        "content": "Subexhibit Line Item",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "A further subdivision of a contract exhibit line item",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "SF",
+        "content": "Safety Fitness",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SG",
+        "content": "Safety Factor",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SH",
+        "content": "Sheet",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SI",
+        "content": "Source of Injury",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SL",
+        "content": "Solicitation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SP",
+        "content": "Sub-Project",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SR",
+        "content": "Subroom",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SS",
+        "content": "Services",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "ST",
+        "content": "State",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "SY",
+        "content": "System",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "T",
+        "content": "Shipping Tare",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TA",
+        "content": "Taxing Authority",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TD",
+        "content": "Tax Delinquency",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TI",
+        "content": "Technical Information Package",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TS",
+        "content": "Transaction Set",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TU",
+        "content": "Traffic Unit",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "TX",
+        "content": "Tax Installment",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "U",
+        "content": "Subassembly",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "UT",
+        "content": "Unit or Lot",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "V",
+        "content": "Address Information",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The HL loop will identify entities associated with the shipment notice transaction",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "VI",
+        "content": "Violation",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "W",
+        "content": "Transaction Reference Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The HL loop will identify shipment notice information for each reported transaction reference number",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WB",
+        "content": "Work Breakdown Structure",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "An individual element of work portrayed in tree structure stages of the total performance of a contract",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WC",
+        "content": "Work Candidate",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Identifies a maintenance or repair requirement",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "WL",
+        "content": "Well",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WP",
+        "content": "Well Completion",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "WR",
+        "content": "Wellbore",
+        "paragraph_number": "1"
+      },
+      {
+        "code_value": "X",
+        "content": "Serial Number",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "Serial numbers applicable to a referenced item of supply",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "Y",
+        "content": "Suffix",
+        "paragraph_number": "1",
+        "notes": [
+          {
+            "content": "The HL loop will identify shipment notice information for each reported suffix",
+            "paragraph_number": "1"
+          }
+        ]
+      },
+      {
+        "code_value": "ZZ",
+        "content": "Mutually Defined",
+        "paragraph_number": "1"
+      }
+    ],
+    "codeCount": 250
+  },
+  "appearsInSegments": [
+    {
+      "id": "HL",
+      "name": "Hierarchical Level"
+    }
+  ],
+  "releases": [
+    "x12-002001",
+    "x12-002002",
+    "x12-002003",
+    "x12-002040",
+    "x12-003010",
+    "x12-003020",
+    "x12-003030",
+    "x12-003040",
+    "x12-003050",
+    "x12-003060",
+    "x12-003070",
+    "x12-004010",
+    "x12-004020",
+    "x12-004030",
+    "x12-004040",
+    "x12-004050",
+    "x12-004060",
+    "x12-005010",
+    "x12-005020",
+    "x12-005030",
+    "x12-005040",
+    "x12-005050",
+    "x12-006010",
+    "x12-006020",
+    "x12-006030",
+    "x12-006040",
+    "x12-006050",
+    "x12-007010",
+    "x12-007020",
+    "x12-007030",
+    "x12-007040",
+    "x12-007050",
+    "x12-007060",
+    "x12-008010",
+    "x12-008020",
+    "x12-008030",
+    "x12-008040",
+    "x12-008050",
+    "D96A",
+    "D96B",
+    "D97A",
+    "D97B",
+    "D98A",
+    "D98B",
+    "D99A",
+    "D99B",
+    "D00A",
+    "D00B",
+    "D01A",
+    "D01B",
+    "D01C",
+    "D02A",
+    "D02B",
+    "D03A",
+    "D03B",
+    "D04A",
+    "D04B",
+    "D05A",
+    "D05B",
+    "D06A",
+    "D06B",
+    "D07A",
+    "D07B",
+    "D08A",
+    "D08B",
+    "D09A",
+    "D09B",
+    "D10A",
+    "D10B",
+    "D11A",
+    "D11B",
+    "D12A",
+    "D12B",
+    "D13A",
+    "D13B",
+    "D14A",
+    "D14B",
+    "D15A",
+    "D15B",
+    "D16A",
+    "D16B",
+    "D17A",
+    "D17B",
+    "D18A",
+    "D18B",
+    "D19A",
+    "D19B",
+    "D20A",
+    "D20B",
+    "D21A",
+    "x12-hipaa-005010"
+  ],
+  "release": "x12-005010",
+  "element": "735",
+  "noindex": false,
+  "nofollow": false,
+  "openGraphImage": {
+    "url": "https://www.stedi.com/edi/api/og-image?pageType=element&release=x12-005010&id=735&title=Hierarchical+Level+Code&signature=cbaec4c3f0457d6366f76d09da66db71a888a1c4ee7aac04fd0b9097879d99d0",
+    "alt": "Element"
+  },
+  "elementInRelease": true,
+  "figureAppendix": {
+    "content": null
+  }
+}
