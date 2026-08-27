@@ -5,5 +5,7 @@ node_modules/
 .env
 .env.*
 .claude
+test-results/
+playwright-report/
 
 # dist/ is deliberately tracked: the app is deployed as static files with no build step.

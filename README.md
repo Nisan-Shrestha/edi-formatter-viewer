@@ -71,6 +71,7 @@ npm install           # once, typescript is the sole dev dependency
 npm run build         # tsc, regenerates dist/ from src/
 npm test              # tsc, then the Node golden-fixture suite
 npm run test:update   # regenerate goldens after an intentional change
+npm run test:e2e      # browser-driven UI regression tests via Playwright
 ```
 
 Per fixture (835, 277, 837) the suite locks the JSON envelope, the segment-to-JSON-path map, the formatted output, and clean view markup. Review what `test:update` produces before committing.
