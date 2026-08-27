@@ -303,3 +303,8 @@ const REASON_CODES = {
 if (typeof window !== 'undefined') {
     window.REASON_CODES = REASON_CODES;
 }
+// Export for use in Node (e.g. test/run-golden.js requiring src/ui/render.ts's
+// compiled output, which reads REASON_CODES as a global)
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { REASON_CODES };
+}
