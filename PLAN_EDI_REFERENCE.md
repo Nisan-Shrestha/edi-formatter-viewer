@@ -4,6 +4,38 @@ Goal: give users the same per-segment/per-element/per-code detail Stedi's
 reference site shows, scoped to what this app actually parses (835/837/277),
 surfaced in the Tree/JSON views as tooltips or an info panel.
 
+## Status
+
+**Scrape + data files: DONE** (commit `5d29b8b` on `feature/edi-reference`,
+pushed). 39 segments, 148 elements (81 coded, 15,095 code entries total, no
+truncation - verified against Stedi's own `codeCount`), 3 transaction sets
+(835-W1, 837-Q1, 277-A1). Build clean, `npm test` unaffected (additive only,
+nothing wired in yet). Composite-element bug (SVC/PLB/HI/CLM/etc. nest
+sub-elements under a composite ID, not flat) caught and fixed mid-scrape -
+see `scripts/scrape-stedi.js`'s `collectElementIds` / `build-reference.js`'s
+`flattenSegmentElements`.
+
+**Confirmed gap, out of scope for this scrape:** CARC (element 1034, CAS02/
+05/08...) and RARC (element 1271 via LQ, qualified by LQ01) both come back
+with zero codes - X12/WPC maintains those as separate, quarterly-updated
+code lists outside the base 005010 element definition, so Stedi's element
+page doesn't embed them. This repo already hand-maintains CARC separately
+(`src/schemas/reason-codes.ts`, ~280-300 codes, used by `render.ts`'s CAS
+hover text) - RARC isn't in the repo anywhere yet. Getting either to full
+coverage needs a different source than what this scrape covers - not
+started, no URL confirmed yet.
+
+**Confirmed clean:** Claim Adjustment Group Code (element 1033, CAS01) IS
+a base-standard fixed enum, not an external list - all 9 codes captured
+(CO/CR/DE/MA/NC/OA/PI/PR/RR). Side finding: `render.ts`'s existing
+`ADJUSTMENT_GROUP` table only has 5 of these (PR/CO/OA/PI/CR) - missing
+DE/MA/NC/RR is a real gap in the shipped app today, unrelated to this
+scrape, not yet fixed.
+
+**Not started:** UI wiring (Tree view tooltips / hover panel, per "How it
+gets used in the app" below) - the reference data exists but nothing in
+`src/ui/` reads it yet.
+
 ## Scrape method: `__NEXT_DATA__`, not HTML/text scraping
 
 Confirmed (curl, no login/auth needed on any page): Stedi's EDI reference is
